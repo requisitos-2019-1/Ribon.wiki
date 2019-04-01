@@ -30,3 +30,39 @@ Autor: Rafael Santos Teodosio
 ![](https://github.com/requisitos-2019-1/Ribon/blob/master/imagens/photo_2019-04-01_13-32-53.jpg)
 
 ![](https://github.com/requisitos-2019-1/Ribon/blob/master/imagens/photo_2019-04-01_13-32-57.jpg)
+
+# 5w2h
+
+What?  What will be done? Action steps, description.
+
+Aplicativo de ajuda altruista, sem custos envolvidos, aos seus usuarios, 
+através da captação de dinheiro por intermedio de patrocinios e propagandas.
+
+
+Why?  Why will it be done? Justification, reason.
+
+Para ajudar pessoas em situação de miséria, estando estas localizadas, principalmente, 
+na África
+
+Where?  Where will it be done? Location, area.
+
+À priori, restrito apenas ao Brasil; após isso, internacionalizar o app
+de forma que o mundo todo possa colaborar com essa(s) causa(s)
+
+
+When?  When will it be done? Time, dates, deadlines.
+
+Até o final de junho (?)
+
+
+Who?  Who will do it? Who’s responsible for it?
+
+Rafael Teodosio, Victor Rodrigues, Henrique Martins, Lucas Kishima, Guilherme de Lyra (?)
+
+How?  How will it be done? Method, process.
+
+(?)
+
+How much?   What will it cost to make? Costs or expenses involved.
+
+(?)
