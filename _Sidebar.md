@@ -4,3 +4,6 @@
 * [5W2H](https://github.com/requisitos-2019-1/Ribon/wiki/5W2H)
 
 ## [Módulo III - Elicitação](https://github.com/requisitos-2019-1/Ribon/wiki/M%C3%B3dulo-III---Elicita%C3%A7%C3%A3o)
+
+* [Story Telling](https://github.com/requisitos-2019-1/Ribon/wiki/Story-Telling)
+
