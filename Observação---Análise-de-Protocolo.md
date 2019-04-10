@@ -17,22 +17,19 @@ As técnicas mencionadas anteriormente foram realizadas através do uso do aplic
 # 4. Observação / Análise de Protocolo
 | ID | Requisito |
 |---|---|
-| RF01 | O usuário dever poder criar conta |
-| RF02 | O usuário dever poder se conectar com facebook |
+| RF01 | O usuário deve poder criar conta |
+| RF02 | O usuário deve poder se conectar com facebook |
 | RF03 | O usuário deve poder fazer login |
-| RF04 | O usuário dever poder visualizar um tutorial sobre o uso do app |
-| RF05 | O usuário dever poder ler noticias |
-| RF06 | O usuário dever poder coletar Ribons |
-| RF07 | O usuário dever poder doar Ribons |
-| RF08 | O usuário dever poder escolher pra que causa ele estará doando |
-| RF09 | O usuário dever poder visualizar o comprovante de doações |
-| RF10 | O usuário dever poder visualizar seu perfil |
-| RF11 | O usuário dever poder vizualizar doações feitas|
-| RF12 | O usuário dever poder vizualizar pra quais instituições são feitas as doações |
-| RF13 | O usuário dever poder comprar Ribons |
-| RF14 | O usuário dever poder conversar com a equipe |
-| RF15 | O usuário dever poder visualizar as perguntas frequentes em relação ao app |
+| RF04 | O usuário deve poder visualizar um tutorial sobre o uso do app |
+| RF05 | O usuário deve poder ler noticias |
+| RF06 | O usuário deve poder coletar Ribons |
+| RF07 | O usuário deve poder doar Ribons |
+| RF08 | O usuário deve poder escolher pra que causa ele estará doando |
+| RF09 | O usuário deve poder visualizar o comprovante de doações |
+| RF10 | O usuário deve poder visualizar seu perfil |
+| RF11 | O usuário deve poder vizualizar doações feitas|
+| RF12 | O usuário deve poder vizualizar pra quais instituições são feitas as doações |
+| RF13 | O usuário deve poder comprar Ribons |
+| RF14 | O usuário deve poder conversar com a equipe |
+| RF15 | O usuário deve poder visualizar as perguntas frequentes em relação ao app |
 | RF16 | O usuário deve poder ler politica de privacidade |
-
-
-
