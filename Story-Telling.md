@@ -11,5 +11,10 @@ O objetivo desse método é escrever uma história mais próxima possivel da exp
 # Metodologia
 Para este Story Telling foi convidada uma pessoa próxima a um membro do grupo onde contou como foi sua experiência ao ultizar o App pela primeira vez.
 
-
+# Story Telling 1
 [StoryTelling de uma usária usando o app pela primeira vez](https://github.com/requisitos-2019-1/Ribon/blob/master/Elicitacao/StoryTelling/StoryTelling.md)
+
+# Referências
+Alves. Vinicius Cunha, Storytelling – O que é e como criar uma boa história para a sua empresa, Disponível em: <https://migreseunegocio.com.br/storytelling> 
+
+Coelho, Victor, StoryTelling, Disponível em: <https://github.com/victorhdcoelho/Requisitos-uber-2018.2/wiki/StoryTelling>
