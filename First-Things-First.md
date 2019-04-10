@@ -45,3 +45,5 @@ Ao utilizar a técnica de priorização de requisitos, o objetivo a se alcançar
 | O aplicativo deve ser capaz de determinar se o app foi acessado através de um link e determinar o endereço deste site      | 3                  | 2                   | 5           | 1,437%    | 3              | 3,448%    | 3              | 3,409%    | 0,210      |
 | O aplicativo deve poder coletar a duração das sessões do usuário                                                           | 2                  | 1                   | 3           | 0,862%    | 2              | 2,299%    | 3              | 3,409%    | 0,151      |
 | **TOTAIS**                                                                                                                     | **191**                | **157**                 | **348**         | **100**       | **87**             | **100**       | **88**             | **100**       |            |
+
+## Referências
