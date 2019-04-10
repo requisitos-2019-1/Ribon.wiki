@@ -46,4 +46,4 @@ Ao utilizar a técnica de priorização de requisitos, o objetivo a se alcançar
 | O aplicativo deve poder coletar a duração das sessões do usuário                                                           | 2                  | 1                   | 3           | 0,862%    | 2              | 2,299%    | 3              | 3,409%    | 0,151      |
 | **TOTAIS**                                                                                                                     | **191**                | **157**                 | **348**         | **100**       | **87**             | **100**       | **88**             | **100**       |            |
 
-## Referências
+## 4. Referências
