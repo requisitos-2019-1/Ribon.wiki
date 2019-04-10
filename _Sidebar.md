@@ -17,5 +17,5 @@
 
 ### Priorização
 * [MoSCoW](https://github.com/requisitos-2019-1/Ribon/wiki/MoSCoW)
-* [Tabela geral de requisitos](Link aqui)
+* [Tabela geral de requisitos](https://github.com/requisitos-2019-1/Ribon/wiki/Tabela-Geral-de-Requisitos)
 
