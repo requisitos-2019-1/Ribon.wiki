@@ -1,3 +1,17 @@
+## Introdução
+
+Uma das mais importantes partes em uma baseline de requisitos é a parte de priorização. Essa parte é responsável não apenas por eliminar requisitos menos significativos mas também por estabelecer e dar embassamento para a escolha daquele requisitos que irão para o processo de desenvolvimento de alguma funcionalidade e/ou melhoria de algum processo dentro do problema em questão. Então, graças a isso foi visto a necessidade de escolher um dos muitos métodos de priorização. Dentre esses métodos um dos mais conhecidos e que vai ser usado nesse modulo da disciplina é o **MoSCoW**.
+O **MoSCoW** é uma técnica para ajuda de priorização de itens, escopo, requisitos, classificação de mudanças.
+
+## Metodologia
+
+O MoSCoW é dividido em 4 partes:
+
+* **Must**: Que consiste em tudo que é imprencidível para o escopo do projeto. Que sejam funcionalidades bases do seu projeto.
+* **Should**: Tudo que é importante para o escopo do projeto mas caso não tenha o produto não perderá seu valor de negócio.
+* **Could**: Itens opcionais para a aplicação que são muito das vezes usado para agradar o cliente com funcionalidades extras.
+* **Won't**: Tudo aquilo que será descartado da aplicação, ou seja, não será desenvolvido.
+
 | ID | Requisitos | Descrição | Valor de Negócio | Prioridade |
 |---|---|---|---|---|
 | 1  | O usuário dever poder criar conta                                                                                          | Como um usuário do app eu gostaria de poder criar uma  conta para realizar doações                                          | Must   | Alta  |
@@ -29,6 +43,4 @@
 | 27 | O aplicativo deve ser capaz de Identificar o dispositivo utilizado                                                         | Como o aplicativo deve ... para ...                                                                                         | Could  | Média |
 | 28 | O aplicativo deve ser capaz de proteger informações do usuário                                                             | Como o aplicativo deve proteger as informações do usuário para que ele se sinta seguro                                      | Must   | Alta  |
 | 29 | O aplicativo deve ser capaz de repassar informações dos usuários                                                           | Como o aplicativo deve ... para ...                                                                                         | Must   | Alta  |
-| 30 | O aplicativo deve ser capaz de retornar o sucesso da doação feita pelo usuário                                             | Como o aplicativo deve ... para ...                                                                                         | Must   | Alta  |
-| 31 | O usuário deve ser esclarecido sobre como o app funciona pela primeira vez                                                 | Como o aplicativo deve ... para ...                                                                                         | Should | Média |
-| 32 | O aplicativo deve possibilitar o compartilhamento de histórias                                                             | Como o aplicativo deve possibilitar o compartilhamento de histórias para amigos, conecidos ou quem desejarmos                                                                                         | Must   | Alta  |
+
