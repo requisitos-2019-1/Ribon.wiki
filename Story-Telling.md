@@ -1,3 +1,7 @@
+| Data | Versão | Descrição | Autor |
+|---|---|---|---|
+| 07/04/2019 | 1.0 | Adicionando story telling | Victor Rodrigues |
+
 # Introdução
 StoryTelling é uma técnica que se baseia na utilização de histórias de pessoas sobre experiencias que tiveram usando a aplicação proposta.
 
