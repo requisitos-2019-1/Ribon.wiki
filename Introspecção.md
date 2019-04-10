@@ -1,9 +1,9 @@
 | Data | Versão | Descrição | Autor |
 |---|---|---|---|
-| 10/04/1996 | 1.0 | Adicionando introdução, objetivo e metodologia | Lucas Kishima |
-| 10/04/1996 | 1.1 | Adicionando introspecção do ponto de vista do cliente | Lucas Kishima |
-| 10/04/1996 | 1.2 | Adicionando introspecção do ponto de vista do patrocinador  | Lucas Kishima |
-| 10/04/1996 | 1.3 | Adicionando introspecção do ponto de vista do usuário  | Lucas Kishima |
+| 10/04/2019 | 1.0 | Adicionando introdução, objetivo e metodologia | Lucas Kishima |
+| 10/04/2019 | 1.1 | Adicionando introspecção do ponto de vista do cliente | Lucas Kishima |
+| 10/04/2019 | 1.2 | Adicionando introspecção do ponto de vista do patrocinador  | Lucas Kishima |
+| 10/04/2019 | 1.3 | Adicionando introspecção do ponto de vista do usuário  | Lucas Kishima |
 
 
 # 1. Introdução
