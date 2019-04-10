@@ -13,7 +13,7 @@
 * [Story Telling](https://github.com/requisitos-2019-1/Ribon/wiki/Story-Telling)
 * [Observação/Análise de Protocolo](https://github.com/requisitos-2019-1/Ribon/wiki/Observa%C3%A7%C3%A3o---An%C3%A1lise-de-Protocolo)
 * [Introspecção](https://github.com/requisitos-2019-1/Ribon/wiki/Introspec%C3%A7%C3%A3o)
-* [Questionário](https://docs.google.com/forms/d/e/1FAIpQLSd0-VWmhA_XfhRhb5f9z9NOYuP5wubgys_WVBeuVe9YvhWpFw/viewform)
+* [Questionário](https://github.com/requisitos-2019-1/Ribon/wiki/Question%C3%A1rio)
 
 ### Priorização
 * [MoSCoW](https://github.com/requisitos-2019-1/Ribon/wiki/MoSCoW)
