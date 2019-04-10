@@ -47,3 +47,4 @@ Ao utilizar a técnica de priorização de requisitos, o objetivo a se alcançar
 | **TOTAIS**                                                                                                                     | **191**                | **157**                 | **348**         | **100**       | **87**             | **100**       | **88**             | **100**       |            |
 
 ## 4. Referências
+ - Requisitos - Aula 07. Mauricio Serrano e Milene Serrano
