@@ -7,4 +7,5 @@
 
 * [Story Telling](https://github.com/requisitos-2019-1/Ribon/wiki/Story-Telling)
 * [Observação/Análise de Protocolo](https://github.com/requisitos-2019-1/Ribon/wiki/Observa%C3%A7%C3%A3o---An%C3%A1lise-de-Protocolo)
+* [MoSCoW](https://github.com/requisitos-2019-1/Ribon/wiki/MoSCoW)
 
