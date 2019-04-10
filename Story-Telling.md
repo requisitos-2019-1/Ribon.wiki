@@ -16,9 +16,13 @@ Para este Story Telling foi convidada uma pessoa próxima a um membro do grupo o
 
 | ID | Requisito |
 |---|---|
-| RF30 | O aplicativo deve ser capaz de retornar o sucesso da doação feita pelo usuário |
-| RF31 | O usuário deve ser esclarecido sobre como o app funciona pela primeira vez |
-| RF32 | O aplicativo deve possibilitar o compartilhamento de histórias |
+| 01 | O aplicativo deve ser capaz de retornar o sucesso da doação feita pelo usuário |
+| 02 | O usuário deve ser esclarecido sobre como o app funciona pela primeira vez |
+| 03 | O aplicativo deve possibilitar o compartilhamento de histórias |
+| 04 | O usuário deve poder realizar login |
+| 05 | O usuário deve poder viauslizar seu históricos de doações |
+| 06 | O usuário deve pode consultar seu saldo de ribons |
+| 07 | O usuário deve poder coletar ribons |
 
 # Referências
 Alves. Vinicius Cunha, Storytelling – O que é e como criar uma boa história para a sua empresa, Disponível em: <https://migreseunegocio.com.br/storytelling> 
