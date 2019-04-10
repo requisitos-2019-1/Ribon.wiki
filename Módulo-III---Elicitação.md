@@ -16,4 +16,4 @@ Estimula a interação interpessoal e geração de novas ideias para o projeto.
 
 ## 3. Metodologias
 
-Serão utilizados nesse módulo o Story Telling, Questionários, MoSCoW e Priorização.
+Serão utilizados nesse módulo o [Story Telling](https://github.com/requisitos-2019-1/Ribon/wiki/Story-Telling), Questionários, MoSCoW e Priorização.
