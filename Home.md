@@ -1,4 +1,5 @@
-![](https://github.com/requisitos-2019-1/Ribon/blob/master/imagens/logo-ribon.png)
+
+![Ribon](https://github.com/requisitos-2019-1/Ribon/blob/master/imagens/logo-ribon.png)
 
 Repositório contendo os artefatos gerados durante a disciplina de Requisitos de Software, ministrada no curso de Engenharia de Software da Universidade de Brasília.
 
