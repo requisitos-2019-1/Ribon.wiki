@@ -1,8 +1,8 @@
 | Data | Versão | Descrição | Autor |
 |---|---|---|---|
-| 09/04/1996 | 1.0 | Adicionando introdução | Lucas Kishima |
-| 09/04/1996 | 1.1 | Editando a introdução e adicionando objetivo e metodologia| Lucas Kishima |
-| 09/04/1996 | 1.2 | Adicionando observação e análise de protocolo| Lucas Kishima |
+| 09/04/2019 | 1.0 | Adicionando introdução | Lucas Kishima |
+| 09/04/2019 | 1.1 | Editando a introdução e adicionando objetivo e metodologia| Lucas Kishima |
+| 09/04/2019 | 1.2 | Adicionando observação e análise de protocolo| Lucas Kishima |
 
 
 # 1. Introdução
