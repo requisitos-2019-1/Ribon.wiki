@@ -7,8 +7,8 @@ Repositório contendo os artefatos gerados durante a disciplina de Requisitos de
 
 | Nome  | GitHub |
 | ------------- | ------------- |
-| Lucas Kishima  | [@lucaskishima](github.com/lucaskishima) |
-| Guilherme de Lyra  | [@guilhermedelyra](github.com/guilhermedelyra) |
-| Victor Rodrigues Silva | [@VictorRodriguesS0](github.com/VictorRodriguesS0) |
-| Rafael Santos Teodosio  | [@rafaelteodosio](github.com/rafaelteodosio) |
-| Henrique Martins  | [@Henrike100](github.com/Henrike100) |
+| Lucas Kishima  | [@lucaskishima](https://github.com/lucaskishima) |
+| Guilherme de Lyra  | [@guilhermedelyra](https://github.com/guilhermedelyra) |
+| Victor Rodrigues Silva | [@VictorRodriguesS0](https://github.com/VictorRodriguesS0) |
+| Rafael Santos Teodosio  | [@rafaelteodosio](https://github.com/rafaelteodosio) |
+| Henrique Martins  | [@Henrike100](https://github.com/Henrike100) |
