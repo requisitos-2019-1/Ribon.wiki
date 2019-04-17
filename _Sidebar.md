@@ -19,3 +19,6 @@
 * [MoSCoW](https://github.com/requisitos-2019-1/Ribon/wiki/MoSCoW)
 * [First Things First](https://github.com/requisitos-2019-1/Ribon/wiki/First-Things-First)
 
+### Tste
+* [Teste](https://github.com/requisitos-2019-1/Ribon/wiki/Teste)
+
