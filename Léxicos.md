@@ -20,3 +20,4 @@ Os integrantes do grupo levantaram os termos importantes no meio da aplicação.
 * [L06 - Fortificação alimentar](https://github.com/requisitos-2019-1/Ribon/wiki/(L%C3%A9xico)Fortifica%C3%A7%C3%A3o-alimentar)
 * [L07 - Medicamentos](https://github.com/requisitos-2019-1/Ribon/wiki/(L%C3%A9xico)Medicamentos)
 * [L08 - Saúde básica](https://github.com/requisitos-2019-1/Ribon/wiki/(L%C3%A9xico)Sa%C3%BAde-b%C3%A1sica)
+* [L09 - Comprovante de doações](https://github.com/requisitos-2019-1/Ribon/wiki/(L%C3%A9xico)Comprovante-de-doa%C3%A7%C3%B5es)
