@@ -28,6 +28,8 @@ O aplicativo foi utilizado e foram realizadas identificações de cenários de t
 - [Cenário 010 - Ver Causas](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Cenarios/Ver_Causas.md)
 - [Cenário 011 - Verificar Comprovantes](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Cenarios/Verificar_comprovantes.md)
 - [Cenário 012 - Visualizar ONGs](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Cenarios/Visualizar_ong.md)
+- [Cenário 013 - Doar Medicamentos](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Cenarios/Doar_medicamentos.md)
+- [Cenário 014 - Doar Saúde Básica](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Cenarios/Doar_saude_basica.md)
 
 ## Referências
 
