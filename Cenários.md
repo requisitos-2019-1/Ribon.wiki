@@ -15,3 +15,4 @@ Este documento tem como objetivo apresentar os cenários identificados na utiliz
 O aplicativo foi utilizado e foram realizadas identificações de cenários de todas as funcionalidades do app.
 
 ## Cenários
+
