@@ -46,3 +46,8 @@ Os integrantes do grupo levantaram os termos importantes no meio da aplicação.
 - [L29 - Smartphone](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/Smartphone.md)
 - [L30 - Tutorial](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/Tutorial_do_app.md)
 - [L31 - Usuário](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/Usu%C3%A1rio.md)
+
+## Referências
+> SERRANO, Maurício; SERRANO, Milene. Requisitos - Aula 10, 35 Slides. 1º/2019. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
+
+> https://github.com/victorhdcoelho/Requisitos-uber-2018.2/wiki/L%C3%A9xicos
