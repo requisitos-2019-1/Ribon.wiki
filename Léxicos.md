@@ -40,7 +40,7 @@ Os integrantes do grupo levantaram os termos importantes no meio da aplicação.
 - [L24 - Problemas com o Smartphone](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/Problemas_com_o_Smartphone.md)
 - [L25 - Project Healthy Children](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/Project_Healthy_Children.md)
 - [L26 - Ribon](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/Ribon.md)
-- [L26.1 - Moeda Ribon](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/Moeda_Ribon.md)
+- [L26.1 - Moeda Ribon](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/Moeda_Ribon.md)  - Modelo não evoluído - Integrado ao L26.
 - [L27 - Saúde Básica](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/Saude_basica.md)
 - [L28 - Schistosomiasis Control Initiative](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/Schistosomiasis_Control_Initiative.md)
 - [L29 - Smartphone](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/Smartphone.md)
