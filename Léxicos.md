@@ -14,4 +14,9 @@ Os integrantes do grupo levantaram os termos importantes no meio da aplicação.
 
 # 4. Léxicos
 * [L01 - História](https://github.com/requisitos-2019-1/Ribon/wiki/(L%C3%A9xico)Hist%C3%B3ria)
-* [L02 - Doar](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/Doar.md)
+* [L02 - Doar](https://github.com/requisitos-2019-1/Ribon/wiki/(L%C3%A9xico)Doar)
+* [L04 - Ribon](https://github.com/requisitos-2019-1/Ribon/wiki/(L%C3%A9xico)Ribon)
+* [L05 - Água potável](https://github.com/requisitos-2019-1/Ribon/wiki/(L%C3%A9xico)%C3%81gua-pot%C3%A1vel)
+* [L06 - Fortificação alimentar](https://github.com/requisitos-2019-1/Ribon/wiki/(L%C3%A9xico)Fortifica%C3%A7%C3%A3o-alimentar)
+* [L07 - Medicamentos](https://github.com/requisitos-2019-1/Ribon/wiki/(L%C3%A9xico)Medicamentos)
+* [L08 - Saúde básica](https://github.com/requisitos-2019-1/Ribon/wiki/(L%C3%A9xico)Sa%C3%BAde-b%C3%A1sica)
