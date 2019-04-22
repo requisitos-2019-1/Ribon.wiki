@@ -34,3 +34,4 @@ O aplicativo foi utilizado e foram realizadas identificações de cenários de t
 
 ## Referências
 > SERRANO, Maurício; SERRANO, Milene. Requisitos - Aula 10, 35 Slides. 1º/2019. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
+> https://github.com/victorhdcoelho/Requisitos-uber-2018.2/wiki/Cen%C3%A1rios
