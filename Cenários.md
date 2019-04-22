@@ -16,3 +16,5 @@ O aplicativo foi utilizado e foram realizadas identificações de cenários de t
 
 ## Cenários
 
+## Referências
+
