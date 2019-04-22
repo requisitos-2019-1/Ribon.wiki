@@ -15,8 +15,8 @@
 
 ## Impacto:
 
-- Os Ribons doados para essa causa são convertidos em dinheiro e enviado à Project Healthy Children.
-- Cada doação para esta causa custa 110 Ribons para o usuário.
+- Os [Ribons](https://github.com/requisitos-2019-1/Ribon/wiki/(L%C3%A9xico)Ribon) doados para essa causa são convertidos em dinheiro e enviado à Project Healthy Children.
+- Cada doação para esta causa custa 110 [Ribons](https://github.com/requisitos-2019-1/Ribon/wiki/(L%C3%A9xico)Ribon) para o usuário.
 - Cada doação para esta causa ajuda uma criança com 8 dias de fortificação alimentar.
 
 
