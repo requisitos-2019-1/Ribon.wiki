@@ -13,5 +13,5 @@ O objetivo deste documento é apresentar e descrever os principais termos utiliz
 Os integrantes do grupo levantaram os termos importantes no meio da aplicação. Cada um desses léxicos levantados é descrito com noção e impacto. 
 
 # 4. Léxicos
-* [L01 - História](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/Historia.md)
+* [L01 - História](https://github.com/requisitos-2019-1/Ribon/wiki/(L%C3%A9xico)Hist%C3%B3ria)
 * [L02 - Doar](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/Doar.md)
