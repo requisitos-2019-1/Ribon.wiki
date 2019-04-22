@@ -11,3 +11,6 @@ O objetivo deste documento é apresentar e descrever os principais termos utiliz
   
 # 3. Metodologia
 Os integrantes do grupo levantaram os termos importantes no meio da aplicação. Cada um desses léxicos levantados é descrito com noção e impacto. 
+
+# 4. Léxicos
+* [L01 - História](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/Historia.md)
