@@ -16,7 +16,7 @@
 
 ## Impacto:
 
-- O usuário ganha [Ribons](https://github.com/requisitos-2019-1/Ribon/wiki/(L%C3%A9xico)Ribon).
+- O usuário ganha Ribons.
 - O usuário doa Ribons.
 - A empresa converte Ribons doados em dinheiro real.
 - O aplicativo ajuda comunidades carentes.
