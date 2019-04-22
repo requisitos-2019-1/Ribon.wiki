@@ -22,4 +22,4 @@
 ## [Módulo IV - Modelagem](https://github.com/requisitos-2019-1/Ribon/wiki/M%C3%B3dulo-IV---Modelagem)
 
 * [Cenários](https://github.com/requisitos-2019-1/Ribon/wiki/Cen%C3%A1rios)
-* [Léxicos](https://github.com/requisitos-2019-1/Ribon/wiki/L%C3%E1xicos)
+* [Léxicos](https://github.com/requisitos-2019-1/Ribon/wiki/L%C3%A9xicos)
