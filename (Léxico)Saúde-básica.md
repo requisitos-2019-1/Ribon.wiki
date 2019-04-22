@@ -15,8 +15,8 @@
 
 ## Impacto:
 
-- Os Ribons doados para essa causa são convertidos em dinheiro e enviado à Living Goods.
-- Cada doação para esta causa custa 100 Ribons para o usuário.
+- Os [Ribons](https://github.com/requisitos-2019-1/Ribon/wiki/(L%C3%A9xico)Ribon) doados para essa causa são convertidos em dinheiro e enviado à [Living Goods](https://github.com/requisitos-2019-1/Ribon/wiki/(L%C3%A9xico)Living-Goods).
+- Cada doação para esta causa custa 100 [Ribons](https://github.com/requisitos-2019-1/Ribon/wiki/(L%C3%A9xico)Ribon) para o usuário.
 - Cada doação para esta causa ajuda com 1 dia de atendimento e produtos de saúde.
 
 
