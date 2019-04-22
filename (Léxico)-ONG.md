@@ -1,8 +1,9 @@
 | Data | Versão | Descrição | Autor |
 |---|---|---|---|
 | 23/04/2019 | 1.0 | Criação do léxico  | Lucas Kishima |
+| 23/04/2019 | 1.1 | Adicionando sinonimos  | Victor Rodrigues |
 
-## Título: ONG
+# Título: ONG
 
 ## Classificação:
 
@@ -21,5 +22,6 @@
 
 ## Sinônimos:
 
+- ONGs.
 - Organização não governamental.
 - Órgão social sem fins lucrativos.
