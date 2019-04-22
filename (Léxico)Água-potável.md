@@ -15,7 +15,7 @@
 
 ## Impacto:
 
-- Os Ribons doados para essa causa são convertidos em dinheiro e enviado à Evidence Action.
+- Os [Ribons](https://github.com/requisitos-2019-1/Ribon/wiki/(L%C3%A9xico)Ribon) doados para essa causa são convertidos em dinheiro e enviado à Evidence Action.
 - Cada doação para esta causa custa 70 Ribons para o usuário.
 - Cada doação para esta causa ajuda uma pessoa com um dia de água potável.
 
