@@ -14,3 +14,4 @@ Os integrantes do grupo levantaram os termos importantes no meio da aplicação.
 
 # 4. Léxicos
 * [L01 - História](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/Historia.md)
+* [L02 - Doar](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/Doar.md)
