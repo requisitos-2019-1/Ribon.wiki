@@ -4,16 +4,19 @@
 | 22/04/2019 | 2.0 | Arrumando Léxicos | Henrique Martins |
 
 
-# 1. Introdução
+# Introdução
 A modelagem é uma maneira de representar os atributos de um software visualmente, com intuito de facilitar a compreensão de aspectos que podem ser mais abstratos. Uma das técnicas de modelagem bastante difundida é o Léxico, que reúne os termos peculiares utilizados no meio social da aplicação em questão.
   
-# 2. Objetivo 
+# Objetivo 
 O objetivo deste documento é apresentar e descrever os principais termos utilizados no meio social da Ribon.
   
-# 3. Metodologia
+# Metodologia
 Os integrantes do grupo levantaram os termos importantes no meio da aplicação. Cada um desses léxicos levantados é descrito com noção e impacto. 
 
-# 4. Léxicos
+# Modelo
+Para padronização do projeto, iremos seguir [este modelo](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Modelos/ModeloLexicos.md) para elaboração dos cenários.
+
+# Léxicos
 - [L01 - Água Potável](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/Agua_potavel.md)
 - [L02 - Aplicativo](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/Aplicativo.md)
 - [L03 - Aplicativo não Funciona](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/Aplicativo_nao_Funciona.md)
@@ -47,7 +50,7 @@ Os integrantes do grupo levantaram os termos importantes no meio da aplicação.
 - [L30 - Tutorial](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/Tutorial_do_app.md)
 - [L31 - Usuário](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/Usu%C3%A1rio.md)
 
-## Referências
+# Referências
 > SERRANO, Maurício; SERRANO, Milene. Requisitos - Aula 10, 35 Slides. 1º/2019. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
 
 > https://github.com/victorhdcoelho/Requisitos-uber-2018.2/wiki/L%C3%A9xicos
