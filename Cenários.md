@@ -16,7 +16,7 @@ Este documento tem como objetivo apresentar os cenários identificados na utiliz
 O aplicativo foi utilizado e foram realizadas identificações de cenários de todas as funcionalidades do app.
 
 ## Modelo
-Para padronização do projeto, iremos seguir [este modelo]() para elaboração dos cenários.
+Para padronização do projeto, iremos seguir [este modelo](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Modelos/ModeloCenarios.md) para elaboração dos cenários.
 
 
 ## Cenários
