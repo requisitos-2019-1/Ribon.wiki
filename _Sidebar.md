@@ -28,5 +28,5 @@
 
 ### Modelagem Tradicional
 
-*[Casos de uso](https://github.com/requisitos-2019-1/Ribon/wiki/Casos-de-uso)
-*[Especificação suplementar](https://github.com/requisitos-2019-1/Ribon/wiki/Especifica%C3%A7%C3%A3o-suplementar) 
+* [Casos de uso](https://github.com/requisitos-2019-1/Ribon/wiki/Casos-de-uso)
+* [Especificação suplementar](https://github.com/requisitos-2019-1/Ribon/wiki/Especifica%C3%A7%C3%A3o-suplementar) 
