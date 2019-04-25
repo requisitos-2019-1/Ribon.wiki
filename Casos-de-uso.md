@@ -16,9 +16,9 @@ Os diagramas de caso de uso devem ser elaborados com base no modelo padrão disp
 
 # Casos de Uso
 
-* UC01 - Coletar Ribon Diário
-* UC02 - Comprar Ribons
-* UC03 - Convidar Amigos
+* [UC01 - Coletar Ribon Diário](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Casos_de_uso/UC01.md)
+* [UC02 - Comprar Ribons](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Casos_de_uso/UC02.md)
+* [UC03 - Convidar Amigos](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Casos_de_uso/UC03.md)
 * UC04 - Criar Conta
 * UC05 - Doar Fortificação Alimentar
 * UC06 - Doar Água Potável
