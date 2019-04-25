@@ -16,15 +16,15 @@ Os diagramas de caso de uso devem ser elaborados com base no modelo padrão disp
 
 # Casos de Uso
 
-* UC1 - Coletar Ribon Diário
-* UC2 - Comprar Ribons
-* UC3 - Convidar Amigos
-* UC4 - Criar Conta
-* UC5 - Doar Fortificação Alimentar
-* UC6 - Doar Água Potável
-* UC7 - Doar Ribons
-* UC8 - Escolher Causa
-* UC9 - Ler Histórias
+* UC01 - Coletar Ribon Diário
+* UC02 - Comprar Ribons
+* UC03 - Convidar Amigos
+* UC04 - Criar Conta
+* UC05 - Doar Fortificação Alimentar
+* UC06 - Doar Água Potável
+* UC07 - Doar Ribons
+* UC08 - Escolher Causa
+* UC09 - Ler Histórias
 * UC10 - Ver Causas
 * UC11 - Verificar Comprovantes
 * UC12 - Visualizar ONGs
