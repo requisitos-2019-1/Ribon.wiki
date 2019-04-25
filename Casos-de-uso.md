@@ -30,6 +30,7 @@ Os diagramas de caso de uso devem ser elaborados com base no modelo padrão disp
 * UC12 - Visualizar ONGs
 * UC13 - Doar Medicamentos
 * UC14 - Doar Saúde Básica
+* UC15 - Realizar Login --------- Fazer o cenário correspondente e o caso de uso
 
 # Conclusão
 
