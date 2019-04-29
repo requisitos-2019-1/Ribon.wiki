@@ -55,9 +55,42 @@ Os diagramas de caso de uso devem ser elaborados com base no modelo padrão disp
 
 
 # Referencias
-
+### Slides
+------
 > SERRANO, Maurício; SERRANO, Milene. Requisitos - Aula 15. 2º/2018. 40 slides. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
 
-> UML Use Case Diagrams. Disponível em: <https://www.uml-diagrams.org/use-case-diagrams.html> - Acesso em 24de abril de 2019.
 
-> UML Use Case Include. Disponível em: <https://www.uml-diagrams.org/use-case-include.html> - Acesso em 24 de abril de 2019.
+### Livros
+------
+> https://ieeecs-media.computer.org/media/education/swebok/swebok-v3.pdf
+
+> https://hientl.files.wordpress.com/2011/12/tnyc_discovering-require.pdf
+
+
+### Links
+------
+#### Dicas sobre casos de uso em geral
+> https://www.uml-diagrams.org/use-case-diagrams.html
+
+> https://creately.com/blog/diagrams/use-case-diagram-tutorial/
+
+> https://creately.com/blog/diagrams/use-case-diagram-relationships/
+
+> https://www.wikihow.com/Write-a-Use-Case
+
+> http://www.gatherspace.com/use-case-examples/
+
+> http://casecomplete.com/lessons/writing-use-cases
+
+> https://knowhow.visual-paradigm.com/uml/10-use-case-diagram-tips/
+
+> https://stackoverflow.com/questions/1696927/whats-is-the-difference-between-include-and-extend-in-use-case-diagram
+
+#### Referências sobre PlantUML
+> https://www.codeproject.com/Articles/1278703/UML-Made-Easy-with-PlantUML-VS-Code
+
+> http://plantuml.com/use-case-diagram
+
+> https://www.mitrais.com/news-updates/lets-meet-plantuml/
+
+> https://real-world-plantuml.com/?type=usecase
