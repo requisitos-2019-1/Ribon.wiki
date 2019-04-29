@@ -8,7 +8,7 @@
 | 28/04/2019 | 1.5 |  Adicionando Restrições de Design| Rafael Teodosio |
 | 28/04/2019 | 1.6 |  Adicionando Requisitos de Sistema de Ajuda| Rafael Teodosio |
 | 28/04/2019 | 1.7 |  Adicionando Componentes Comprados| Rafael Teodosio |
-| 28/04/2019 | 1.8 |  Adicionando Referências| Rafael Teodosio |
+| 28/04/2019 | [1.8](https://github.com/requisitos-2019-1/Ribon/wiki/Especifica%C3%A7%C3%A3o-suplementar/e033ce9b26463025a5a721fc8f6934018f0da80f) |  Adicionando Referências| Rafael Teodosio |
 
 # 1. Introdução
 Este documento reúne e descreve os requisitos não-funcionais do sistema. Os requisitos não-funcionais são aqueles que não necessariamente estão relacionados com alguma funcionalidade do projeto, porém são necessários para o sucesso da aplicação. Tais requisitos descrevem não o que o software fará, mas como ele fará.  Dentre estes requisitos estão incluídos:
