@@ -1,6 +1,6 @@
 | Data | Versão | Descrição | Autor |
 |---|---|---|---|
-| 28/04/2019 | 1.0 | Adicionando introdução, finalidade e escopo| Lucas Kishima |
+| 28/04/2019 | [1.0](https://github.com/requisitos-2019-1/Ribon/wiki/Especifica%C3%A7%C3%A3o-suplementar/e033ce9b26463025a5a721fc8f6934018f0da80f) | Adicionando introdução, finalidade e escopo | Lucas Kishima |
 | 28/04/2019 | 1.1 |  Adicionando Requisitos de usabilidade| Lucas kishima |
 | 28/04/2019 | 1.2 |  Adicionando Requisitos de confiabilidade| Lucas kishima |
 | 28/04/2019 | 1.3 |  Adicionando Requisitos de desempenho| Rafael Teodosio |
