@@ -8,7 +8,7 @@ A execução dos diagramas de caso de uso tem como objetivo aplicar a modelagem 
 
 # Metodologia
 
-O desenvolvimento dos diagramas se constituiu da seguinte maneira: Via telegram, os integrantes do grupo separam seus respectivos cenários e a partir deles foram feitos diagramas de uso para ilustrar a utilização do aplicativo. Após a divisão de atividades, os alunos desenvolveram os diagramas na ferramenta [draw.io](https://www.draw.io/), seguindo o modelo padrão desenvolvido préviamente pelo grupo através da [issue #3](https://github.com/requisitos-2019-1/Ribon/issues/3).
+O desenvolvimento dos diagramas se constituiu da seguinte maneira: Via telegram, os integrantes do grupo separam seus respectivos cenários e a partir deles foram feitos diagramas de uso para ilustrar a utilização do aplicativo. Após a divisão de atividades, os alunos desenvolveram os diagramas na ferramenta [***Ferramenta***](), seguindo o modelo padrão desenvolvido préviamente pelo grupo através da [issue #3](https://github.com/requisitos-2019-1/Ribon/issues/3).
 
 # Modelo
 
@@ -16,21 +16,27 @@ Os diagramas de caso de uso devem ser elaborados com base no modelo padrão disp
 
 # Casos de Uso
 
-* [UC01 - Coletar Ribon Diário](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Casos_de_uso/UC01.md)
-* [UC02 - Comprar Ribons](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Casos_de_uso/UC02.md)
-* [UC03 - Convidar Amigos](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Casos_de_uso/UC03.md)
-* UC04 - Criar Conta
-* UC05 - Doar Fortificação Alimentar
-* UC06 - Doar Água Potável
-* UC07 - Doar Ribons
-* UC08 - Escolher Causa
-* UC09 - Ler Histórias
-* UC10 - Ver Causas
-* UC11 - Verificar Comprovantes
-* UC12 - Visualizar ONGs
-* UC13 - Doar Medicamentos
-* UC14 - Doar Saúde Básica
-* UC15 - Realizar Login --------- Fazer o cenário correspondente e o caso de uso
+- UC001 - [Visualizar Quantidade de Ribons](https://github.com/requisitos-2019-1/Ribon/tree/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD001_Doar_Ribons/UC001_Visualizar_Quantidade_de_Ribons.md)
+- UC002 - [Abrir Menu de Doações](https://github.com/requisitos-2019-1/Ribon/tree/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD001_Doar_Ribons/UC002_Abrir_Menu_de_Doações.md)
+- UC003 - [Selecionar Causa](https://github.com/requisitos-2019-1/Ribon/tree/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD001_Doar_Ribons/UC003_Selecionar_Causa.md)
+- UC004 - [Selecionar Água Potável](https://github.com/requisitos-2019-1/Ribon/tree/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD001_Doar_Ribons/UC004_Selecionar_Água_Potável.md)
+- UC005 - [Selecionar Fortificação Alimentação](https://github.com/requisitos-2019-1/Ribon/tree/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD001_Doar_Ribons/UC005_Selecionar_Fortificação_alimentar.md)
+- UC006 - [Selecionar Saúde Básica](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD001_Doar_Ribons/UC006_Selecionar_Sa%C3%BAde_B%C3%A1sica.md)
+- UC007 - [Selecionar Medicamentos](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD001_Doar_Ribons/UC007_Selecionar_Medicamentos.md)
+- UC008 - [Doar a Quantidade de Ribons Desejada](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD001_Doar_Ribons/UC008_Doar_a_Quantidade_de_Ribons_Desejada.md)
+- UC009 - [Atualizar Quantidade de Ribons](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD001_Doar_Ribons/UC009_Atualizar_Quantidade_de_Ribons.md)
+- UC010 - [Receber Doação](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD001_Doar_Ribons/UC010_Receber_Doa%C3%A7%C3%A3o.md)
+- UC011 - [Abrir Menu de Histórias](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD002_Ler_Historia/UC011_Abrir_Menu_de_Hist%C3%B3rias.md)
+- UC012 - [Selecionar História](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD002_Ler_Historia/UC012_Selecionar_Hist%C3%B3ria.md)
+- UC013 - [Compartilhar História](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD002_Ler_Historia/UC013_Compartilhar_Hist%C3%B3ria.md)
+- UC014 - [Coletar 100 Ribons](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD002_Ler_Historia/UC014_Coletar_100_Ribons.md)
+- UC015 - [Visitar Site de Origem da História](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD002_Ler_Historia/UC015_Visitar_Site_de_Origem_da_Hist%C3%B3ria.md)
+- UC016 - [Saber mais sobre Patrocinador](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD002_Ler_Historia/UC016_Saber_mais_sobre_Patrocinador.md)
+- UC018 - [Ver Causas](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD003_Visualizar_ONGs/UC018_Ver_Causas.md)
+- UC019 - [Verificar Comprovantes](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD003_Visualizar_ONGs/UC019_Verificar_Comprovantes.md)
+- UC020 - [Visualizar ONGs](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD003_Visualizar_ONGs/UC020_Visualizar_ONGs.md)
+
+
 
 # Conclusão
 
