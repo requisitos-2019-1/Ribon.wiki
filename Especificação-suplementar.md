@@ -13,7 +13,7 @@ Este documento tem como finalidade descrever os requisitos não-funcionais do si
 ## 1.2. Escopo
 Esta especificação define os requisitos não-funcionais associados à qualidade do sistema e além disso, apresenta restrições de Design, os requisitos de sistemas de ajuda e de documentação de usuário online, os componentes comprados, as interfaces do sistema, as observações legais e os padrões aplicáveis à Ribon.
 ## 1.3. Definições Acrônimos e Abreviações
-Disponíveis em [Léxicos](https://github.com/requisitos-2019-1/Ribon/wiki/L%C3%A9xicos)
+Disponíveis em [Léxicos](https://github.com/requisitos-2019-1/Ribon/wiki/L%C3%A9xicos).
 
 # 2. Usabilidade
 ## 2.1. RU01
