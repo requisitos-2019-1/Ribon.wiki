@@ -2,7 +2,14 @@
 |---|---|---|---|
 | 28/04/2019 | 1.0 | Adicionando introdução, finalidade e escopo| Lucas Kishima |
 | 28/04/2019 | 1.1 |  Adicionando Requisitos de usabilidade| Lucas kishima |
-| 28/04/2019 | 1.1 |  Adicionando Requisitos de confiabilidade| Lucas kishima |
+| 28/04/2019 | 1.2 |  Adicionando Requisitos de confiabilidade| Lucas kishima |
+| 28/04/2019 | 1.3 |  Adicionando Requisitos de desempenho| Rafael Teodosio |
+| 28/04/2019 | 1.4 |  Adicionando Suportabilidade| Rafael Teodosio |
+| 28/04/2019 | 1.5 |  Adicionando Restrições de Design| Rafael Teodosio |
+| 28/04/2019 | 1.6 |  Adicionando Requisitos de Sistema de Ajuda| Rafael Teodosio |
+| 28/04/2019 | 1.7 |  Adicionando Componentes Comprados| Rafael Teodosio |
+| 28/04/2019 | 1.8 |  Adicionando Referências| Rafael Teodosio |
+
 # 1. Introdução
 Este documento reúne e descreve os requisitos não-funcionais do sistema. Os requisitos não-funcionais são aqueles que não necessariamente estão relacionados com alguma funcionalidade do projeto, porém são necessários para o sucesso da aplicação. Tais requisitos descrevem não o que o software fará, mas como ele fará.  Dentre estes requisitos estão incluídos:
 - Os atributos de qualidade do sistema a ser criado, incluindo requisitos de usabilidade, desempenho e suportabilidade.
@@ -64,7 +71,7 @@ Deverá ser apresentado de maneira simples e interativa, para que todos os tipos
 A comunicação será feita através de notificações.
 
 
-# 12. Referências
+# 10. Referências
 - https://github.com/victorhdcoelho/Requisitos-uber-2018.2/wiki/Especifica%C3%A7%C3%A3o-Suplementar#7-Requisitos-de-Sistema-de-Ajuda-e-de-Documenta%C3%A7%C3%A3o-de-Usu%C3%A1rio-On-line
 
 - SERRANO, Maurício; SERRANO, Milene. Requisitos - Aula 13, 40 Slides. 1º/2019. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
