@@ -42,6 +42,7 @@ O sistema deve ser capaz proteger as informações do usuário de maneira que mi
 ## 3.2. RC02
 O sistema certificará os usuários que as doações feitas pelos mesmos realmente estão sendo realizadas.
 - Importância: ​ Essencial.
+
 # 4. Desempenho
 ## 4.1. RD01
 Acesso constante à internet: O aplicativo Ribon tem que ter acesso constante à internet para que possam ser feitos todas as requisições e processamentos necessários para usar o aplicativo.
@@ -52,3 +53,28 @@ Armazenamento interno e memória: O celular tem que ser capaz de comportar e faz
 
 # 5. Suportabilidade
 O aplicativo Ribon têm suporte apenas em dispositivos com versões superiores a Android 4.1 ou IOS 8.0 e que tenham acesso à internet.
+
+# 6. Restrições de Design
+O Aplicativo se adaptar ao tamanho da tela do dispositivo que o Usuário estiver utilizando. O padrão de cores para aplicação como objetivo proporcionar a sensação de calma e tranquilidade indo de acordo com o perfil do aplicativo. A disposição dos elementos e funcionalidades nas telas do aplicativo foram feitas de uma forma que o usuário tenha facilidade de usá-lo. O conjunto de telas do aplicativo do usuário foi criado de uma forma que destaca as histórias disponíveis possibilitando a Coleta de Ribons.
+ 
+# 7. Requisitos de Sistema de Ajuda e de Documentação de Usuário On-line
+O Aplicativo conta com um tutorial para auxiliar o usuário na utilização do aplicativo e solução de dúvidas, no funcionamento do sistema, e conta com um site dedicado a auxiliar no entendimento do app.
+
+# 8. Componentes Comprados
+O sistema Ribon utiliza histórias de terceiros para postar e coletar Ribons no aplicativo.
+ 
+# 9. Interfaces
+## 9.1. Usuário
+As interfaces apresentadas pela aplicação serão visualizadas através de um Celular.
+## 9.2. Hardware
+O hardware deverá ser capaz de se conectar à internet.
+## 9.3. Software
+Deverá ser apresentado de maneira simples e interativa, para que todos os tipos de Usuários consigam utilizar todo o software.
+## 9.4. Comunicação
+A comunicação será feita através de notificações.
+
+
+# 10. Referências
+- https://github.com/victorhdcoelho/Requisitos-uber-2018.2/wiki/Especifica%C3%A7%C3%A3o-Suplementar#7-Requisitos-de-Sistema-de-Ajuda-e-de-Documenta%C3%A7%C3%A3o-de-Usu%C3%A1rio-On-line
+
+- SERRANO, Maurício; SERRANO, Milene. Requisitos - Aula 13, 40 Slides. 1º/2019. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
