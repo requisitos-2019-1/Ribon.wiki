@@ -8,7 +8,7 @@ A execução dos diagramas de caso de uso tem como objetivo aplicar a modelagem 
 
 # Metodologia
 
-O desenvolvimento dos diagramas se constituiu da seguinte maneira: Via telegram, os integrantes do grupo separam seus respectivos cenários e a partir deles foram feitos diagramas de uso para ilustrar a utilização do aplicativo. Após a divisão de atividades, os alunos desenvolveram os diagramas na ferramenta [***Ferramenta***](), seguindo o modelo padrão desenvolvido préviamente pelo grupo através da [issue #3](https://github.com/requisitos-2019-1/Ribon/issues/3).
+O desenvolvimento dos diagramas se constituiu da seguinte maneira: Via telegram, os integrantes do grupo separam seus respectivos cenários e a partir deles foram feitos diagramas de uso para ilustrar a utilização do aplicativo. Após a divisão de atividades, os alunos desenvolveram os diagramas na ferramenta [Plant UML](http://plantuml.com/), seguindo o modelo padrão desenvolvido préviamente pelo grupo através da [issue #3](https://github.com/requisitos-2019-1/Ribon/issues/3).
 
 # Modelo
 
