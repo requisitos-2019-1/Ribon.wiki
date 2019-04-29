@@ -4,7 +4,7 @@
 | 28/04/2019 | 1.1 |  Adicionando Requisitos de usabilidade| Lucas kishima |
 | 28/04/2019 | 1.2 |  Adicionando Requisitos de confiabilidade| Lucas kishima |
 | 28/04/2019 | 1.3 |  Adicionando Requisitos de desempenho| Rafael Teodosio |
-| 28/04/2019 | 1.4 |  Adicionando Suportabilidade| Rafael Teodosio |
+| 28/04/2019 | [1.4](https://github.com/requisitos-2019-1/Ribon/wiki/Especifica%C3%A7%C3%A3o-suplementar/87741a3b4d8a7315ec29d3875f6a333fdcf86fce) |  Adicionando Suportabilidade| Rafael Teodosio |
 | 28/04/2019 | 1.5 |  Adicionando Restrições de Design| Rafael Teodosio |
 | 28/04/2019 | 1.6 |  Adicionando Requisitos de Sistema de Ajuda| Rafael Teodosio |
 | 28/04/2019 | 1.7 |  Adicionando Componentes Comprados| Rafael Teodosio |
