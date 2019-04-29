@@ -18,7 +18,7 @@ Os diagramas de caso de uso devem ser elaborados com base no modelo padrão disp
 - UCD001 - [Doar Ribons](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD001_Doar_Ribons/UCD001_Doar_Ribons.md)
 - UCD002 - [Ler Histórias](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD002_Ler_Historia/UCD002_Ler_Hist%C3%B3rias.md)
 - UCD003 - [Visualizar ONGs](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD003_Visualizar_ONGs/UCD003_Visualizar_ONGs.md)
-- UCD004 - [Visualizar ONGs](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD004_Receber_Ribons/UCD004_Receber_Ribons.md)
+- UCD004 - [Receber Ribons](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD004_Receber_Ribons/UCD004_Receber_Ribons.md)
   
 # Casos de Uso
 
