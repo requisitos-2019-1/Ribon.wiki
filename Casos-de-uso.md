@@ -42,7 +42,15 @@ Os diagramas de caso de uso devem ser elaborados com base no modelo padrão disp
 |UC018 |[Ver Causas](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD003_Visualizar_ONGs/UC018_Ver_Causas.md)|Usuário|
 |UC019 |[Verificar Comprovantes](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD003_Visualizar_ONGs/UC019_Verificar_Comprovantes.md)|Usuário|
 |UC020 |[Visualizar ONGs](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD003_Visualizar_ONGs/UC020_Visualizar_ONGs.md)|Usuário|
-
+|UC021 |[Abrir Perfil](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD004_Receber_Ribons/UC021_Abrir_Perfil.md)|Usuário|
+|UC022| [Convidar Amigos](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD004_Receber_Ribons/UC022_Convidar_Amigos.md) |Usuário|
+|UC023| [Coletar Ribons Após Conversão](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD004_Receber_Ribons/UC023_Coletar_Ribons_Ap%C3%B3s_Convers%C3%A3o.md) |Usuário, Convidado, Sistema|
+|UC024| [Coletar Presente Diário](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD004_Receber_Ribons/UC024_Coletar_Presente_Di%C3%A1rio.md) |Usuário|
+|UC025| [Comprar Ribons](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD004_Receber_Ribons/UC025_Comprar_Ribons.md) |Usuário|
+|UC026| [Escolher Pacote de Contribuição](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD004_Receber_Ribons/UC026_Escolher_Pacote_de_Contribui%C3%A7%C3%A3o.md) |Usuário|
+|UC027| [Preencher Dados de Cartão de Crédito](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD004_Receber_Ribons/UC027_Preencher_Dados_de_Cart%C3%A3o_de_Cr%C3%A9dito.md) |Usuário|
+|UC028| [Utilizar App Mediante Convite](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD004_Receber_Ribons/UC028_Utilizar_App_Mediante_Convite.md) |Usuário, Convidado|
+|UC029| [Finalizar Compra](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD004_Receber_Ribons/UC029_Finalizar_Compra.md) |Usuário, Sistema|
 
 
 # Referencias
