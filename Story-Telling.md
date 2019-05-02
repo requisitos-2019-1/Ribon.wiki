@@ -18,16 +18,16 @@ Para este Story Telling foi convidada uma pessoa próxima a um membro do grupo o
 
 | ID | Requisito |
 |---|---|
-| 01 | O aplicativo deve ser capaz de retornar o sucesso da doação feita pelo usuário |
-| 02 | O usuário deve ser esclarecido sobre como o app funciona pela primeira vez |
-| 03 | O aplicativo deve possibilitar o compartilhamento de histórias |
-| 04 | O usuário deve poder realizar login |
-| 05 | O usuário deve poder visualizar seu históricos de doações |
-| 06 | O usuário deve pode consultar seu saldo de ribons |
-| 07 | O usuário deve poder coletar ribons |
-| 08 | O usuário deve poder doar ribons |
-| 09 | O usuário deve poder comprar ribons |
-| 10 | O usuário deve poder verificar os comprovantes de doações |
+| ST01 | O aplicativo deve ser capaz de retornar o sucesso da doação feita pelo usuário |
+| ST02 | O usuário deve ser esclarecido sobre como o app funciona pela primeira vez |
+| ST03 | O aplicativo deve possibilitar o compartilhamento de histórias |
+| ST04 | O usuário deve poder realizar login |
+| ST05 | O usuário deve poder visualizar seu históricos de doações |
+| ST06 | O usuário deve pode consultar seu saldo de ribons |
+| ST07 | O usuário deve poder coletar ribons |
+| ST08 | O usuário deve poder doar ribons |
+| ST09 | O usuário deve poder comprar ribons |
+| ST10 | O usuário deve poder verificar os comprovantes de doações |
 
 # Referências
 Alves. Vinicius Cunha, Storytelling – O que é e como criar uma boa história para a sua empresa, Disponível em: <https://migreseunegocio.com.br/storytelling> 
