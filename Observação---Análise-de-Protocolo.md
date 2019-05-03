@@ -17,19 +17,19 @@ As técnicas mencionadas anteriormente foram realizadas através do uso do aplic
 # 4. Observação / Análise de Protocolo
 | ID | Requisito |
 |---|---|
-| RF01 | O usuário deve poder criar conta |
-| RF02 | O usuário deve poder se conectar com facebook |
-| RF03 | O usuário deve poder fazer login |
-| RF04 | O usuário deve poder visualizar um tutorial sobre o uso do app |
-| RF05 | O usuário deve poder ler noticias |
-| RF06 | O usuário deve poder coletar Ribons |
-| RF07 | O usuário deve poder doar Ribons |
-| RF08 | O usuário deve poder escolher pra que causa ele estará doando |
-| RF09 | O usuário deve poder visualizar o comprovante de doações |
-| RF10 | O usuário deve poder visualizar seu perfil |
-| RF11 | O usuário deve poder vizualizar doações feitas|
-| RF12 | O usuário deve poder vizualizar pra quais instituições são feitas as doações |
-| RF13 | O usuário deve poder comprar Ribons |
-| RF14 | O usuário deve poder conversar com a equipe |
-| RF15 | O usuário deve poder visualizar as perguntas frequentes em relação ao app |
-| RF16 | O usuário deve poder ler politica de privacidade |
+| RFOAP01 | O usuário deve poder criar conta |
+| RFOAP02 | O usuário deve poder se conectar com facebook |
+| RFOAP03 | O usuário deve poder fazer login |
+| RFOAP04 | O usuário deve poder visualizar um tutorial sobre o uso do app |
+| RFOAP05 | O usuário deve poder ler noticias |
+| RFOAP06 | O usuário deve poder coletar Ribons |
+| RFOAP07 | O usuário deve poder doar Ribons |
+| RFOAP08 | O usuário deve poder escolher pra que causa ele estará doando |
+| RFOAP09 | O usuário deve poder visualizar o comprovante de doações |
+| RFOAP10 | O usuário deve poder visualizar seu perfil |
+| RFOAP11 | O usuário deve poder vizualizar doações feitas|
+| RFOAP12 | O usuário deve poder vizualizar pra quais instituições são feitas as doações |
+| RFOAP13 | O usuário deve poder comprar Ribons |
+| RFOAP14 | O usuário deve poder conversar com a equipe |
+| RFOAP15 | O usuário deve poder visualizar as perguntas frequentes em relação ao app |
+| RFOAP16 | O usuário deve poder ler politica de privacidade |
