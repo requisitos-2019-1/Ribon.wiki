@@ -62,3 +62,4 @@ Eu como patrocinador, possuo interesse que a aplicação realize ações de mark
 | RFIU010 | O usuário deve poder visualizar a data de publicação da história                              |
 | RFIU011 | O usuário deve poder clicar na história para ler a mesma por completo                         |
 | RFIU012 | O usuário deve poder navegar por um feed de histórias                                         |
+| RFIU013 | O aplicativo deve proteger as informações do usuário                                          |
