@@ -23,31 +23,31 @@ Esta especificação define os requisitos não-funcionais associados à qualidad
 Disponíveis em [Léxicos](https://github.com/requisitos-2019-1/Ribon/wiki/L%C3%A9xicos).
 
 # 2. Usabilidade
-## 2.1. RU01
+## 2.1. RNFU01
 Facilidade de uso: O sistema deve ser fácil de ser utilizado, para que novos usuários aprendam rápido à como usar o mesmo e também não se sintam intimidados por um sistema complexo e de uso difícil.
 - Importância: ​ Essencial.
-## 2.2. RU02
+## 2.2. RNFU02
 O sistema deve possuir ícones intuitivos, que ajudem a guiar o usuário através do uso da aplicação.
 - Importância: ​ Relevante.
-## 2.3. RU03
+## 2.3. RNFU03
 O aplicativo deve mostrar um tutorial da aplicação para os novos usuários.
 - Importância: ​ Relevante.
-## 2.4. RU04
+## 2.4. RNFU04
 O sistema exigirá que o usuário possua conhecimentos mínimos acerca do uso de aplicações mobile.
 - Importância: ​ Relevante.
 # 3. Confiabilidade
-## 3.1. RC01
+## 3.1. RNFC01
 O sistema deve ser capaz proteger as informações do usuário de maneira que minimize os riscos de roubo, dano, perda de informações, acesso não autorizado ou uso indevido de informações.
 - Importância: ​ Essencial.
-## 3.2. RC02
+## 3.2. RNFC02
 O sistema certificará os usuários que as doações feitas pelos mesmos realmente estão sendo realizadas.
 - Importância: ​ Essencial.
 
 # 4. Desempenho
-## 4.1. RD01
+## 4.1. RNFD01
 Acesso constante à internet: O aplicativo Ribon tem que ter acesso constante à internet para que possam ser feitos todas as requisições e processamentos necessários para usar o aplicativo.
 - Importância:​​ Essencial.
-## 4.2. RD02
+## 4.2. RNFD02
 Armazenamento interno e memória: O celular tem que ser capaz de comportar e fazer os cálculos necessários para que o aplicativo funcione corretamente. Para isso tem que haver uma memória RAM suficiente para multitarefas e memória interna do HD para armazenamento de informações persistentes dos sistema.
 - Importância:​​ Essencial.
 
@@ -64,13 +64,13 @@ O Aplicativo conta com um tutorial para auxiliar o usuário na utilização do a
 O sistema Ribon utiliza histórias de terceiros para postar e coletar Ribons no aplicativo.
  
 # 9. Interfaces
-## 9.1. Usuário
+## 9.1. Usuário - RNFI01
 As interfaces apresentadas pela aplicação serão visualizadas através de um Celular.
-## 9.2. Hardware
+## 9.2. Hardware - RNFI02
 O hardware deverá ser capaz de se conectar à internet.
-## 9.3. Software
+## 9.3. Software - RNFI03
 Deverá ser apresentado de maneira simples e interativa, para que todos os tipos de Usuários consigam utilizar todo o software.
-## 9.4. Comunicação
+## 9.4. Comunicação - RNFI04
 A comunicação será feita através de notificações.
 
 
