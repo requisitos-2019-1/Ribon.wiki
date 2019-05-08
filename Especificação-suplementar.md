@@ -68,13 +68,17 @@ O Aplicativo conta com um tutorial para auxiliar o usuário na utilização do a
 O sistema Ribon utiliza histórias de terceiros para postar e coletar Ribons no aplicativo.
  
 # 9. Interfaces
-## 9.1. Usuário - RNFI01
+## 9.1. RNFI01
+### Usuário
 As interfaces apresentadas pela aplicação serão visualizadas através de um Celular.
-## 9.2. Hardware - RNFI02
+## 9.2. RNFI02
+### Hardware
 O hardware deverá ser capaz de se conectar à internet.
-## 9.3. Software - RNFI03
+## 9.3. RNFI03
+### Software
 Deverá ser apresentado de maneira simples e interativa, para que todos os tipos de Usuários consigam utilizar todo o software.
-## 9.4. Comunicação - RNFI04
+## 9.4. RNFI04
+### Comunicação
 A comunicação será feita através de notificações.
 
 
