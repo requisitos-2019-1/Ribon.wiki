@@ -7,17 +7,18 @@ Este documento tem como objetivo apresentar as histórias dos usuários e o prod
 Aplicar a modelagem de requisitos para o levantamento de funcionalidade desejadas para o Ribons com base nas histórias de usuário.
 
 ## Metodologia
-    Todos os integrantes do grupo ficaram responsáveis pelas criações dos casos de usuário e seus respectivos critérios de aceitação, seguindo os templates pré-definidos pelo grupo.
+
+Todos os integrantes do grupo ficaram responsáveis pelas criações dos casos de usuário e seus respectivos critérios de aceitação, seguindo os templates pré-definidos pelo grupo.
 
 ## Product Backlog
 
-   - #### Tema: *[Funcional e Não Funcional OU Áreas como Ribon,   Doação, ONG]*
-   - #### Prioridade: *[Alta,Média,Baixa OU Igual ao MoSCoW]*
-   - #### Status: *[Feito, Em progresso, Não há codigo, À Fazer]*
-   - #### Para que: *[Objetivo / Finalidade]*
-   - #### Eu Quero: *[Objetivo Do Usuário]*
-   - #### Rastreio:*[De Onde Foi Tirarda a US Com o Link ]*
-   - #### ID:*[USXXX]*
+   - #### Tema: [Funcional e Não Funcional OU Áreas como Ribon,   Doação, ONG]
+   - #### Prioridade: [Alta,Média,Baixa OU Igual ao MoSCoW]
+   - #### Status: [Feito, Em progresso, Não há codigo, À Fazer]
+   - #### Para que: [Objetivo / Finalidade]
+   - #### Eu Quero: [Objetivo Do Usuário]
+   - #### Rastreio:[De Onde Foi tirada a US]
+   - #### ID: [USXXX]
 
 
 | ID User Story | Tema | Eu como | Quero | Para que | Notas | Prioridade | Status | ID Rastro | Rastro |
