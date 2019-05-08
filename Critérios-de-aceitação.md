@@ -1,4 +1,4 @@
-.| Data | Versão | Descrição | Autor |
+| Data | Versão | Descrição | Autor |
 |---|---|---|---|
 | 06/05/2019 | 1.0 | Criando Modelo de Criterio De Aceitação  | Rafael Teodosio |
 | 07/05/2019 | 1.1 | Criando Introdução | Lucas kishima |
