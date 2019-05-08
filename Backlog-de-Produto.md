@@ -1,9 +1,14 @@
 ## Introdução
-    *[Breve Descrição sobre o documento]*
+
+Este documento tem como objetivo apresentar as histórias dos usuários e o product backlog do aplicativo Ribon com foco em modelagem de requisitos para metodologia ágil.
+
 ## Objetivo
-    *[Definir o objetivo do documento]*
+
+Aplicar a modelagem de requisitos para o levantamento de funcionalidade desejadas para o Ribons com base nas histórias de usuário.
+
 ## Metodologia
-    *[Descrever a Metodologia utilizada pelo grupo para a criação do Backlog]*
+    Todos os integrantes do grupo ficaram responsáveis pelas criações dos casos de usuário e seus respectivos critérios de aceitação, seguindo os templates pré-definidos pelo grupo.
+
 ## Product Backlog
 
    - #### Tema: *[Funcional e Não Funcional OU Áreas como Ribon,   Doação, ONG]*
