@@ -52,15 +52,19 @@ Armazenamento interno e memória: O celular tem que ser capaz de comportar e faz
 - Importância:​​ Essencial.
 
 # 5. Suportabilidade
+### 5.1 RNFS01
 O aplicativo Ribon têm suporte apenas em dispositivos com versões superiores a Android 4.1 ou IOS 8.0 e que tenham acesso à internet.
 
 # 6. Restrições de Design
+### 6.1 RNFRD01
 O Aplicativo se adaptar ao tamanho da tela do dispositivo que o Usuário estiver utilizando. O padrão de cores para aplicação como objetivo proporcionar a sensação de calma e tranquilidade indo de acordo com o perfil do aplicativo. A disposição dos elementos e funcionalidades nas telas do aplicativo foram feitas de uma forma que o usuário tenha facilidade de usá-lo. O conjunto de telas do aplicativo do usuário foi criado de uma forma que destaca as histórias disponíveis possibilitando a Coleta de Ribons.
  
 # 7. Requisitos de Sistema de Ajuda e de Documentação de Usuário On-line
+### 7.1 RNFSA01
 O Aplicativo conta com um tutorial para auxiliar o usuário na utilização do aplicativo e solução de dúvidas, no funcionamento do sistema, e conta com um site dedicado a auxiliar no entendimento do app.
 
 # 8. Componentes Comprados
+### 8.1 RNFC01
 O sistema Ribon utiliza histórias de terceiros para postar e coletar Ribons no aplicativo.
  
 # 9. Interfaces
