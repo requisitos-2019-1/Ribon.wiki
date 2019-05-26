@@ -34,3 +34,6 @@
 ### Modelagem Ágil
 * [Backlog de Produto](https://github.com/requisitos-2019-1/Ribon/wiki/Backlog-de-Produto)
 * [Critérios de aceitação](https://github.com/requisitos-2019-1/Ribon/wiki/Crit%C3%A9rios-de-aceita%C3%A7%C3%A3o)
+
+### Modelagem Intencional
+* [NFR Softgoal](https://github.com/requisitos-2019-1/Ribon/wiki/NFR-Softgoal)
