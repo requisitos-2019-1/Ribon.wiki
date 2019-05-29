@@ -31,7 +31,6 @@ Para desenvolvimento dos NFRs foram utilizados os requisitos não funcionais ide
   ![nrf02](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/NFR/NFR%20Usabilidade%20Do%20Sistema%202%20Completa.png)
 
 ---------------------------------
-### Confiabilidade
 
 ### Desempenho
 
