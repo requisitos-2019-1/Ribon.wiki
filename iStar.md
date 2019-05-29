@@ -27,11 +27,12 @@ A metodologia utilizada para fazer os I* foram tiradas dos materiais da discipli
 
 ---
 
-## SR02 - Comprar Ribon 2.0
+## SR02 - Comprar Ribon 3.0
 
-![i22](https://github.com/requisitos-2019-1/Ribon/blob/master/dots/SR02_Comprar_Ribons_V2.png)
+![](https://github.com/requisitos-2019-1/Ribon/blob/master/dots/SR01_comprar_ribons_V3.png)
 
 [Versão 1.0](https://github.com/requisitos-2019-1/Ribon/blob/master/dots/SR02%20-%20Comprar%20Ribon.png)
+[Versão 2.0](https://github.com/requisitos-2019-1/Ribon/blob/master/dots/SR02_Comprar_Ribons_V2.png)
 
 ---
 
