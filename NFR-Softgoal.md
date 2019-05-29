@@ -31,7 +31,10 @@ Para desenvolvimento dos NFRs foram utilizados os requisitos não funcionais ide
   ![nrf02](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/NFR/NFR%20Usabilidade%20Do%20Sistema%202%20Completa.png)
 
 ---------------------------------
-Rastro: RNFU01, RNFU02, RNFU03 e RNFU04.
+Rastro: [RNFU01](https://github.com/requisitos-2019-1/Ribon/wiki/Especifica%C3%A7%C3%A3o-suplementar#21-rnfu01), [RNFU02](https://github.com/requisitos-2019-1/Ribon/wiki/Especifica%C3%A7%C3%A3o-suplementar#22-rnfu02), [RNFU03](https://github.com/requisitos-2019-1/Ribon/wiki/Especifica%C3%A7%C3%A3o-suplementar#23-rnfu03),
+[RNFU04](https://github.com/requisitos-2019-1/Ribon/wiki/Especifica%C3%A7%C3%A3o-suplementar#24-rnfu04),
+[RNFSA01](https://github.com/requisitos-2019-1/Ribon/wiki/Especifica%C3%A7%C3%A3o-suplementar#71-rnfsa01),
+[RNFI03](https://github.com/requisitos-2019-1/Ribon/wiki/Especifica%C3%A7%C3%A3o-suplementar#93-rnfi03).
 
 ### Desempenho
 
@@ -40,7 +43,7 @@ Rastro: RNFU01, RNFU02, RNFU03 e RNFU04.
 ------------------------------
   ![nrf04](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/NFR/NFR%20Desempenho%20B%20Completo.png)
   ---------------------------------
-Rastro: RNFD01 e RNFD02
+Rastro: [RNFD01](https://github.com/requisitos-2019-1/Ribon/wiki/Especifica%C3%A7%C3%A3o-suplementar#41-rnfd01) e [RNFD02](https://github.com/requisitos-2019-1/Ribon/wiki/Especifica%C3%A7%C3%A3o-suplementar#42-rnfd02)
 
 ### NFR Manutenibilidade 1.0
 ![nfr013](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/NFR/NFR%20Manuten%C3%A7%C3%A3o%20V1.png) </br>
@@ -68,7 +71,7 @@ Rastro: RNFD01 e RNFD02
 --------------------------------
 ![nfr12](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/NFR/suportabilidade2_1.png) </br>
 --------------------------------
-Rastro: RNFS01
+Rastro: [RNFS01](https://github.com/requisitos-2019-1/Ribon/wiki/Especifica%C3%A7%C3%A3o-suplementar#51-rnfs01)
 ## Refêrencias:
 - SERRANO, Maurício; SERRANO, Milene. Requisitos - Aula 19. 1º/2019. 36 slides. Material apresentado na disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
 - https://github.com/victorhdcoelho/Requisitos-uber-2018.2/wiki
