@@ -69,6 +69,20 @@ A metodologia utilizada para fazer os I* foram tiradas dos materiais da discipli
 ## SR08 - Vizualizar ONGS 1.0
 ![i08](https://github.com/requisitos-2019-1/Ribon/blob/master/dots/SR08%20-%20Visualizar%20ONGs.png)
 ---
+
+## Rastro
+
+| ID i\* | Rastro   | ID Rastro |
+| ------ | -------- | --------- |
+| SR01   | Cenários | CN001     |
+| SR02   | Cenários | CN002     |
+| SR03   | Cenários | CN003     |
+| SR04   | Cenários | CN004     |
+| SR05   | Cenários | CN005, CN006, CN007, CN008, CN010, CN013, CN014 |
+| SR06   | Cenários | CN009     |
+| SR07   | Cenários | CN011, CN012 |
+| SR08   | Cenários | CN012     |
+
 ## Refêrencias:
 - SERRANO, Maurício; SERRANO, Milene. Requisitos - Aula 19. 1º/2019. 36 slides. Material apresentado na disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
 - https://github.com/victorhdcoelho/Requisitos-uber-2018.2/wiki
