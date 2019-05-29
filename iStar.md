@@ -40,6 +40,9 @@ A metodologia utilizada para fazer os I* foram tiradas dos materiais da discipli
 ## i*04 Criar Conta SR 1.0
 ![i04](https://github.com/requisitos-2019-1/Ribon/blob/master/dots/SR04%20-%20Criar%20conta.png)
 
+## i*04 Criar Conta SR 2.0
+![i44](https://github.com/requisitos-2019-1/Ribon/blob/master/dots/SR04_Criar_Conta_V2.png)
+
 ## i*05 Doar Ribons SR 1.0
 ![i05](https://github.com/requisitos-2019-1/Ribon/blob/master/dots/SR05%20-%20Doar%20Ribons.png)
 
@@ -48,6 +51,9 @@ A metodologia utilizada para fazer os I* foram tiradas dos materiais da discipli
 
 ## i*06 Ler História SR 1.0
 ![i06](https://github.com/requisitos-2019-1/Ribon/blob/master/dots/SR06%20-%20Ler%20Hist%C3%B3rias.png)
+
+## i*06 Ler História SR 2.0
+![i66](https://github.com/requisitos-2019-1/Ribon/blob/master/dots/SR06_Ler_Historia_V2.png)
 
 ## i*07 Verificar Comprovantes SR 1.0
 ![i07](https://github.com/requisitos-2019-1/Ribon/blob/master/dots/SR07%20-%20Verificar%20Comprovantes.png)
