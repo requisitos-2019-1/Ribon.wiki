@@ -65,6 +65,6 @@ Para desenvolvimento dos NFRs foram utilizados os requisitos não funcionais ide
 --------------------------------
 ![nfr12](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/NFR/suportabilidade2_1.png) </br>
 --------------------------------
-### Refêrencias:
+## Refêrencias:
 - SERRANO, Maurício; SERRANO, Milene. Requisitos - Aula 19. 1º/2019. 36 slides. Material apresentado na disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
 - https://github.com/victorhdcoelho/Requisitos-uber-2018.2/wiki
