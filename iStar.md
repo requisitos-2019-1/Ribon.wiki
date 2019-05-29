@@ -11,13 +11,13 @@ Trata-se de uma proposta de requisitos que se orienta pela especificação de me
 ## Metodologia
 A metodologia utilizada para fazer os I* foram tiradas dos materiais da disciplina. Cada aluno fez um e depois validamos com os professores em sala de aula.
 
+## Diagramas iStar (I*)
 
-## i*01 Coletar Ribon Diário SR 1.0
-![i01](https://github.com/requisitos-2019-1/Ribon/blob/master/dots/SR01%20-%20Coletar%20ribon%20diario.png)
+### SR01 - Coletar Ribon Diário
 
------------------------------
+[SR01 - Coletar Ribon Diário 1.0](https://github.com/requisitos-2019-1/Ribon/blob/master/dots/SR01%20-%20Coletar%20ribon%20diario.png)
 
-## i*01 Coletar Ribon Diário SR 2.0
+i*01 Coletar Ribon Diário SR 2.0
 ![i11](https://github.com/requisitos-2019-1/Ribon/blob/master/dots/SR01_Coletar_Ribon_Diario_V2.png)
 
 ## i*01 Coletar Ribon Diário SD 1.0
