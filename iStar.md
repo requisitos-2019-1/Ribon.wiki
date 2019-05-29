@@ -12,11 +12,21 @@ Trata-se de uma proposta de requisitos que se orienta pela especificação de me
 A metodologia utilizada para fazer os I* foram tiradas dos materiais da disciplina. Cada aluno fez um e depois validamos com os professores em sala de aula.
 
 
-## i*01 Coletar Ribon Diário SR
+## i*01 Coletar Ribon Diário SR 1.0
 ![i01](https://github.com/requisitos-2019-1/Ribon/blob/master/dots/SR01%20-%20Coletar%20ribon%20diario.png)
 
-## i*02 Comprar Ribon SR
+-----------------------------
+
+## i*01 Coletar Ribon Diário SR 2.0
+![i11](https://github.com/requisitos-2019-1/Ribon/blob/master/dots/SR01_Coletar_Ribon_Diario_V2.png)
+
+## i*02 Comprar Ribon SR 1.0
 ![i02](https://github.com/requisitos-2019-1/Ribon/blob/master/dots/SR02%20-%20Comprar%20Ribon.png)
+
+-----------------------------------
+
+## i*02 Comprar Ribon SR 2.0
+![i22](https://github.com/requisitos-2019-1/Ribon/blob/master/dots/SR02_Comprar_Ribons_V2.png)
 
 ## i*03 Convidar Amigos SR
 ![i03](https://github.com/requisitos-2019-1/Ribon/blob/master/dots/SR03%20-%20Convidar%20amigos.png)
