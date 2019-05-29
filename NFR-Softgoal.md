@@ -35,7 +35,7 @@ Para desenvolvimento dos NFRs foram utilizados os requisitos não funcionais ide
   ---------------------------------
 ### Suportabilidade
 
-#### NFR Mutenibilidade
+#### NFR Manutenibilidade
   ![nfr05](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/NFR/NFR%20Manutencao%202.png) </br>
   ---------------------------------
   ![nfr06](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/NFR/NFR%20Manutencao%202%20Completa.png)
