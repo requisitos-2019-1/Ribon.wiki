@@ -18,8 +18,13 @@ Para desenvolvimento dos NFRs foram utilizados os requisitos não funcionais ide
 
 ### Usabilidade
 
-#### NFR Usabilidade Do Sistema
-  ![nrf01](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/NFR/NFR%20Usabilidade%20Do%20Sistema%202.png) </br>
+#### NFR Usabilidade Do Sistema 1.0
+![nfr00](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/NFR/NFR%20Usabilidade%20Do%20Sistema%20V1.png) </br>
+
+-------------------------------------------
+
+#### NFR Usabilidade Do Sistema 2.0  
+![nrf01](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/NFR/NFR%20Usabilidade%20Do%20Sistema%202.png) </br>
 
 --------------------------------
 
@@ -35,7 +40,10 @@ Para desenvolvimento dos NFRs foram utilizados os requisitos não funcionais ide
 ------------------------------
   ![nrf04](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/NFR/NFR%20Desempenho%20B%20Completo.png)
   ---------------------------------
-### NFR Manutenibilidade
+### NFR Manutenibilidade 1.0
+![nfr013](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/NFR/NFR%20Manuten%C3%A7%C3%A3o%20V1.png) </br>
+  ---------------------------------
+### NFR Manutenibilidade 2.0
   ![nfr05](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/NFR/NFR%20Manutencao%202.png) </br>
   ---------------------------------
   ![nfr06](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/NFR/NFR%20Manutencao%202%20Completa.png)
@@ -60,3 +68,4 @@ Para desenvolvimento dos NFRs foram utilizados os requisitos não funcionais ide
 --------------------------------
 ### Refêrencias:
 - SERRANO, Maurício; SERRANO, Milene. Requisitos - Aula 19. 1º/2019. 36 slides. Material apresentado na disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
+- https://github.com/victorhdcoelho/Requisitos-uber-2018.2/wiki
