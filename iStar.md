@@ -48,7 +48,7 @@ A metodologia utilizada para fazer os I* foram tiradas dos materiais da discipli
 ## SR04 - Criar Conta 2.0
 ![i44](https://github.com/requisitos-2019-1/Ribon/blob/master/dots/SR04_Criar_Conta_V2.png)
 
-[Versão 1.0](https://github.com/requisitos-2019-1/Ribon/blob/master/dots/SR04%20-%20Criar%20conta.png)
+#### [Versão 1.0](https://github.com/requisitos-2019-1/Ribon/blob/master/dots/SR04%20-%20Criar%20conta.png)
 ---
 
 ## SR05 - Doar Ribons 1.0
@@ -75,14 +75,14 @@ A metodologia utilizada para fazer os I* foram tiradas dos materiais da discipli
 
 | ID i\* | Rastro   | ID Rastro |
 | ------ | -------- | --------- |
-| SR01   | Cenários | CN001     |
-| SR02   | Cenários | CN002     |
-| SR03   | Cenários | CN003     |
-| SR04   | Cenários | CN004     |
-| SR05   | Cenários | CN005, CN006, CN007, CN008, CN010, CN013, CN014 |
-| SR06   | Cenários | CN009     |
-| SR07   | Cenários | CN011, CN012 |
-| SR08   | Cenários | CN012     |
+| SR01   | Cenários | [CN001](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Cenarios/CN001_Coletar_ribon_diario.md)     |
+| SR02   | Cenários | [CN002](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Cenarios/CN002_Comprar_Ribons.md)     |
+| SR03   | Cenários | [CN003](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Cenarios/CN003_Convidar_amigos.md)     |
+| SR04   | Cenários | [CN004](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Cenarios/CN004_Criar_Conta.md)     |
+| SR05   | Cenários | [CN005](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Cenarios/CN005_Doar_Fortifica%C3%A7%C3%A3o_alimentar.md) , [CN006](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Cenarios/CN006_Doar_agua_potavel.md) , [CN007](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Cenarios/CN007_Doar_ribons.md) , [CN008](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Cenarios/CN008_Escolher_Causa.md) , [CN010](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Cenarios/CN010_Ver_Causas.md) , [CN013](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Cenarios/CN013_Doar_medicamentos.md) , [CN014](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Cenarios/CN014_Doar_saude_basica.md) |
+| SR06   | Cenários | [CN009](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Cenarios/CN009_Ler_Historias.md)     |
+| SR07   | Cenários | [CN011](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Cenarios/CN011_Verificar_comprovantes.md) , [CN012]() |
+| SR08   | Cenários | [CN012](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Cenarios/CN012_Visualizar_ong.md)     |
 
 ## Refêrencias:
 - SERRANO, Maurício; SERRANO, Milene. Requisitos - Aula 19. 1º/2019. 36 slides. Material apresentado na disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
