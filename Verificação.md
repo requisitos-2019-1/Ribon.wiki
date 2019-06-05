@@ -8,3 +8,5 @@ Para a realização da verificação, foi utilizado o método de inspeção de F
 Em grupo os alunos trabalharam com todos os temas a aplicando Inspeção dos principais tópicos da disciplina já apresentados. Primeiramente o grupo desenvolveu os templates para inspeção, de maneira que seja simplificado a aplicação da inspeção nos artefatos desenvolvidos durante a disciplina.
 
 ## Verificação
+
+* [Inspeção - RichPicture](https://github.com/requisitos-2019-1/Ribon/wiki/Inspe%C3%A7%C3%A3o---RichPicture)
