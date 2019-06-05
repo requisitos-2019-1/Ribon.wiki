@@ -7,7 +7,7 @@
 
 3 - Existe Rastro do requisito?
 
-4 - Existe ambiguidade na escrita do requisito?
+4 - Não existe ambiguidade na escrita do requisito?
 
 ## Tabela
 
