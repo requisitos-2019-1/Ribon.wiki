@@ -5,7 +5,7 @@ Verificação é uma análise de modelos cuja uma tarefa pode ser desempenhado p
 Para a realização da verificação, foi utilizado o método de inspeção de Fagan. Esse tipo de abordagem atua na verificação de artefatos de elicitação e sem uma estrutura própria, ou produzidos por Engenheiros de Software/Requisitos, o que o configura, nesse caso, como uma lista de requisitos.
 
 ## Metodologia
-Em grupo os alunos trabalharam com todos os temas a aplicando Inspeção dos principais tópicos da disciplina já apresentados. Primeiramente o grupo desenvolveu os templates para inspeção, de maneira que seja simplificado a aplicação da inspeção nos artefatos desenvolvidos durante a disciplina.
+Em grupo os alunos trabalharam com todos os temas a aplicando Inspeção dos principais tópicos da disciplina já apresentados. Primeiramente o grupo desenvolveu os [templates](https://github.com/requisitos-2019-1/Ribon/tree/master/Verificacao) para inspeção, de maneira que seja simplificado a aplicação da inspeção nos artefatos desenvolvidos durante a disciplina.
 
 ## Verificação
 
