@@ -75,27 +75,14 @@
 
 ### Qualidade Baixa
 
-- Avaliado 1
-  - Falha 1
-  - Falha 2
-- Avaliado 2
-  - Falha 1
-  - Falha 2
+- Nenhum requisito foi apontado com qualidade baixa.
 
 ### Qualidade Média
 
-- Avaliado 1
-  - Falha 1
-  - Falha 2
-- Avaliado 2
-  - Falha 1
-  - Falha 2
+- RF03, RF05, RF08 ao RF42, RF44 ao RF48
+  - Alguns dos requisitos possuem ambiguidade em sua escrtita, alguns possuem propósitos iguais em requisitos diferentes e alguns possuem prioridade inadequada.
 
 ### Qualidade Alta
 
-- Avaliado 1
-  - Falha 1
-  - Falha 2
-- Avaliado 2
-  - Falha 1
-  - Falha 2
+- RF01, RF02, RF04, RF06, RF07, RF43
+  - Todos os critérios foram atendidos nestes requisitos.
