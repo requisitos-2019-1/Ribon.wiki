@@ -13,3 +13,7 @@ Em grupo os alunos trabalharam com todos os temas a aplicando Inspeção dos pri
 * [Inspeção - Argumentação](https://github.com/requisitos-2019-1/Ribon/wiki/Inspe%C3%A7%C3%A3o---Argumenta%C3%A7%C3%A3o)
 * [Inspeção - Priorização](https://github.com/requisitos-2019-1/Ribon/wiki/Inspe%C3%A7%C3%A3o---Prioriza%C3%A7%C3%A3o)
 * [Inspeção - Cenários](https://github.com/requisitos-2019-1/Ribon/wiki/Inspe%C3%A7%C3%A3o-Cen%C3%A1rios)
+* [Inspeção - Léxicos](https://github.com/requisitos-2019-1/Ribon/wiki/Inspe%C3%A7%C3%A3o-L%C3%A9xicos)
+* [Inspeção - Backlog de Produto](https://github.com/requisitos-2019-1/Ribon/wiki/Inspe%C3%A7%C3%A3o---Backlog-de-Produto)
+* [Inspeção - NFR](https://github.com/requisitos-2019-1/Ribon/wiki/Inspe%C3%A7%C3%A3o---NFR)
+* [Inspeção - I*](https://github.com/requisitos-2019-1/Ribon/wiki/Inspe%C3%A7%C3%A3o---I*)
