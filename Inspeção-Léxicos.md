@@ -14,54 +14,53 @@
 
 | Questão | Impacto | Justificativa | Tipo |
 | ------- | :-----: | :-----------: | :--: |
-| 1 -De maneira geral, o léxico sozinho, é capaz de explicar o termo para uma pessoa que não faz parte do universo em questão?| alto/médio/baixo | | |
-| 2 - O léxico foi identificado corretamente, ou seja, ele é uma palavra com significado especial no universo do domínio? | alto/médio/baixo | | |
-| 3 - A noção é uma definição clara do léxico, ou seja, ela é capaz de explicar o significado daquele léxico no domínio analisado? | alto/médio/baixo | | |
-| 4 - O tipo do léxico foi classificado corretamente? | alto/médio/baixo | | |
-| 5 - Foram identificados sinônimos para o léxico?| alto | | |
-| 6 - Os sinônimos identificados ajudam o leitor a entender o significado daquele léxico? | alto | | |
-| 7 - O léxico possui código identificador único?  | médio | | |
-| 8 - O léxico possui links para outros léxicos que interage? | alto | | |
+| 1 -De maneira geral, o léxico sozinho, é capaz de explicar o termo para uma pessoa que não faz parte do universo em questão?| Alto | Pois é um dos objetivos da modelagem | Binário |
+| 2 - O léxico foi identificado corretamente, ou seja, ele é uma palavra com significado especial no universo do domínio?| Alto |  Por definição o léxico deve ser uma palavra importante naquele meio social | Binário |
+| 3 - A noção é uma definição clara do léxico, ou seja, ela é capaz de explicar o significado daquele léxico no domínio analisado? | Alto | Pois é o objetivo principal da noção | numérico |
+| 4 - O tipo do léxico foi classificado corretamente? | Alto | O tipo do léxico influencia completamente no entendimento do leitor | Binário |
+| 5 - Foram identificados sinônimos para o léxico?| alto | É um dos conceitos propostos pelo modelo | Binário |
+| 6 - Os sinônimos identificados ajudam o leitor a entender o significado daquele léxico? | alto | Os sinonimos identificados devem ser condizentes com o léxico. | Numérico |
+| 7 - O léxico possui código identificador único?  | médio | Ajuda na rastreabilidade | Binário |
+| 8 - O léxico possui links para outros léxicos que interage? | médio | Ajuda na rastreabilidade e também ajuda o leitor a entender as possíveis conexões entre os léxicos | Binário |
 
 
 ## Perguntas específicas:
 De acordo com o tipo do léxico foram identificadas diferentes fatores que influenciam na qualidade do mesmo. Tendo em vista que as perguntas tragam resultados mais positivos para a verificação, foram utilizados fluxos alternativos de perguntas para cada tipo específico de léxico, o auditor responsável pela execução das mesmas deve escolher apenas um deles.
- 
+
 
 ### Caso o léxico seja um sujeito:
 
 | Questão | Impacto | Justificativa | Tipo |
 | ------- | :-----: | :-----------: | :--: |
-| S1 - As noções explicam quem é o sujeito dentro daquele meio social? | alto/médio/baixo | | |
-| S2 - Os impactos mostram quais ações aquele sujeito executa? | alto/médio/baixo | | |
+| S1 - As noções explicam quem é o sujeito dentro daquele meio social? | alto | É um conceito de noção de sujeito | numérico |
+| S2 - Os impactos mostram as ações aquele sujeito executa? | alto | É um conceito de impactos do sujeito no ambiente | numérico |
 
 ### Caso o léxico seja um verbo:
 
 | Questão | Impacto | Justificativa | Tipo |
 | ------- | :-----: | :-----------: | :--: |
-| V1 - As noções explicam quem realiza aquela ação? | alto/médio/baixo | | |
-| V2 - As noções explicam quando aquela relação acontece? | alto/médio/baixo | | |
-| V3 - As noções explicam quais os procedimentos envolvidos com aquele processo? | alto/médio/baixo | | |
-| V4 - Os impactos mostram os reflexos daquela ação no domínio em questão? | alto/médio/baixo | | |
-| V5 - Os impactos mostram os possíveis reflexos daquela ação no ambiente da aplicação? | alto | | |
-| V6 - Caso os impactos causem uma mudança de estado essas mudanças foram identificadas corretamente? | alto | | |
+| V1 - As noções explicam quem realiza aquela ação? | alto | É um conceito de noção de verbo | numérico |
+| V2 - As noções explicam quando aquela relação acontece? | médio| Ajuda no entendimento daquela ação |numérico |
+| V3 - As noções explicam quais os procedimentos envolvidos com aquele processo? | médio | Ajuda no entendimento daquela ação | numérico |
+| V4 - Os impactos mostram os possíveis reflexos daquela ação no domínio em questão? | alto |É um dos conceitos de impacto| numérico |
+| V5 - Caso os impactos causem uma mudança de estado essas mudanças foram identificadas corretamente? | média | Ajuda no entendimento dos impactos daquela ação  | numérico |
 
 ### Caso o léxico seja um objeto:
 
 | Questão | Impacto | Justificativa | Tipo |
 | ------- | :-----: | :-----------: | :--: |
-| O1 - As noções definem o objeto?| alto/médio/baixo | | |
-| O2 - As noções identificam os outros possíveis objetos com os quais se relaciona? | alto/médio/baixo | | |
-| O3 - Os impactos relatam as possíveis ações que podem ser aplicadas a aquele objeto? | alto/médio/baixo | | |
+| O1 - As noções definem o objeto?| alto | É um conceito de noção de estado | numérico |
+| O2 - Caso o objeto se relacione com outros objetos, esses objetos foram identificados? | médio | ajuda no entendimento identificar com quais objetos ele se relaciona  | numérico |
+| O3 - Os impactos relatam as possíveis ações que podem ser aplicadas à aquele objeto? | médio | ajuda a identificar ações que podem ser aplicadas ao objeto em questão. | numérico |
 
 ### Caso o léxico seja um estado:
 
 | Questão | Impacto | Justificativa | Tipo |
 | ------- | :-----: | :-----------: | :--: |
-| E1 - As noções mostram o que aquele estado significa no meio social analisado? | alto/médio/baixo | | |
-| E2 - As noções indicam quais ações levaram ao estado em questão? | alto/médio/baixo | | |
-| E3 - Os impactos identificam outros estados possíveis? | alto/médio/baixo | | |
-| E4 - Os impactos identificam as possíveis ações que podem ocorrer a partir daquele estado? | alto/médio/baixo | | |
+| E1 - As noções mostram o que aquele estado significa no meio social analisado? | alto | É um conceito de noção de estado  | numérico |
+| E2 - As noções indicam quais ações levaram ao estado em questão? | médio | Ajuda no entendimento do estado mas não é de suma importância | numérico |
+| E3 - Os impactos identificam outros estados possíveis? | médio | Ajuda no entendimento do estado mas não é de suma importância | numérico |
+| E4 - Os impactos identificam as possíveis ações que podem ocorrer a partir daquele estado? | médio | Ajuda no entendimento do estado mas não é de suma importância | numérico |
 
 ## Tabela
 ### Checklist
@@ -154,4 +153,3 @@ De acordo com o tipo do léxico foram identificadas diferentes fatores que influ
 
 ## Bibliografia
 > https://aprender.ead.unb.br/pluginfile.php/348654/mod_resource/content/3/Requisitos%20-%20Aula%20010.pdf
-
