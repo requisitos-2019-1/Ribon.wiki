@@ -1,15 +1,70 @@
+| Data | Versão | Descrição | Autor |
+| - | - | - | - |
+| 31/05/2019 | 1.0 | Template Inicial | Henrique Martins |
+| 05/01/2019 | 1.1 | Incrementando template com impacto de perguntas e Resultados numéricos | Guilherme de Lyra |
+| 05/01/2019 | 1.2 | Incrementando template com contexto, justificativa e tipo (para perguntas)<br />tabela de relevâncias<br />tabela de validação geral<br />e adição de bibliografia | Guilherme de Lyra |
+| 09/05/2019 | 1.3 | Removendo perguntas que não agregam valor a verificação | Lucas kishima |
+| 09/05/2019 | 1.4 | Melhorando perguntas | Lucas kishima |
+| 09/05/2019 | 1.5 | Adicionando perguntas gerais | Lucas kishima |
+| 09/05/2019 | 1.6 | Adicionando perguntas específicas | Lucas kishima |
+
 # Verificação - Inspeção [Léxicos](https://github.com/requisitos-2019-1/Ribon/wiki/L%C3%A9xicos)
-## Perguntas
 
-1 - Os léxicos são classificados em: verbo, estado, objeto ou sujeito?
+## Perguntas gerais:
 
-2 - Os léxicos possuem títulos de acordo com seu tipo ?
+| Questão | Impacto | Justificativa | Tipo |
+| ------- | :-----: | :-----------: | :--: |
+| 1 -De maneira geral, o léxico sozinho, é capaz de explicar o termo para uma pessoa que não faz parte do universo em questão?| alto/médio/baixo | | |
+| 2 - O léxico foi identificado corretamente, ou seja, ele é uma palavra com significado especial no universo do domínio? | alto/médio/baixo | | |
+| 3 - A noção é uma definição clara do léxico, ou seja, ela é capaz de explicar o significado daquele léxico no domínio analisado? | alto/médio/baixo | | |
+| 4 - O tipo do léxico foi classificado corretamente? | alto/médio/baixo | | |
+| 5 - Foram identificados sinônimos para o léxico?| alto | | |
+| 6 - Os sinônimos identificados ajudam o leitor a entender o significado daquele léxico? | alto | | |
+| 7 - O léxico possui código identificador único?  | médio | | |
+| 8 - O léxico possui links para outros léxicos que interage? | alto | | |
 
-3 - Cada léxico possui uma noção e um impacto ?
 
-4 - Todos os sinônimos foram mencionados em pelo menos um cenário ou outro léxico?
+## Perguntas específicas:
+De acordo com o tipo do léxico foram identificadas diferentes fatores que influenciam na qualidade do mesmo. Tendo em vista que as perguntas tragam resultados mais positivos para a verificação, foram utilizados fluxos alternativos de perguntas para cada tipo específico de léxico, o auditor responsável pela execução das mesmas deve escolher apenas um deles.
+ 
+
+### Caso o léxico seja um sujeito:
+
+| Questão | Impacto | Justificativa | Tipo |
+| ------- | :-----: | :-----------: | :--: |
+| S1 - As noções explicam quem é o sujeito dentro daquele meio social? | alto/médio/baixo | | |
+| S2 - Os impactos mostram quais ações aquele sujeito executa? | alto/médio/baixo | | |
+
+### Caso o léxico seja um verbo:
+
+| Questão | Impacto | Justificativa | Tipo |
+| ------- | :-----: | :-----------: | :--: |
+| V1 - As noções explicam quem realiza aquela ação? | alto/médio/baixo | | |
+| V2 - As noções explicam quando aquela relação acontece? | alto/médio/baixo | | |
+| V3 - As noções explicam quais os procedimentos envolvidos com aquele processo? | alto/médio/baixo | | |
+| V4 - Os impactos mostram os reflexos daquela ação no domínio em questão? | alto/médio/baixo | | |
+| V5 - Os impactos mostram os possíveis reflexos daquela ação no ambiente da aplicação? | alto | | |
+| V6 - Caso os impactos causem uma mudança de estado essas mudanças foram identificadas corretamente? | alto | | |
+
+### Caso o léxico seja um objeto:
+
+| Questão | Impacto | Justificativa | Tipo |
+| ------- | :-----: | :-----------: | :--: |
+| O1 - As noções definem o objeto?| alto/médio/baixo | | |
+| O2 - As noções identificam os outros possíveis objetos com os quais se relaciona? | alto/médio/baixo | | |
+| O3 - Os impactos relatam as possíveis ações que podem ser aplicadas a aquele objeto? | alto/médio/baixo | | |
+
+### Caso o léxico seja um estado:
+
+| Questão | Impacto | Justificativa | Tipo |
+| ------- | :-----: | :-----------: | :--: |
+| E1 - As noções mostram o que aquele estado significa no meio social analisado? | alto/médio/baixo | | |
+| E2 - As noções indicam quais ações levaram ao estado em questão? | alto/médio/baixo | | |
+| E3 - Os impactos identificam outros estados possíveis? | alto/médio/baixo | | |
+| E4 - Os impactos identificam as possíveis ações que podem ocorrer a partir daquele estado? | alto/médio/baixo | | |
 
 ## Tabela
+### Checklist
 
 | Léxicos | 1 | 2 | 3 | 4 |
 | ---- | - | - | - | - |
@@ -45,6 +100,12 @@
 | LX030 - Tutorial | &#10003; | &#10003; | &#10003; |  |
 | LX031 - Usuário | &#10003; | &#10003; | &#10003; |  |
 
+### Relevâncias
+| Artefato | Ranking |
+| -------- | :-----: |
+| A01 | <li>Ponto 1</li><br/><li>Ponto 2</li> |
+| A02 | <li>Ponto 1</li><br/><li>Ponto 2</li> |
+
 ## Qualidade do Modelo
 
 ### Critérios de qualidade:
@@ -75,3 +136,22 @@
   - Avaliado 2
     - Falha 1
     - Falha 2
+
+## Números:                                                                                                                                                                                        
+|   | Resultado |
+| - | :---------: |
+| Número de léxicos: | |
+| Total de indicadores (Léxicos x Perguntas): |    |
+| Taxa de erro de perguntas  (Σ Erros / Total de indicadores): |     |
+| Total de pontos de erro com impacto<br /> (Σ Erros/ (questão alta *3) + (questão média *2) + (questão baixa *1)):| |
+
+## Validação Geral:
+| Artefato | Nota Geral | Menção | Resultado |
+| -------- | :--------: | :----: | :-------: |
+| Artefato01 | 5.55 | MM | Reprovado |
+| Artefato02 | 4.44 | MI | Reprovado |
+| Artefato03 | 7.77 | MS | Aprovado |
+
+## Bibliografia
+> https://aprender.ead.unb.br/pluginfile.php/348654/mod_resource/content/3/Requisitos%20-%20Aula%20010.pdf
+
