@@ -1,5 +1,10 @@
-# Justificativas Argumentação
+| Data | Versão | Descrição | Autor |
+| - | - | - | - |
+| 08/05/2019 | 1.0 | Criando documento | Lucas kishima |
+| 09/01/2019 | 1.1 | Realizando inspeção | lucas kishima |
+
 # AUDITOR: Lucas kishima
+# Justificativas Argumentação
 
 ## Perguntas
 
