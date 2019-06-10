@@ -59,7 +59,7 @@ Obs: "*" indica que pergunta é binária
 | - | :---------: |
 | Número de argumentações: | 3 |
 | Total de indicadores (Argumentações x Perguntas): | 60 |
-| Taxa de erro de perguntas  (Σ Erros / Total de indicadores): |	 |
+| Taxa de erro de perguntas  (Σ Erros / Total de indicadores): | 44/60 = 0.73 |
 
 ## Léxicos importantes identificados:
 - [Ribon](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/LX026_Ribon.md)
