@@ -161,6 +161,6 @@
 | US053 |  6.612903 | MM |  Aprovado |
 | US054 |  6.612903 | MM |  Aprovado |
 
-![img](../backlog_grade.png)
+![img](https://github.com/requisitos-2019-1/Ribon/blob/master/backlog_grade.png)
 ## Bibliografia
 > [[Requisitos - Aula 15 (Maurício Serrano e Milene Serrano)]](https://aprender.ead.unb.br/pluginfile.php/348662/mod_resource/content/5/Requisitos%20-%20Aula%2015a.pdf)
