@@ -116,7 +116,7 @@
 | UC029 |  9.234043 | SS |  Aprovado |
 
 
-![imagem](../casos_grade.png)
+![imagem](https://github.com/requisitos-2019-1/Ribon/blob/master/casos_grade.png)
 
 ## Bibliografia:
 > [Requisitos - Aula 07 (Maurício Serrano e Milene Serrano)](https://aprender.ead.unb.br/pluginfile.php/348648/mod_resource/content/3/Requisitos%20-%20Aula%2007.pdf)
