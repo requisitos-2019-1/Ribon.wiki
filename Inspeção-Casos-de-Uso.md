@@ -69,14 +69,14 @@
 |    UC028   |&#10003;|&#10003;|10|&#10003;|&#10003;|&#10003;|&#10003;|&#10003;| X|10|&#10003;|10|10|10|10| 10 |&#10003;|&#10003;|&#10003;|10      |
 |    UC029   |&#10003;|&#10003;|10|&#10003;|&#10003;|&#10003;|&#10003;|&#10003;| X|10|&#10003;|10|10|10|10| 7  | X      |&#10003;|&#10003;|10      |
 <!-- fim -->
-[Justificativas das Avaliações (Consenso)](https://github.com/requisitos-2019-1/Ribon/blob/master/Verificacao/inspecoes/consenso/argumentacao.md)
+[Justificativas das Avaliações (Consenso)](https://github.com/requisitos-2019-1/Ribon/blob/master/Verificacao/inspecoes/consenso/casos_de_uso.md)
 
 
 ## Números:																																														
 |   | Resultado |
 | - | :---------: |
 | Número de casos de uso: | 29 |
-| Total de indicadores (Casos de Uso  XPerguntas): | 580 |
+| Total de indicadores (Casos de Uso X Perguntas): | 580 |
 | Taxa de erro de perguntas  (Σ Erros / Total de indicadores): | 68/580 = 0.11 |
 
 ## Léxicos importantes identificados:
