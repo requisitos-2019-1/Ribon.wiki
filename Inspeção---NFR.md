@@ -1,13 +1,13 @@
 | Data | Versão | Descrição | Autor |
 | - | - | - | - |
-| 31/05/2019 | 1.0 | Template Inicial | Henrique Martins |
+| 31/05/2019 | [1.0](https://github.com/requisitos-2019-1/Ribon/commit/40fc25254aa2525bb2b35860705841aca2569e6d#diff-68358b11958c42c0f3e9bcf5003f69ca) | Template Inicial | Henrique Martins |
 | 05/01/2019 | 1.1 | Incrementando template com impacto de perguntas e Resultados numéricos | Guilherme de Lyra |
 | 05/01/2019 | 1.2 | Incrementando template com contexto, justificativa e tipo (para perguntas)<br />tabela de relevâncias<br />tabela de validação geral<br />e adição de bibliografia | Guilherme de Lyra |
 | 05/01/2019 | 1.3 | Adicionando mais perguntas (baseadas no grupo [Pinterest](http://www.joberth-rogers.ml/2018.2-Requisitos-Pinterest/pre_rastreabilidade_analise/))
 | 31/05/2019 | 1.4 | Removendo perguntas duplicadas | Lucas kishima |
-| 31/05/2019 | 1.5 | Melhorando perguntas | Lucas kishima |
+| 31/05/2019 | [1.5](https://github.com/requisitos-2019-1/Ribon/commit/dd9a120949cc7a3cfff4481434875a0ffb7e64db#diff-68358b11958c42c0f3e9bcf5003f69ca) | Melhorando perguntas | Lucas kishima |
 | 31/05/2019 | 1.6 | Adicionando novas perguntas | Lucas kishima |
-| 31/05/2019 | 1.7 | Adicionando justificativas dos impactos | Lucas kishima |
+| 31/05/2019 | [1.7](https://github.com/requisitos-2019-1/Ribon/commit/ae8d9b90cf00d687d07329aa68d334053a34eb5c#diff-68358b11958c42c0f3e9bcf5003f69ca) | Adicionando justificativas dos impactos | Lucas kishima |
 
 # Verificação - Inspeção [NFR Softgoal](https://github.com/requisitos-2019-1/Ribon/wiki/NFR-Softgoal)
 
