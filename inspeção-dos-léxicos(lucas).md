@@ -1,12 +1,9 @@
 | Data | Versão | Descrição | Autor |
 | - | - | - | - |
-| 31/05/2019 | 1.0 | Template Inicial | Henrique Martins |
-| 05/01/2019 | 1.1 | Incrementando template com impacto de perguntas e Resultados numéricos | Guilherme de Lyra |
-| 05/01/2019 | 1.2 | Incrementando template com contexto, justificativa e tipo (para perguntas)<br />tabela de relevâncias<br />tabela de validação geral<br />e adição de bibliografia | Guilherme de Lyra |
-| 09/05/2019 | 1.3 | Removendo perguntas que não agregam valor a verificação | Lucas kishima |
-| 09/05/2019 | 1.4 | Melhorando perguntas | Lucas kishima |
-| 09/05/2019 | 1.5 | Adicionando perguntas gerais | Lucas kishima |
-| 09/05/2019 | 1.6 | Adicionando perguntas específicas | Lucas kishima |
+| 08/05/2019 | 1.0 | Criando documento | Lucas kishima |
+| 09/01/2019 | 1.1 | Realizando inspeção | lucas kishima |
+
+# AUDITOR: Lucas kishima
 
 # Verificação - Inspeção [Léxicos](https://github.com/requisitos-2019-1/Ribon/wiki/L%C3%A9xicos)
 
