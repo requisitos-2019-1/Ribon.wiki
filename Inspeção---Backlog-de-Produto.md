@@ -94,9 +94,9 @@
 ## Números:																																														
 |   | Resultado |
 | - | :---------: |
-| Número de backlogs: | |
-| Total de indicadores (Backlogs X Perguntas): |	|
-| Taxa de erro de perguntas  (Σ Erros / Total de indicadores): |	 |
+| Número de backlogs: | 52 |
+| Total de indicadores (Backlogs X Perguntas): | 728 |
+| Taxa de erro de perguntas  (Σ Erros / Total de indicadores): | 0.5 |
 
 ## Léxicos importantes identificados:
 - [Aplicativo](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/LX002_Aplicativo.md)
