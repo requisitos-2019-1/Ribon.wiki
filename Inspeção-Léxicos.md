@@ -10,7 +10,7 @@
 
 # Verificação - Inspeção [Léxicos](https://github.com/requisitos-2019-1/Ribon/wiki/L%C3%A9xicos)
 
-## Perguntas gerais:
+## Questões Avaliadoras
 
 | Questão | Impacto | Justificativa | Tipo |
 | ------- | :-----: | :-----------: | :--: |
@@ -32,124 +32,87 @@ De acordo com o tipo do léxico foram identificadas diferentes fatores que influ
 
 | Questão | Impacto | Justificativa | Tipo |
 | ------- | :-----: | :-----------: | :--: |
-| S1 - As noções explicam quem é o sujeito dentro daquele meio social? | alto | É um conceito de noção de sujeito | numérico |
-| S2 - Os impactos mostram as ações aquele sujeito executa? | alto | É um conceito de impactos do sujeito no ambiente | numérico |
+| 09 - As noções explicam quem é o sujeito dentro daquele meio social? | alto | É um conceito de noção de sujeito | numérico |
+| 10 - Os impactos mostram as ações aquele sujeito executa? | alto | É um conceito de impactos do sujeito no ambiente | numérico |
 
 ### Caso o léxico seja um verbo:
 
 | Questão | Impacto | Justificativa | Tipo |
 | ------- | :-----: | :-----------: | :--: |
-| V1 - As noções explicam quem realiza aquela ação? | alto | É um conceito de noção de verbo | numérico |
-| V2 - As noções explicam quando aquela relação acontece? | médio| Ajuda no entendimento daquela ação |numérico |
-| V3 - As noções explicam quais os procedimentos envolvidos com aquele processo? | médio | Ajuda no entendimento daquela ação | numérico |
-| V4 - Os impactos mostram os possíveis reflexos daquela ação no domínio em questão? | alto |É um dos conceitos de impacto| numérico |
-| V5 - Caso os impactos causem uma mudança de estado essas mudanças foram identificadas corretamente? | média | Ajuda no entendimento dos impactos daquela ação  | numérico |
+| 09 - As noções explicam quem realiza aquela ação? | alto | É um conceito de noção de verbo | numérico |
+| 10 - As noções explicam quando aquela relação acontece? | médio| Ajuda no entendimento daquela ação |numérico |
+| 11 - As noções explicam quais os procedimentos envolvidos com aquele processo? | médio | Ajuda no entendimento daquela ação | numérico |
+| 12 - Os impactos mostram os possíveis reflexos daquela ação no domínio em questão? | alto |É um dos conceitos de impacto| numérico |
+| 13 - Caso os impactos causem uma mudança de estado essas mudanças foram identificadas corretamente? | média | Ajuda no entendimento dos impactos daquela ação  | numérico |
 
 ### Caso o léxico seja um objeto:
 
 | Questão | Impacto | Justificativa | Tipo |
 | ------- | :-----: | :-----------: | :--: |
-| O1 - As noções definem o objeto?| alto | É um conceito de noção de estado | numérico |
-| O2 - Caso o objeto se relacione com outros objetos, esses objetos foram identificados? | médio | ajuda no entendimento identificar com quais objetos ele se relaciona  | numérico |
-| O3 - Os impactos relatam as possíveis ações que podem ser aplicadas à aquele objeto? | médio | ajuda a identificar ações que podem ser aplicadas ao objeto em questão. | numérico |
+| O9 - As noções definem o objeto?| alto | É um conceito de noção de estado | numérico |
+| 1O - Caso o objeto se relacione com outros objetos, esses objetos foram identificados? | médio | ajuda no entendimento identificar com quais objetos ele se relaciona  | numérico |
+| 11 - Os impactos relatam as possíveis ações que podem ser aplicadas à aquele objeto? | médio | ajuda a identificar ações que podem ser aplicadas ao objeto em questão. | numérico |
 
 ### Caso o léxico seja um estado:
 
 | Questão | Impacto | Justificativa | Tipo |
 | ------- | :-----: | :-----------: | :--: |
-| E1 - As noções mostram o que aquele estado significa no meio social analisado? | alto | É um conceito de noção de estado  | numérico |
-| E2 - As noções indicam quais ações levaram ao estado em questão? | médio | Ajuda no entendimento do estado mas não é de suma importância | numérico |
-| E3 - Os impactos identificam outros estados possíveis? | médio | Ajuda no entendimento do estado mas não é de suma importância | numérico |
-| E4 - Os impactos identificam as possíveis ações que podem ocorrer a partir daquele estado? | médio | Ajuda no entendimento do estado mas não é de suma importância | numérico |
+| 09 - As noções mostram o que aquele estado significa no meio social analisado? | alto | É um conceito de noção de estado  | numérico |
+| 10 - As noções indicam quais ações levaram ao estado em questão? | médio | Ajuda no entendimento do estado mas não é de suma importância | numérico |
+| 11 - Os impactos identificam outros estados possíveis? | médio | Ajuda no entendimento do estado mas não é de suma importância | numérico |
+| 12 - Os impactos identificam as possíveis ações que podem ocorrer a partir daquele estado? | médio | Ajuda no entendimento do estado mas não é de suma importância | numérico |
 
-## Tabela
-### Checklist
+Obs: Perguntas binárias implicam em nota 0 ou 10
 
-| Léxicos | 1 | 2 | 3 | 4 |
-| ---- | - | - | - | - |
-| LX001 - Água Potável | &#10003; | &#10003; | &#10003; |  |
-| LX002 - Aplicativo | &#10003; | &#10003; | &#10003; |  |
-| LX003 - Aplicativo não Funciona | &#10003; | &#10003; | &#10003; |  |
-| LX004 - Card | &#10003; | &#10003; | &#10003; |  |
-| LX005 - Causa | &#10003; | &#10003; | &#10003; |  |
-| LX006 - Coletar | &#10003; | &#10003; | &#10003; |  |
-| LX007 - Comprar | &#10003; | &#10003; | &#10003; |  |
-| LX008 - Comprovante de Doações | &#10003; | &#10003; | &#10003; |  |
-| LX009 - Comunidade | &#10003; | &#10003; | &#10003; |  |
-| LX010 - Doar | &#10003; | &#10003; | &#10003; |  |
-| LX011 - Doação | &#10003; | &#10003; | &#10003; |  |
-| LX012 - Evidence Action | &#10003; | &#10003; | &#10003; |  |
-| LX013 - Fortificação Alimentar | &#10003; | &#10003; | &#10003; |  |
-| LX014 - História | &#10003; | &#10003; | &#10003; |  |
-| LX015 - História Coletada | &#10003; | &#10003; | &#10003; |  |
-| LX016 - História Expirada | &#10003; | &#10003; | &#10003; |  |
-| LX017 - Living Goods | &#10003; | &#10003; | &#10003; |  |
-| LX018 - Medicamentos | &#10003; | &#10003; | &#10003; |  |
-| LX019 - ONG | &#10003; | &#10003; | &#10003; |  |
-| LX020 - Patrocinador | &#10003; | &#10003; | &#10003; |  |
-| LX021 - Perfil | &#10003; | &#10003; | &#10003; |  |
-| LX022 - Presente Diário | &#10003; | &#10003; | &#10003; |  |
-| LX023 - Presente Diário Coletado | &#10003; | &#10003; | &#10003; |  |
-| LX024 - Problemas com o Smartphone | &#10003; | &#10003; | &#10003; |  |
-| LX025 - Project Healthy Children | &#10003; | &#10003; | &#10003; |  |
-| LX026 - Ribon | &#10003; | &#10003; | &#10003; |  |
-| LX027 - Saúde Básica | &#10003; | &#10003; | &#10003; |  |
-| LX028 - Schistosomiasis Control Initiative | &#10003; | &#10003; | &#10003; |  |
-| LX029 - Smartphone | &#10003; | &#10003; | &#10003; |  |
-| LX030 - Tutorial | &#10003; | &#10003; | &#10003; |  |
-| LX031 - Usuário | &#10003; | &#10003; | &#10003; |  |
+## Consenso das Avaliações
+Obs: "*" indica que pergunta é binária
 
-### Relevâncias
-| Artefato | Ranking |
-| -------- | :-----: |
-| A01 | <li>Ponto 1</li><br/><li>Ponto 2</li> |
-| A02 | <li>Ponto 1</li><br/><li>Ponto 2</li> |
+| Léxicos de sujeito | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
+| ---- | - | - | - | - | - | - | - | - | - | - |
+| LX009 - Comunidade | &#10003; | &#10003; | 10 | &#10003;| &#10003; |8|&#10003; | &#10003;|10 |-|
+| LX012 - Evidence Action | &#10003; | &#10003; | 10 | &#10003; |x |- |&#10003; | &#10003;|10|10|
+| LX017 - Living Goods | &#10003; | &#10003; | 10 | &#10003; |x |- |&#10003; |&#10003; |10 |10 |
+| LX019 - ONG | &#10003; | &#10003; | 10 | &#10003; |&#10003; |10| &#10003;| &#10003;|10|10|
+| LX020 - Patrocinador | &#10003; | &#10003; |10|&#10003;|&#10003;|10|&#10003; |&#10003; |10|10|
+| LX025 - Project Healthy Children | &#10003; | &#10003; |10 |&#10003; | x | -|&#10003; |&#10003; |10 |10 |
+| LX028 - Schistosomiasis Control Initiative | &#10003; | &#10003; | 10 | &#10003; | x | - |&#10003; |&#10003; |10 |10 |
+| LX031 - Usuário | &#10003; | &#10003; | 10 | &#10003; | &#10003; | 8 |&#10003; |&#10003; | 10| 10 |
 
-## Qualidade do Modelo
 
-### Critérios de qualidade:
- - Reprovação em no máximo um critério - <b>Qualidade Alta</b>
- - Reprovação em 2 ou 3 critérios - <b>Qualidade Média</b>
- - Reprovação em mais de 3 critérios - <b>Qualidade Baixa</b>
+| Léxicos de verbo | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 |
+| ---- | - | - | - | - | - | - | - | - | - | - | - | - | - |
+| LX006 - Coletar | &#10003; | &#10003; | 10 | &#10003; | &#10003; | 10 |&#10003; |&#10003; | 0|0 |0 |0 |0 |
+| LX007 - Comprar | &#10003; | &#10003; | 10 | &#10003; | &#10003; | 8 |&#10003; | &#10003;| 10|10 |0 |10 |10 |
+| LX010 - Doar | &#10003; | &#10003; | 10 | &#10003; | &#10003; | 10 | &#10003;|&#10003; |0 | 0 | 0 |10 | - |
 
- ## Análise dos Modelos:
 
- ### Qualidade Baixa
-  - Avaliado 1
-    - Falha 1
-    - Falha 2
-  - Avaliado 2
-    - Falha 1
-    - Falha 2
- ### Qualidade Média
-  - Avaliado 1
-    - Falha 1
-    - Falha 2
-  - Avaliado 2
-    - Falha 1
-    - Falha 2
- ### Qualidade Alta
-  - Avaliado 1
-    - Falha 1
-    - Falha 2
-  - Avaliado 2
-    - Falha 1
-    - Falha 2
+| Léxicos de objeto| 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |
+| ---- | - | - | - | - | - | - | - | - | - | - | - |
+| LX001 - Água Potável | &#10003; | &#10003; | 10 | &#10003; | &#10003;| 10 | &#10003;| &#10003; | &#10003;|x|6|
+| LX002 - Aplicativo | &#10003; | &#10003;  | 8 | &#10003; | &#10003; |10|&#10003;|&#10003;|&#10003;|x|6|
+| LX004 - Card | x | &#10003; | &#10003; |&#10003; | &#10003; |5|&#10003; |&#10003; |10|0|5|
+| LX005 - Causa | &#10003; | &#10003; | 0 | &#10003; | &#10003; |5|&#10003; |&#10003; |0|10|10|
+| LX008 - Comprovante de Doações | &#10003; | &#10003; | 10 | &#10003; | &#10003;  | 10 | &#10003; |&#10003; |10|10|10|
+| LX011 - Doação | &#10003; | &#10003; | 0 | &#10003; |&#10003; |10|&#10003; |&#10003; |6|10|10|
+| LX013 - Fortificação Alimentar | &#10003; | &#10003; | 10 | &#10003; | &#10003; | 10 |&#10003; |&#10003; |10|10|10|
+| LX014 - História | &#10003; | &#10003; | 10 | &#10003; |&#10003;  |10|&#10003; |&#10003; |10|-|10|
+| LX018 - Medicamentos | &#10003; | &#10003; | 10 | &#10003; |&#10003;  |10 |&#10003; |&#10003; |10|10|10|
+| LX022 - Presente Diário | &#10003; | &#10003; | 10 | &#10003; | &#10003;  | 10 |&#10003; |&#10003; |10|10|10|
+| LX026 - Ribon | &#10003; | &#10003; | 10 | &#10003; | &#10003;  | 10 |&#10003; | &#10003;|10|10|10|
+| LX029 - Smartphone | &#10003; | &#10003; | 0 | &#10003; | &#10003; | 10 |&#10003; |&#10003; |9|10|10|
+| LX030 - Tutorial | &#10003; | &#10003; | 10 | &#10003; | &#10003; | 10 |&#10003; |&#10003; |10|10|5|
 
-## Números:                                                                                                                                                                                        
-|   | Resultado |
-| - | :---------: |
-| Número de léxicos: | |
-| Total de indicadores (Léxicos x Perguntas): |    |
-| Taxa de erro de perguntas  (Σ Erros / Total de indicadores): |     |
-| Total de pontos de erro com impacto<br /> (Σ Erros/ (questão alta *3) + (questão média *2) + (questão baixa *1)):| |
+| Léxicos de estado | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |
+| ---- | - | - | - | - | - | - | - | - | - | - | - | - |
+| LX003 - Aplicativo não Funciona | &#10003; | x | 10 | &#10003; | &#10003;  | 10 | &#10003; |&#10003;|10|0|0|10|
+| LX015 - História Coletada | &#10003; | &#10003; | 6 | &#10003; | &#10003; | 6 |&#10003; |&#10003; |&#10003;|10|10|0|5|
+| LX016 - História Expirada | &#10003; | &#10003; | 8 | &#10003; | &#10003; | 10 |&#10003; |&#10003; |10|10|0|10|
+| LX023 - Presente Diário Coletado | &#10003; | &#10003; | 10 | &#10003; | &#10003; | 8 | &#10003; |&#10003; |10|10|10|10|
+| LX024 - Problemas com o Smartphone | &#10003; | &#10003; | 0 | &#10003; | &#10003; | 10 | &#10003;|&#10003; |0|10|0|10|
 
-## Validação Geral:
-| Artefato | Nota Geral | Menção | Resultado |
-| -------- | :--------: | :----: | :-------: |
-| Artefato01 | 5.55 | MM | Reprovado |
-| Artefato02 | 4.44 | MI | Reprovado |
-| Artefato03 | 7.77 | MS | Aprovado |
+## Auditorias Realizadas
+
+* [Inspeção Lucas Kishima](https://github.com/requisitos-2019-1/Ribon/wiki/inspe%C3%A7%C3%A3o-dos-l%C3%A9xicos(lucas))
 
 ## Bibliografia
-> https://aprender.ead.unb.br/pluginfile.php/348654/mod_resource/content/3/Requisitos%20-%20Aula%20010.pdf
+> [Requisitos - Aula 10 (Maurício Serrano e Milene Serrano)](https://aprender.ead.unb.br/pluginfile.php/348654/mod_resource/content/3/Requisitos%20-%20Aula%20010.pdf)
