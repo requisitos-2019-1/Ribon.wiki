@@ -1,3 +1,13 @@
+| Data | Versão | Descrição | Autor |
+| - | - | - | - |
+| 31/05/2019 | 1.0 | Template Inicial | Henrique Martins |
+| 05/06/2019 | 1.1 | Incrementando template com impacto de perguntas e Resultados numéricos | Guilherme de Lyra |
+| 05/06/2019 | 1.2 | Incrementando template com contexto, justificativa e tipo (para perguntas)<br />tabela de relevâncias<br />tabela de validação geral<br />e adição de bibliografia | Guilherme de Lyra |
+| 07/06/2019 | 1.3 | Adição de Impactos, Justificativas e Tipos | Henrique Martins, Victor Rodrigues |
+| 07/06/2019 | 1.4 | Adição de respostas às perguntas | Henrique Martins |
+| 08/06/2019 | 1.5 | Filtrando as perguntas e adicionando seus respectivos impactos, justificativas e tipos. | Henrique Martins, Guilherme de Lyra e Rafael Teodósio |
+| 10/06/2019 | 1.6 | Adicionando tabela consenso | Guilherme de Lyra, Henrique Martins |
+
 # Verificação - Inspeção [Diagrama dos Casos de Uso](https://github.com/requisitos-2019-1/Ribon/wiki/Casos-de-uso)
 
 ## Questões Avaliadoras
