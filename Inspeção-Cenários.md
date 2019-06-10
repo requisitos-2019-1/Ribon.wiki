@@ -6,6 +6,7 @@
 | 07/06/2019 | 1.3 | Adição de Impactos, Justificativas e Tipos | Henrique Martins, Victor Rodrigues |
 | 07/06/2019 | 1.4 | Adição de respostas às perguntas | Henrique Martins |
 | 08/06/2019 | 1.5 | Filtrando as perguntas e adicionando seus respectivos impactos, justificativas e tipos. | Henrique Martins, Guilherme de Lyra e Rafael Teodósio |
+| 10/06/2019 | 1.6 | Adicionando tabela consenso | Guilherme de Lyra, Henrique Martins |
 
 # Verificação - Inspeção [Cenários](https://github.com/requisitos-2019-1/Ribon/wiki/Cen%C3%A1rios)
 ## Questões Avaliadoras
