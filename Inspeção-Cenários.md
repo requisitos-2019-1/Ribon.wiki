@@ -94,7 +94,7 @@ Obs: "*" indica que pergunta é binária
 | CN014 - Doar Saúde Básica            | 7.00000 | MS |   Aprovado |
 
 
-![imagem](../cenarios_grade.png)
+![imagem](https://github.com/requisitos-2019-1/Ribon/blob/master/cenarios_grade.png)
 
 
 ## Bibliografia
