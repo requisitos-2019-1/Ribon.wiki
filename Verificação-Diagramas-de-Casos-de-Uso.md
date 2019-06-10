@@ -48,9 +48,9 @@
 ## Números:																																														
 |   | Resultado |
 | - | :---------: |
-| Número de casos de uso: | |
-| Total de indicadores (Casos de Uso x Perguntas): | |
-| Taxa de erro de perguntas  (Σ Erros / Total de indicadores): |	 |
+| Número de casos de uso: | 4 |
+| Total de indicadores (Casos de Uso x Perguntas): | 88 |
+| Taxa de erro de perguntas  (Σ Erros / Total de indicadores): |  0.272727 |
 
 ## Léxicos importantes identificados:
 - [Ribon](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/LX026_Ribon.md)
