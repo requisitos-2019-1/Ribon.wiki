@@ -1,3 +1,13 @@
+| Data | Versão | Descrição | Autor |
+| ---- | - | - | - |
+| 31/05/2019 | [1.0](https://github.com/requisitos-2019-1/Ribon/commit/d8258910d59b62a347031ea01130b3f53e6f8c3c#diff-48ed5987cc58ae8baf91b2fb0199f217) | Template Inicial | Henrique Martins |
+| 31/05/2019 | 1.1 | Criação da Verificação de Argumentação | Henrique Martins |
+| 05/01/2019 | 1.2 | Incrementando template com impacto de perguntas e Resultados numéricos | Guilherme de Lyra |
+| 05/01/2019 | 1.3 | Incrementando template com contexto, justificativa e tipo (para perguntas)<br />tabela de relevâncias<br />tabela de validação geral<br />e adição de bibliografia | Guilherme de Lyra |
+| 05/01/2019 | 1.4 | Adicionando mais perguntas (baseadas no grupo [Pinterest](http://www.joberth-rogers.ml/2018.2-Requisitos-Pinterest/pre_rastreabilidade_analise/)) |
+| 06/01/2019 | [1.5](https://github.com/requisitos-2019-1/Ribon/commit/6ae7c550771b5bdd766805c1f7e7fdf5100ba598#diff-48ed5987cc58ae8baf91b2fb0199f217) | Refinando perguntas, adicionando tipos e tabelas de verificação | Henrique Martins, Guilherme de Lyra, Victor Rodrigues |
+| 06/01/2019 | [1.6](https://github.com/requisitos-2019-1/Ribon/commit/13bca6163d467e5259222642c2c2a91044975c07#diff-48ed5987cc58ae8baf91b2fb0199f217) | Adicionando impactos das perguntas, e justificando-os | Henrique Martins, Guilherme de Lyra |
+
 # Verificação - Inspeção [Argumentação](https://github.com/requisitos-2019-1/Ribon/wiki/Argumenta%C3%A7%C3%A3o)
 ## Perguntas
 
