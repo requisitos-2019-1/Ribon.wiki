@@ -14,6 +14,6 @@ Em grupo os alunos trabalharam com todos os temas a aplicando Inspeção dos pri
 * [Inspeção - Cenários](https://github.com/requisitos-2019-1/Ribon/wiki/Inspe%C3%A7%C3%A3o-Cen%C3%A1rios)
 * [Inspeção - Léxicos](https://github.com/requisitos-2019-1/Ribon/wiki/Inspe%C3%A7%C3%A3o-L%C3%A9xicos)
 * [Inspeção - Casos de Uso](https://github.com/requisitos-2019-1/Ribon/wiki/Inspe%C3%A7%C3%A3o-Casos-de-Uso)
-* [Inspeção - Diagrama de Casos de Uso](https://github.com/requisitos-2019-1/Ribon/blob/master/Verificacao/Verificacao_Diagrama_Caso_de_Uso.md)
+* [Inspeção - Diagrama de Casos de Uso](https://github.com/requisitos-2019-1/Ribon/wiki/Verifica%C3%A7%C3%A3o-Diagramas-de-Casos-de-Uso)
 * [Inspeção - Backlog de Produto](https://github.com/requisitos-2019-1/Ribon/wiki/Inspe%C3%A7%C3%A3o---Backlog-de-Produto)
 * [Inspeção - NFR Softgoal](https://github.com/requisitos-2019-1/Ribon/wiki/Inspe%C3%A7%C3%A3o---NFR)
