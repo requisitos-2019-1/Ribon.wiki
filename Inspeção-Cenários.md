@@ -29,10 +29,10 @@ Obs: Perguntas binárias implicam em nota 0 ou 10
 
 ## Auditorias Realizadas
 
-[Inspeção Henrique](inspecoes/henrique-martins/inspecao_cenarios.md)<br>
-[Inspeção Guilherme](inspecoes/guilherme-de-lyra/inspecao_cenarios.md)<br>
-[Inspeção Lucas](inspecoes/lucas-kishima/inspecao_cenarios.md)<br>
-[Inspeção Rafael](inspecoes/rafael-teodosio/inspecao_cenarios.md)
+[Inspeção Henrique](https://github.com/requisitos-2019-1/Ribon/blob/master/Verificacao/inspecoes/henrique-martins/inspecao_cenarios.md)<br>
+[Inspeção Guilherme](https://github.com/requisitos-2019-1/Ribon/blob/master/Verificacao/inspecoes/guilherme-de-lyra/inspecao_cenarios.md)<br>
+[Inspeção Lucas](https://github.com/requisitos-2019-1/Ribon/blob/master/Verificacao/inspecoes/lucas-kishima/inspecao_cenarios.md)<br>
+[Inspeção Rafael](https://github.com/requisitos-2019-1/Ribon/blob/master/Verificacao/inspecoes/rafael-teodosio/inspecao_cenarios.md)
 
 ## Consenso das Avaliações
 Obs: "*" indica que pergunta é binária
