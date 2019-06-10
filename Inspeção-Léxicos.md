@@ -64,6 +64,11 @@ De acordo com o tipo do léxico foram identificadas diferentes fatores que influ
 
 Obs: Perguntas binárias implicam em nota 0 ou 10
 
+## Auditorias Realizadas
+
+* [Inspeção Lucas Kishima](https://github.com/requisitos-2019-1/Ribon/wiki/inspe%C3%A7%C3%A3o-dos-l%C3%A9xicos(lucas))
+
+
 ## Consenso das Avaliações
 Obs: "*" indica que pergunta é binária
 
@@ -109,10 +114,6 @@ Obs: "*" indica que pergunta é binária
 | LX016 - História Expirada | &#10003; | &#10003; | 8 | &#10003; | &#10003; | 10 |&#10003; |&#10003; |10|10|0|10|
 | LX023 - Presente Diário Coletado | &#10003; | &#10003; | 10 | &#10003; | &#10003; | 8 | &#10003; |&#10003; |10|10|10|10|
 | LX024 - Problemas com o Smartphone | &#10003; | &#10003; | 0 | &#10003; | &#10003; | 10 | &#10003;|&#10003; |0|10|0|10|
-
-## Auditorias Realizadas
-
-* [Inspeção Lucas Kishima](https://github.com/requisitos-2019-1/Ribon/wiki/inspe%C3%A7%C3%A3o-dos-l%C3%A9xicos(lucas))
 
 ## Bibliografia
 > [Requisitos - Aula 10 (Maurício Serrano e Milene Serrano)](https://aprender.ead.unb.br/pluginfile.php/348654/mod_resource/content/3/Requisitos%20-%20Aula%20010.pdf)
