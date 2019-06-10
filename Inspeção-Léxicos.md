@@ -1,12 +1,12 @@
 | Data | Versão | Descrição | Autor |
 | - | - | - | - |
-| 31/05/2019 | [1.0](https://github.com/requisitos-2019-1/Ribon/commit/d8258910d59b62a347031ea01130b3f53e6f8c3c#diff-6d5897276432ab7369dd3d025609a307) | Template Inicial | Henrique Martins |
+| 31/05/2019 | 1.0 | Template Inicial | Henrique Martins |
 | 05/01/2019 | 1.1 | Incrementando template com impacto de perguntas e Resultados numéricos | Guilherme de Lyra |
 | 05/01/2019 | 1.2 | Incrementando template com contexto, justificativa e tipo (para perguntas)<br />tabela de relevâncias<br />tabela de validação geral<br />e adição de bibliografia | Guilherme de Lyra |
-| 09/05/2019 | [1.3](https://github.com/requisitos-2019-1/Ribon/commit/bd29d4d4f7d9b62f652647c3264f97b0d4a2aa61#diff-6d5897276432ab7369dd3d025609a307) | Removendo perguntas que não agregam valor a verificação | Lucas kishima |
+| 09/05/2019 | 1.3 | Removendo perguntas que não agregam valor a verificação | Lucas kishima |
 | 09/05/2019 | 1.4 | Melhorando perguntas | Lucas kishima |
 | 09/05/2019 | 1.5 | Adicionando perguntas gerais | Lucas kishima |
-| 09/05/2019 | [1.6](https://github.com/requisitos-2019-1/Ribon/commit/ae8d9b90cf00d687d07329aa68d334053a34eb5c#diff-6d5897276432ab7369dd3d025609a307) | Adicionando perguntas específicas | Lucas kishima |
+| 09/05/2019 | 1.6 | Adicionando perguntas específicas | Lucas kishima |
 
 # Verificação - Inspeção [Léxicos](https://github.com/requisitos-2019-1/Ribon/wiki/L%C3%A9xicos)
 
@@ -32,47 +32,42 @@ De acordo com o tipo do léxico foram identificadas diferentes fatores que influ
 
 | Questão | Impacto | Justificativa | Tipo |
 | ------- | :-----: | :-----------: | :--: |
-| 09 - As noções explicam quem é o sujeito dentro daquele meio social? | alto | É um conceito de noção de sujeito | numérico |
-| 10 - Os impactos mostram as ações aquele sujeito executa? | alto | É um conceito de impactos do sujeito no ambiente | numérico |
+| S1 - As noções explicam quem é o sujeito dentro daquele meio social? | alto | É um conceito de noção de sujeito | numérico |
+| S2 - Os impactos mostram as ações aquele sujeito executa? | alto | É um conceito de impactos do sujeito no ambiente | numérico |
 
 ### Caso o léxico seja um verbo:
 
 | Questão | Impacto | Justificativa | Tipo |
 | ------- | :-----: | :-----------: | :--: |
-| 09 - As noções explicam quem realiza aquela ação? | alto | É um conceito de noção de verbo | numérico |
-| 10 - As noções explicam quando aquela relação acontece? | médio| Ajuda no entendimento daquela ação |numérico |
-| 11 - As noções explicam quais os procedimentos envolvidos com aquele processo? | médio | Ajuda no entendimento daquela ação | numérico |
-| 12 - Os impactos mostram os possíveis reflexos daquela ação no domínio em questão? | alto |É um dos conceitos de impacto| numérico |
-| 13 - Caso os impactos causem uma mudança de estado essas mudanças foram identificadas corretamente? | média | Ajuda no entendimento dos impactos daquela ação  | numérico |
+| V1 - As noções explicam quem realiza aquela ação? | alto | É um conceito de noção de verbo | numérico |
+| V2 - As noções explicam quando aquela relação acontece? | médio| Ajuda no entendimento daquela ação |numérico |
+| V3 - As noções explicam quais os procedimentos envolvidos com aquele processo? | médio | Ajuda no entendimento daquela ação | numérico |
+| V4 - Os impactos mostram os possíveis reflexos daquela ação no domínio em questão? | alto |É um dos conceitos de impacto| numérico |
+| V5 - Caso os impactos causem uma mudança de estado essas mudanças foram identificadas corretamente? | média | Ajuda no entendimento dos impactos daquela ação  | numérico |
 
 ### Caso o léxico seja um objeto:
 
 | Questão | Impacto | Justificativa | Tipo |
 | ------- | :-----: | :-----------: | :--: |
-| O9 - As noções definem o objeto?| alto | É um conceito de noção de estado | numérico |
-| 1O - Caso o objeto se relacione com outros objetos, esses objetos foram identificados? | médio | ajuda no entendimento identificar com quais objetos ele se relaciona  | numérico |
-| 11 - Os impactos relatam as possíveis ações que podem ser aplicadas à aquele objeto? | médio | ajuda a identificar ações que podem ser aplicadas ao objeto em questão. | numérico |
+| O1 - As noções definem o objeto?| alto | É um conceito de noção de estado | numérico |
+| O2 - Caso o objeto se relacione com outros objetos, esses objetos foram identificados? | médio | ajuda no entendimento identificar com quais objetos ele se relaciona  | numérico |
+| O3 - Os impactos relatam as possíveis ações que podem ser aplicadas à aquele objeto? | médio | ajuda a identificar ações que podem ser aplicadas ao objeto em questão. | numérico |
 
 ### Caso o léxico seja um estado:
 
 | Questão | Impacto | Justificativa | Tipo |
 | ------- | :-----: | :-----------: | :--: |
-| 09 - As noções mostram o que aquele estado significa no meio social analisado? | alto | É um conceito de noção de estado  | numérico |
-| 10 - As noções indicam quais ações levaram ao estado em questão? | médio | Ajuda no entendimento do estado mas não é de suma importância | numérico |
-| 11 - Os impactos identificam outros estados possíveis? | médio | Ajuda no entendimento do estado mas não é de suma importância | numérico |
-| 12 - Os impactos identificam as possíveis ações que podem ocorrer a partir daquele estado? | médio | Ajuda no entendimento do estado mas não é de suma importância | numérico |
+| E1 - As noções mostram o que aquele estado significa no meio social analisado? | alto | É um conceito de noção de estado  | numérico |
+| E2 - As noções indicam quais ações levaram ao estado em questão? | médio | Ajuda no entendimento do estado mas não é de suma importância | numérico |
+| E3 - Os impactos identificam outros estados possíveis? | médio | Ajuda no entendimento do estado mas não é de suma importância | numérico |
+| E4 - Os impactos identificam as possíveis ações que podem ocorrer a partir daquele estado? | médio | Ajuda no entendimento do estado mas não é de suma importância | numérico |
 
 Obs: Perguntas binárias implicam em nota 0 ou 10
-
-## Auditorias Realizadas
-
-* [Inspeção Lucas Kishima](https://github.com/requisitos-2019-1/Ribon/wiki/inspe%C3%A7%C3%A3o-dos-l%C3%A9xicos(lucas))
-
 
 ## Consenso das Avaliações
 Obs: "*" indica que pergunta é binária
 
-| Léxicos de sujeito | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
+| Léxicos de sujeito | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | S1 | S2 |
 | ---- | - | - | - | - | - | - | - | - | - | - |
 | LX009 - Comunidade | &#10003; | &#10003; | 10 | &#10003;| &#10003; |8|&#10003; | &#10003;|10 |-|
 | LX012 - Evidence Action | &#10003; | &#10003; | 10 | &#10003; |x |- |&#10003; | &#10003;|10|10|
@@ -84,14 +79,14 @@ Obs: "*" indica que pergunta é binária
 | LX031 - Usuário | &#10003; | &#10003; | 10 | &#10003; | &#10003; | 8 |&#10003; |&#10003; | 10| 10 |
 
 
-| Léxicos de verbo | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 |
+| Léxicos de verbo | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | V1 | V2 | V3 | V4 | V5 |
 | ---- | - | - | - | - | - | - | - | - | - | - | - | - | - |
 | LX006 - Coletar | &#10003; | &#10003; | 10 | &#10003; | &#10003; | 10 |&#10003; |&#10003; | 0|0 |0 |0 |0 |
 | LX007 - Comprar | &#10003; | &#10003; | 10 | &#10003; | &#10003; | 8 |&#10003; | &#10003;| 10|10 |0 |10 |10 |
 | LX010 - Doar | &#10003; | &#10003; | 10 | &#10003; | &#10003; | 10 | &#10003;|&#10003; |0 | 0 | 0 |10 | - |
 
 
-| Léxicos de objeto| 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |
+| Léxicos de objeto| 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | O1| O2 | O3 |
 | ---- | - | - | - | - | - | - | - | - | - | - | - |
 | LX001 - Água Potável | &#10003; | &#10003; | 10 | &#10003; | &#10003;| 10 | &#10003;| &#10003; | &#10003;|x|6|
 | LX002 - Aplicativo | &#10003; | &#10003;  | 8 | &#10003; | &#10003; |10|&#10003;|&#10003;|&#10003;|x|6|
@@ -107,13 +102,10 @@ Obs: "*" indica que pergunta é binária
 | LX029 - Smartphone | &#10003; | &#10003; | 0 | &#10003; | &#10003; | 10 |&#10003; |&#10003; |9|10|10|
 | LX030 - Tutorial | &#10003; | &#10003; | 10 | &#10003; | &#10003; | 10 |&#10003; |&#10003; |10|10|5|
 
-| Léxicos de estado | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |
+| Léxicos de estado | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | E1 | E2 | E3 | E4 |
 | ---- | - | - | - | - | - | - | - | - | - | - | - | - |
 | LX003 - Aplicativo não Funciona | &#10003; | x | 10 | &#10003; | &#10003;  | 10 | &#10003; |&#10003;|10|0|0|10|
 | LX015 - História Coletada | &#10003; | &#10003; | 6 | &#10003; | &#10003; | 6 |&#10003; |&#10003; |&#10003;|10|10|0|5|
 | LX016 - História Expirada | &#10003; | &#10003; | 8 | &#10003; | &#10003; | 10 |&#10003; |&#10003; |10|10|0|10|
 | LX023 - Presente Diário Coletado | &#10003; | &#10003; | 10 | &#10003; | &#10003; | 8 | &#10003; |&#10003; |10|10|10|10|
 | LX024 - Problemas com o Smartphone | &#10003; | &#10003; | 0 | &#10003; | &#10003; | 10 | &#10003;|&#10003; |0|10|0|10|
-
-## Bibliografia
-> [Requisitos - Aula 10 (Maurício Serrano e Milene Serrano)](https://aprender.ead.unb.br/pluginfile.php/348654/mod_resource/content/3/Requisitos%20-%20Aula%20010.pdf)
