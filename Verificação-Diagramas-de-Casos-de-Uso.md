@@ -65,7 +65,7 @@
 | UCD003_Visualizar_ONGs  | 7.423729  | MS | Aprovado |
 | UCD001_Doar_Ribons      | 9.474576  | SS | Aprovado |
 
-![imagem](../diagrama_grade.png)
+![imagem](https://github.com/requisitos-2019-1/Ribon/blob/master/diagrama_grade.png)
 
 ## Bibliografia:
 > [Requisitos - Aula 07 (Maurício Serrano e Milene Serrano)](https://aprender.ead.unb.br/pluginfile.php/348648/mod_resource/content/3/Requisitos%20-%20Aula%2007.pdf)
