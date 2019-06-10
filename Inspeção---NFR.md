@@ -1,18 +1,18 @@
 | Data | Versão | Descrição | Autor |
 | - | - | - | - |
-| 31/05/2019 | [1.0](https://github.com/requisitos-2019-1/Ribon/commit/40fc25254aa2525bb2b35860705841aca2569e6d#diff-68358b11958c42c0f3e9bcf5003f69ca) | Template Inicial | Henrique Martins |
+| 31/05/2019 | 1.0 | Template Inicial | Henrique Martins |
 | 05/01/2019 | 1.1 | Incrementando template com impacto de perguntas e Resultados numéricos | Guilherme de Lyra |
 | 05/01/2019 | 1.2 | Incrementando template com contexto, justificativa e tipo (para perguntas)<br />tabela de relevâncias<br />tabela de validação geral<br />e adição de bibliografia | Guilherme de Lyra |
 | 05/01/2019 | 1.3 | Adicionando mais perguntas (baseadas no grupo [Pinterest](http://www.joberth-rogers.ml/2018.2-Requisitos-Pinterest/pre_rastreabilidade_analise/))
 | 31/05/2019 | 1.4 | Removendo perguntas duplicadas | Lucas kishima |
-| 31/05/2019 | [1.5](https://github.com/requisitos-2019-1/Ribon/commit/dd9a120949cc7a3cfff4481434875a0ffb7e64db#diff-68358b11958c42c0f3e9bcf5003f69ca) | Melhorando perguntas | Lucas kishima |
+| 31/05/2019 | 1.5 | Melhorando perguntas | Lucas kishima |
 | 31/05/2019 | 1.6 | Adicionando novas perguntas | Lucas kishima |
-| 31/05/2019 | [1.7](https://github.com/requisitos-2019-1/Ribon/commit/ae8d9b90cf00d687d07329aa68d334053a34eb5c#diff-68358b11958c42c0f3e9bcf5003f69ca) | Adicionando justificativas dos impactos | Lucas kishima |
+| 31/05/2019 | 1.7 | Adicionando justificativas dos impactos | Lucas kishima |
 
 # Verificação - Inspeção [NFR Softgoal](https://github.com/requisitos-2019-1/Ribon/wiki/NFR-Softgoal)
 
 ## Questões Avaliadoras
-
+<!-- questao -->
 | Questão | Impacto | Justificativa do impacto | Tipo |
 | ------- | :-----: | :-----------: | :--: |
 | 1 - O foco do modelo é demonstrar o cumprimento do NFR Softgoal e as possíveis alternativas para o cumprimento do mesmo? | alto| É um dos principais objetivos do modelo | Binário |
@@ -33,17 +33,17 @@
 | 16 - Os Softgoals foram priorizados corretamente?  | alto | Os conceitos do framework devem ser utilizados de maneira correta | Numérico |
 | 17 - É possível identificar as decisões e suas alternativas?  | alto | é de extrema importância para o modelo poder visualizar as decisões tomadas e suas alternativas| Binário |
 | 18 - A propagação do impacto das decisões foi realizada corretamente, ou seja, respeitando as restrições impostas pelos tipos das contribuições?  | alto | Para determinar se o NFR Softgoal foi cumprido ou não | Numérico |
-
+<!-- fquestao -->
 
 ## Auditorias Realizadas
 
 * [Inspeção Rafael Teodosio](https://github.com/requisitos-2019-1/Ribon/blob/master/Verificacao/inspecoes/rafael-teodosio/inpecao_NFR.md)
-* [Inspeção Lucas Kishima](https://github.com/requisitos-2019-1/Ribon/wiki/inspe%C3%A7%C3%A3o-dos-NFR(lucas))
+* [Inspeção Lucas Kishima](https://github.com/requisitos-2019-1/Ribon/blob/master/Verificacao/inspecoes/lucas-kishima/inspeca_nfr.md)
 * [Inspeção Henrique Martins](https://github.com/requisitos-2019-1/Ribon/blob/master/Verificacao/inspecoes/henrique-martins/inspecao_NFR.md)
 
 
 ## Consenso das Avaliações
-
+<!-- inicio -->
 | NFR              | 1*     | 2*     | 3*     | 4*      |5 | 6|7 |8 |9 | 10*    | 11 | 12 | 13*      | 14 |15*| 16 | 17*     | 18 |
 | ---------------- | ------ | ------ | ------ | ------- |--|--|--|--|--| ------ | -- | -- | -------- | -- | - | -- | ------- | -- |
 | Usabilidade      |&#10003;|&#10003;|&#10003;|X        |2 |7 |10|1 |1 |X       | NA | NA | X        | NA | X | NA | &#10003;| 10 |
@@ -51,9 +51,16 @@
 | Manutenibilidade |&#10003;|&#10003;|&#10003;|X        |7 |7 |8 |5 |8 |&#10003;| 10 | 10 | X        | NA | X | NA | &#10003;| 5  |
 | Privacidade      |&#10003;|&#10003;|&#10003;|&#10003; |9 |8 |4 |9 |9 |X       | NA | NA | &#10003; | 10 | X | NA | &#10003;| 10 |
 | Suportabilidade  |&#10003;|&#10003;|&#10003;|&#10003; |10|8 |7 |7 |5 |&#10003;| 10 |10  | &#10003; | 10 | X | NA | &#10003;| 10 |
-
+<!-- fim -->
 [Justificativas das Avaliações (Consenso)](https://github.com/requisitos-2019-1/Ribon/blob/master/Verificacao/inspecoes/consenso/nfr.md)
 
+
+## Números:                                                                                                                                                                                        
+| Indicativos  | Resultado |
+| - | :---------: |
+| Número de NFRs: | 5 |
+| Total de indicadores (NFRs x Perguntas): |  90  |
+| Taxa de erro de perguntas  (Σ Erros / Total de indicadores): | 33 / 90 = 0,366  |
 
 ## Léxicos importantes identificados:
 - [Ribon](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/LX026_Ribon.md)
