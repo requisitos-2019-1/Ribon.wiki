@@ -1,30 +1,42 @@
-# Justificativas Cenários
+| Data | Versão | Descrição | Autor |
+| - | - | - | - |
+| 31/05/2019 | 1.0 | Template Inicial | Henrique Martins |
+| 05/06/2019 | 1.1 | Incrementando template com impacto de perguntas e Resultados numéricos | Guilherme de Lyra |
+| 05/06/2019 | 1.2 | Incrementando template com contexto, justificativa e tipo (para perguntas)<br />tabela de relevâncias<br />tabela de validação geral<br />e adição de bibliografia | Guilherme de Lyra |
+| 07/06/2019 | 1.3 | Adição de Impactos, Justificativas e Tipos | Henrique Martins, Victor Rodrigues |
+| 07/06/2019 | 1.4 | Adição de respostas às perguntas | Henrique Martins |
+| 08/06/2019 | 1.5 | Filtrando as perguntas e adicionando seus respectivos impactos, justificativas e tipos. | Henrique Martins, Guilherme de Lyra e Rafael Teodósio |
 
+# Verificação - Inspeção [Cenários](https://github.com/requisitos-2019-1/Ribon/wiki/Cen%C3%A1rios)
+## Questões Avaliadoras
+<!-- questao -->
 | Questão | Impacto | Justificativa do Impacto | Tipo |
 | ------- | :-----: | :-----------: | :--: |
 | 1 - O título do cenário indica uma ação? | Alto | Regra do modelo | Binário |
 | 2 - O objetivo descreve a finalidade do cenário, em relação ao sistema? | Alto | Regra do modelo | Binário |
-| 3 - O contexto/pré-condições descreve o que deva ter sido atingido previamente para que se realize o objetivo proposto pelo cenário atual, sem espaço para dúvidas? | Alto | Regra off-model | Binário |
+| 3 - O contexto/pré-condições descreve o que deva ter sido atingido previamente para que se realize o objetivo proposto pelo cenário atual, sem espaço para dúvidas? | Alto | Regra do modelo | Binário |
 | 4 - A lista de recursos realmente descrevem todos os recursos necessários para se atingir o objetivo do cenário? | Alto | Regra do modelo | Binário |
 | 5 - Os termos específicos estão linkados com léxicos? | Médio | A linkagem facilita o acesso à um maior entendimento, ou esclarecimento, sobre o termo em questão | Numérico |
 | 6 - As pós-condições explicam detalhadamente o que ocorre após os episódios se encerrarem? | Alto | Regra do modelo | Numérico |
-| 7 - Os episódios são claros o suficiente para não deixarem dúvidas, e estão de acordo com o funcionamento real do produto? | Alto | É importante que seja claro para o desenvolvedor conseguir seguir os passo-a-passos sem ter indagações internas (o que pode resultar em tomadas de decisões que não acordem com o que se esperava daquela feature)  | Numérico |
+| 7 - Os episódios são claros o suficiente para não deixarem dúvidas e/ou livre para interpretações? | Alto | É importante que seja claro para o desenvolvedor conseguir seguir os passo-a-passos sem ter indagações internas (o que pode resultar em tomadas de decisões que não acordem com o que se esperava daquela feature)  | Numérico |
 | 8 - As restrições representam requisitos que devem ser cumpridos para o cenário ocorrer? | Alto | Regra do modelo | Binário |
 | 9 - As exceções representam alguma situação que atrapalha o usuário de atingir o objetivo inicial? | Alto | Regra do modelo | Binário |
-| 10 - O cenário ajuda no entendimento do sistema em geral ou de alguma funcionalidade em específico? | Alto | Finalidade do modelo | Numérico |
-
-Após a reunião, viu-se necessária a inclusão da pergunta 11: "O nome do cenário remete à uma funcionalidade? (por exemplo, poderia se tornar um botão?)" (Ex: "foi implementada a funcionalidade 'coletar ribon diário'")
-
+| 10 - O cenário está de acordo com o funcionamento real do produto? | Alto | Essa é a finalidade do modelo | Numérico |
+| 11 - O cenário ajuda no entendimento do sistema em geral ou de alguma funcionalidade em específico? | Alto | Finalidade do modelo | Numérico |
+<!-- fquestao -->
+Obs: Perguntas binárias implicam em nota 0 ou 10
 
 ## Auditorias Realizadas
 
-* [Inspeção Rafael Teodosio](https://github.com/requisitos-2019-1/Ribon/blob/master/Verificacao/inspecoes/rafael-teodosio/inspecao_cenarios.md)
-* [Inspeção Lucas Kishima](https://github.com/requisitos-2019-1/Ribon/blob/master/Verificacao/inspecoes/lucas-kishima/inspecao_cenarios.md)
-* [Inspeção Henrique Martins](https://github.com/requisitos-2019-1/Ribon/blob/master/Verificacao/inspecoes/henrique-martins/inspecao_cenarios.md)
-* [Inspeção Guilherme Lyra](https://github.com/requisitos-2019-1/Ribon/blob/master/Verificacao/inspecoes/guilherme-de-lyra/inspecao_cenarios.md)
+[Inspeção Henrique](inspecoes/henrique-martins/inspecao_cenarios.md)<br>
+[Inspeção Guilherme](inspecoes/guilherme-de-lyra/inspecao_cenarios.md)<br>
+[Inspeção Lucas](inspecoes/lucas-kishima/inspecao_cenarios.md)<br>
+[Inspeção Rafael](inspecoes/rafael-teodosio/inspecao_cenarios.md)
 
-<!-- &#10003; -->
+## Consenso das Avaliações
+Obs: "*" indica que pergunta é binária
 
+<!-- inicio -->
 | Cenários (Consenso)                 | 1*| 2*| 3*| 4*| 5 | 6 | 7 | 8*| 9*| 10 | 11 |
 | ----------------------------------- | - | - | - | - | - | - | - | - | - | -- | -- |
 | CN001 - Coletar Ribon Diário        | &#10003; |     X    | &#10003; |    X     |    10    |    8    |  7 |    X     |    X     | 8  | &#10003; |
@@ -41,19 +53,46 @@ Após a reunião, viu-se necessária a inclusão da pergunta 11: "O nome do cen�
 | CN012 - Visualizar ONGs             | &#10003; |     X    | &#10003; | &#10003; |    10    |    10   | 9  | &#10003; |    X     | 9  | &#10003; |
 | CN013 - Doar Medicamentos           | &#10003; | &#10003; |     X    | &#10003; |    10    |    8    | 10 |    X     |    X     | 10 | &#10003; |
 | CN014 - Doar Saúde Básica           | &#10003; | &#10003; |     X    | &#10003; |    10    |    8    | 10 |    X     |    X     | 10 | &#10003; |
+<!-- fim -->
 
-## Justificativas
+[Justificativas - Consenso](https://github.com/requisitos-2019-1/Ribon/blob/master/Verificacao/inspecoes/consenso/cenarios.md)
 
-| | Critérios |
-|-| --------  |
-|1| Foi analisado que todos os cenários atendem à esta pergunta |
-|2| Percebeu-se um padrão dos cenários 1 até 4, onde os objetivos eram as réplicas das ações, sendo assim, os objetivos possuíam um fim em si mesmo, sem levar em conta nenhum objetivo a mais relacionado ao sistema. |
-|3| <ul><li><b>Comprar Ribons:</b><li>O ideal seria substituir "possuir limite (...)" por "operadora aprovar compra"</li></li><li><b>Doações (em geral):</b><li>Deve-se adicionar, como pré-condição, que o usuário escolha qual causa irá doar.</li></li></ul> |
-|4| <ul><li><b>Coletar Ribons Diários:</b><li>Ribon deveria ser um recurso</li></li><li><b>Ler Histórias:</b><li>História deveria ser um recurso não um ator</li></li></ul> |
-|5| Todos estavam de acordo em relação à nota. |
-|6| Os Cenário CN004,CN008 não possuem pós-condições |
-|7| O cenário CN004 não possue episódios |
-|8| Somente os cenários CN008,CN009,CN010,CN011,CN012 possuem restrições quem representam requisitos necessários para a ocorrência do cenário |
-|9| Todas as exceções respeitam a regra |
-|10| Os cenários CN003,CN004,CN009 possuem falhas que dificultam o entendimento do sistema em geral |
-|11|Os Cenários CN009, CN011 não são funcionalidades
+## Números:																																														
+|   | Resultado |
+| - | :---------: |
+| Número de cenários: | 14 |
+| Total de indicadores (cenários x Perguntas): | 154	|
+| Taxa de erro de perguntas  (Σ Erros / Total de indicadores): | 67/154 = 0.435 |
+
+## Léxicos importantes identificados:
+- [Aplicativo](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/LX002_Aplicativo.md)
+- [Causa](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/LX005_Causa.md)
+- [Coletar](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/LX006_Coletar.md)
+- [Comprar](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/LX007_Comprar.md)
+- [Doar](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/LX010_Doar.md)
+- [História](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/LX014_Historia.md)
+- [Patrocinador](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/LX020_Patrocinador.md)
+- [Ribon](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/LX026_Ribon.md)
+- [Usuário](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/LX031_Usu%C3%A1rio.md)
+
+## Validação Geral:
+| Artefato | Nota Geral | Menção | Resultado |
+| -------- | :--------: | :----: | :-------: |
+| CN001 - Coletar Ribon Diário | 4.44 | MI | Reprovado | | 
+| CN002 - Comprar Ribons | 4.44 | MI | Reprovado | |
+| CN003 - Convidar Amigos | 4.44 | MI | Reprovado | |
+| CN004 - Criar Conta | 4.44 | MI | Reprovado | |
+| CN005 - Doar Fortificação Alimentar | 4.44 | MI | Reprovado | |
+| CN006 - Doar Água Potável | 4.44 | MI | Reprovado | |
+| CN007 - Doar Ribons | 4.44 | MI | Reprovado | |
+| CN008 - Escolher Causa | 4.44 | MI | Reprovado | |
+| CN009 - Ler Histórias | 4.44 | MI | Reprovado | |
+| CN010 - Ver Causas | 4.44 | MI | Reprovado | |
+| CN011 - Verificar Comprovantes | 4.44 | MI | Reprovado | |
+| CN012 - Visualizar ONGs | 4.44 | MI | Reprovado | |
+| CN013 - Doar Medicamentos | 4.44 | MI | Reprovado | |
+| CN014 - Doar Saúde Básica | 4.44 | MI | Reprovado | |
+
+## Bibliografia
+> [Requisitos - Aula 10 (Maurício Serrano e Milene Serrano](https://aprender.ead.unb.br/pluginfile.php/348654/mod_resource/content/3/Requisitos%20-%20Aula%20010.pdf)
+> [Discoverying Requirements - Ian Alexander, Ljerka Beus-Dukic](https://hientl.files.wordpress.com/2011/12/tnyc_discovering-require.pdf)
