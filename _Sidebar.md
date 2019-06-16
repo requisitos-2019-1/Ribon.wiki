@@ -42,6 +42,6 @@
 ## Módulo V - Análise
 * [Verificação](https://github.com/requisitos-2019-1/Ribon/wiki/Verifica%C3%A7%C3%A3o)
 
-## Módulo VI - Pós-Rastreabilidade
+## [Módulo VI - Pós-Rastreabilidade](https://github.com/requisitos-2019-1/Ribon/wiki/M%C3%B3dulo-VI---P%C3%B3s-Rastreabilidade)
 * [Forward From](https://github.com/requisitos-2019-1/Ribon/wiki/Forward-From)
 * [Backward From](https://github.com/requisitos-2019-1/Ribon/wiki/Backward-From)
