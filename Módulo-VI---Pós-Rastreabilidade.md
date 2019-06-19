@@ -9,7 +9,7 @@ Feito via hangouts, foi acordado duplas para cada tipo de tabela, sendo dois alu
 ## [Forward From](https://github.com/requisitos-2019-1/Ribon/wiki/Forward-From)
 ## [Backward From - Requisitos Funcionais](https://github.com/requisitos-2019-1/Ribon/wiki/Backward-From---Requisitos-Funcionais)
 ## [Backward From - Requisitos Não Funcionais](https://github.com/requisitos-2019-1/Ribon/wiki/Backward-From---Requisitos-N%C3%A3o-Funcionais)
-## [Imagens](https://github.com/requisitos-2019-1/Ribon/wiki/Imagens-do-App)
+## [Imagens](https://github.com/requisitos-2019-1/Ribon/wiki/Imagens)
 
 # Referências
 [1] LSAYÃO, Miriam; DO PRADO LEITE, Julio Cesar Sampaio. Rastreabilidade de requisitos. RITA, v. 13, n. 1, p. 57-86, 2006.
