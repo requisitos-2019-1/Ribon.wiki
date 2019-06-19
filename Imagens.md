@@ -55,3 +55,5 @@
 ![IMG27](https://github.com/requisitos-2019-1/Ribon/blob/master/prototipo/imgs/img27.png)
 ## IMG28
 ![IMG28](https://github.com/requisitos-2019-1/Ribon/blob/master/prototipo/imgs/img28.png)
+## IMG29
+![IMG29](https://github.com/requisitos-2019-1/Ribon/blob/master/prototipo/imgs/img29.png)
