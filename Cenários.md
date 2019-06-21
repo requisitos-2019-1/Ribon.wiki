@@ -35,6 +35,7 @@ Para padronização do projeto, iremos seguir [este modelo](https://github.com/r
 - [CN012 - Visualizar ONGs](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Cenarios/CN012_Visualizar_ong.md)
 - [CN013 - Doar Medicamentos](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Cenarios/CN013_Doar_medicamentos.md)
 - [CN014 - Doar Saúde Básica](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Cenarios/CN014_Doar_saude_basica.md)
+- [CN015 - Coletar Ribon de História](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Cenarios/CN015_Coletar_ribon_historia.md)
 
 ## Referências
 > SERRANO, Maurício; SERRANO, Milene. Requisitos - Aula 10, 35 Slides. 1º/2019. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
