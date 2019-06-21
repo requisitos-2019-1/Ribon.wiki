@@ -20,7 +20,7 @@ Todos os integrantes do grupo ficaram responsáveis pelas criações dos casos d
    - #### Rastreio:[De Onde Foi tirada a US]
    - #### ID: [USXXX]
 
-
+## User Stories
 | ID User Story | Tema | Eu como | Quero | Para que | Notas | Prioridade | Status | ID Rastro | Rastro |
 | :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--: | :--: |
 | US001 | Funcional | Usuário | criar uma conta | eu possa realizar doações | - | Must | done | [RF001](https://github.com/requisitos-2019-1/Ribon/wiki/Tabela-Geral-de-Requisitos-Funcionais#rf1), [RFOAP01](https://github.com/requisitos-2019-1/Ribon/wiki/Observa%C3%A7%C3%A3o---An%C3%A1lise-de-Protocolo#4-observa%C3%A7%C3%A3o--an%C3%A1lise-de-protocolo), [CN004](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Cenarios/CN004_Criar_Conta.md) | [Observação e Análise de Protocolo](https://github.com/requisitos-2019-1/Ribon/wiki/Observa%C3%A7%C3%A3o---An%C3%A1lise-de-Protocolo#1-introdu%C3%A7%C3%A3o), [MoSCoW](https://github.com/requisitos-2019-1/Ribon/wiki/MoSCoW#introdu%C3%A7%C3%A3o), [Cenários](https://github.com/requisitos-2019-1/Ribon/wiki/Cen%C3%A1rios#introdu%C3%A7%C3%A3o) |
