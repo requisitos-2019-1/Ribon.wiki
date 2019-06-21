@@ -2,6 +2,7 @@
 |---|---|---|---|
 | 17/04/2019 | 1.0 | Criando estrutura da página | Victor Rodrigues Silva |
 | 22/04/2019 | 1.1 | Adição dos Cenários | Henrique Martins de Messias |
+| 21/06/2019 | 1.2 | Adição do Cenário 15 | Henrique Martins de Messias |
 
 ## Introdução
 
