@@ -2,7 +2,7 @@
 | ---------- | ------ | -------------------------- | ---------------- |
 | 07/04/2019 | 1.0    | Adicionando story telling  | Victor Rodrigues |
 | 17/04/2019 | 1.1    | Levantamento de requisitos | Victor Rodrigues |
-
+| 21/06/2019 | 1.2    | Adicionando requisitos     | Henrique Martins |
 
 # Introdução
 StoryTelling é uma técnica que se baseia na utilização de histórias de pessoas sobre experiencias que tiveram usando a aplicação proposta.
@@ -28,6 +28,48 @@ Para este Story Telling foi convidada uma pessoa próxima a um membro do grupo o
 | RFST08 | O usuário deve poder doar ribons                                               |
 | RFST09 | O usuário deve poder comprar ribons                                            |
 | RFST10 | O usuário deve poder verificar os comprovantes de doações                      |
+
+# Requisitos
+## RFST01
+- [RF30](https://github.com/requisitos-2019-1/Ribon/blob/master/Requisitos/Requisitos_Funcionais.md#rf30)
+
+---
+## RFST02
+- [RF31](https://github.com/requisitos-2019-1/Ribon/blob/master/Requisitos/Requisitos_Funcionais.md#rf31)
+
+---
+## RFST03
+- [RF32](https://github.com/requisitos-2019-1/Ribon/blob/master/Requisitos/Requisitos_Funcionais.md#rf32)
+
+---
+## RFST04
+- [RF16](https://github.com/requisitos-2019-1/Ribon/blob/master/Requisitos/Requisitos_Funcionais.md#rf16)
+
+---
+## RFST05
+- [RF4](https://github.com/requisitos-2019-1/Ribon/blob/master/Requisitos/Requisitos_Funcionais.md#rf4)
+
+---
+## RFST06
+- [RF43](https://github.com/requisitos-2019-1/Ribon/blob/master/Requisitos/Requisitos_Funcionais.md#rf43)
+
+---
+## RFST07
+- [RF7](https://github.com/requisitos-2019-1/Ribon/blob/master/Requisitos/Requisitos_Funcionais.md#rf7)
+
+---
+## RFST08
+- [RF8](https://github.com/requisitos-2019-1/Ribon/blob/master/Requisitos/Requisitos_Funcionais.md#rf8)
+
+---
+## RFST09
+- [RF11](https://github.com/requisitos-2019-1/Ribon/blob/master/Requisitos/Requisitos_Funcionais.md#rf11)
+
+---
+## RFST10
+- [RF10](https://github.com/requisitos-2019-1/Ribon/blob/master/Requisitos/Requisitos_Funcionais.md#rf10)
+
+---
 
 # Referências
 Alves. Vinicius Cunha, Storytelling – O que é e como criar uma boa história para a sua empresa, Disponível em: <https://migreseunegocio.com.br/storytelling> 
