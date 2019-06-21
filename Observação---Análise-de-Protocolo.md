@@ -17,84 +17,19 @@ As técnicas mencionadas anteriormente foram realizadas através do uso do aplic
 # 4. Observação / Análise de Protocolo
 | ID | Requisito |
 |---|---|
-| RFOAP01 | O usuário deve poder criar conta |
-| RFOAP02 | O usuário deve poder se conectar com facebook |
-| RFOAP03 | O usuário deve poder fazer login |
-| RFOAP04 | O usuário deve poder visualizar um tutorial sobre o uso do app |
-| RFOAP05 | O usuário deve poder ler noticias |
-| RFOAP06 | O usuário deve poder coletar Ribons |
-| RFOAP07 | O usuário deve poder doar Ribons |
-| RFOAP08 | O usuário deve poder escolher pra que causa ele estará doando |
-| RFOAP09 | O usuário deve poder visualizar o comprovante de doações |
-| RFOAP10 | O usuário deve poder visualizar seu perfil |
-| RFOAP11 | O usuário deve poder vizualizar doações feitas|
-| RFOAP12 | O usuário deve poder vizualizar pra quais instituições são feitas as doações |
-| RFOAP13 | O usuário deve poder comprar Ribons |
-| RFOAP14 | O usuário deve poder conversar com a equipe |
-| RFOAP15 | O usuário deve poder visualizar as perguntas frequentes em relação ao app |
-| RFOAP16 | O usuário deve poder ler politica de privacidade |
-
-# 5. Requisitos
-
-## RFOAP01
-- [RF1](https://github.com/requisitos-2019-1/Ribon/blob/master/Requisitos/Requisitos_Funcionais.md#rf1)
-
----
-## RFOAP02
-- [RF2](https://github.com/requisitos-2019-1/Ribon/blob/master/Requisitos/Requisitos_Funcionais.md#rf2)
-
----
-## RFOAP03
-- [RF16](https://github.com/requisitos-2019-1/Ribon/blob/master/Requisitos/Requisitos_Funcionais.md#rf16)
-
----
-## RFOAP04
-- [RF12](https://github.com/requisitos-2019-1/Ribon/blob/master/Requisitos/Requisitos_Funcionais.md#rf12)
-
----
-## RFOAP05
-- [RF6](https://github.com/requisitos-2019-1/Ribon/blob/master/Requisitos/Requisitos_Funcionais.md#rf6)
-
----
-## RFOAP06
-- [RF7](https://github.com/requisitos-2019-1/Ribon/blob/master/Requisitos/Requisitos_Funcionais.md#rf7)
-
----
-## RFOAP07
-- [RF8](https://github.com/requisitos-2019-1/Ribon/blob/master/Requisitos/Requisitos_Funcionais.md#rf8)
-
----
-## RFOAP08
-- [RF9](https://github.com/requisitos-2019-1/Ribon/blob/master/Requisitos/Requisitos_Funcionais.md#rf9)
-
----
-## RFOAP09
-- [RF10](https://github.com/requisitos-2019-1/Ribon/blob/master/Requisitos/Requisitos_Funcionais.md#rf10)
-
----
-## RFOAP10
-- [RF3](https://github.com/requisitos-2019-1/Ribon/blob/master/Requisitos/Requisitos_Funcionais.md#rf3)
-
----
-## RFOAP11
-- [RF4](https://github.com/requisitos-2019-1/Ribon/blob/master/Requisitos/Requisitos_Funcionais.md#rf4)
-
----
-## RFOAP12
-- [RF5](https://github.com/requisitos-2019-1/Ribon/blob/master/Requisitos/Requisitos_Funcionais.md#rf5)
-
----
-## RFOAP13
-- [RF11](https://github.com/requisitos-2019-1/Ribon/blob/master/Requisitos/Requisitos_Funcionais.md#rf11)
-
----
-## RFOAP14
-- [RF13](https://github.com/requisitos-2019-1/Ribon/blob/master/Requisitos/Requisitos_Funcionais.md#rf13)
-
----
-## RFOAP15
-- [RF14](https://github.com/requisitos-2019-1/Ribon/blob/master/Requisitos/Requisitos_Funcionais.md#rf14)
-
----
-## RFOAP16
-- [RF15](https://github.com/requisitos-2019-1/Ribon/blob/master/Requisitos/Requisitos_Funcionais.md#rf15)
+| RFOAP01 | [O usuário deve poder criar conta](https://github.com/requisitos-2019-1/Ribon/blob/master/Requisitos/Requisitos_Funcionais.md#rf1) |
+| RFOAP02 | [O usuário deve poder se conectar com facebook](https://github.com/requisitos-2019-1/Ribon/blob/master/Requisitos/Requisitos_Funcionais.md#rf2) |
+| RFOAP03 | [O usuário deve poder fazer login](https://github.com/requisitos-2019-1/Ribon/blob/master/Requisitos/Requisitos_Funcionais.md#rf16) |
+| RFOAP04 | [O usuário deve poder visualizar um tutorial sobre o uso do app](https://github.com/requisitos-2019-1/Ribon/blob/master/Requisitos/Requisitos_Funcionais.md#rf12) |
+| RFOAP05 | [O usuário deve poder ler noticias](https://github.com/requisitos-2019-1/Ribon/blob/master/Requisitos/Requisitos_Funcionais.md#rf6) |
+| RFOAP06 | [O usuário deve poder coletar Ribons](https://github.com/requisitos-2019-1/Ribon/blob/master/Requisitos/Requisitos_Funcionais.md#rf7) |
+| RFOAP07 | [O usuário deve poder doar Ribons](https://github.com/requisitos-2019-1/Ribon/blob/master/Requisitos/Requisitos_Funcionais.md#rf8) |
+| RFOAP08 | [O usuário deve poder escolher pra que causa ele estará doando](https://github.com/requisitos-2019-1/Ribon/blob/master/Requisitos/Requisitos_Funcionais.md#rf9) |
+| RFOAP09 | [O usuário deve poder visualizar o comprovante de doações](https://github.com/requisitos-2019-1/Ribon/blob/master/Requisitos/Requisitos_Funcionais.md#rf10) |
+| RFOAP10 | [O usuário deve poder visualizar seu perfil](https://github.com/requisitos-2019-1/Ribon/blob/master/Requisitos/Requisitos_Funcionais.md#rf3) |
+| RFOAP11 | [O usuário deve poder vizualizar doações feitas](https://github.com/requisitos-2019-1/Ribon/blob/master/Requisitos/Requisitos_Funcionais.md#rf4) |
+| RFOAP12 | [O usuário deve poder vizualizar pra quais instituições são feitas as doações](https://github.com/requisitos-2019-1/Ribon/blob/master/Requisitos/Requisitos_Funcionais.md#rf5) |
+| RFOAP13 | [O usuário deve poder comprar Ribons](https://github.com/requisitos-2019-1/Ribon/blob/master/Requisitos/Requisitos_Funcionais.md#rf11) |
+| RFOAP14 | [O usuário deve poder conversar com a equipe](https://github.com/requisitos-2019-1/Ribon/blob/master/Requisitos/Requisitos_Funcionais.md#rf13) |
+| RFOAP15 | [O usuário deve poder visualizar as perguntas frequentes em relação ao app](https://github.com/requisitos-2019-1/Ribon/blob/master/Requisitos/Requisitos_Funcionais.md#rf14) |
+| RFOAP16 | [O usuário deve poder ler politica de privacidade](https://github.com/requisitos-2019-1/Ribon/blob/master/Requisitos/Requisitos_Funcionais.md#rf15) |
