@@ -18,6 +18,7 @@
 ### Priorização
 * [MoSCoW](https://github.com/requisitos-2019-1/Ribon/wiki/MoSCoW)
 * [First Things First](https://github.com/requisitos-2019-1/Ribon/wiki/First-Things-First)
+* [Tabela Geral de Requisitos Funcionais](https://github.com/requisitos-2019-1/Ribon/wiki/Tabela-Geral-de-Requisitos-Funcionais)
 
 ## [Módulo IV - Modelagem](https://github.com/requisitos-2019-1/Ribon/wiki/M%C3%B3dulo-IV---Modelagem)
 
