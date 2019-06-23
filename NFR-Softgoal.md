@@ -4,6 +4,8 @@
 | 28/05/2019 | 1.1 | Criando Adicionando NFRs  | Rafael Teodosio |
 | 28/05/2019 | 1.2 | Adicionando NFR de privacidade  | Lucas kishima |
 | 28/05/2019 | 1.3 | Adicionando de suportabilidade  | Lucas kishima |
+| 22/06/2019 | 1.4 | Adicionando NFR de Desempenho  | Rafael Teodosio |
+| 22/06/2019 | 1.5 | Adicionando NFR de Usabilidade  | Rafael Teodosio |
 
 ## Introdução
 O framework NFR é usado para validação de requisitos não funcionais, através do uso de critérios de qualidade e requisitos funcionais.
@@ -24,11 +26,16 @@ Para desenvolvimento dos NFRs foram utilizados os requisitos não funcionais ide
 -------------------------------------------
 
 #### NFR Usabilidade Do Sistema 2.0  
-![NFR01](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/NFR/NFR%20Usabilidade%20Do%20Sistema%202.png) </br>
+![nrf01](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/NFR/NFR%20Usabilidade%20Do%20Sistema%202.png) </br>
 
 --------------------------------
 
-  ![NFR02](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/NFR/NFR%20Usabilidade%20Do%20Sistema%202%20Completa.png)
+#### NFR Usabilidade Do Sistema 3.0  
+![nrf01](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/NFR/NFR%20USABILIDADE%20DEF.png) </br>
+
+--------------------------------
+
+  ![nrf02](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/NFR/NFR%20USABILIDADE%20DEF%20COMPLETO.png)
 
 ---------------------------------
 Rastro: [RNFU01](https://github.com/requisitos-2019-1/Ribon/wiki/Especifica%C3%A7%C3%A3o-suplementar#21-rnfu01), [RNFU02](https://github.com/requisitos-2019-1/Ribon/wiki/Especifica%C3%A7%C3%A3o-suplementar#22-rnfu02), [RNFU03](https://github.com/requisitos-2019-1/Ribon/wiki/Especifica%C3%A7%C3%A3o-suplementar#23-rnfu03),
@@ -38,11 +45,15 @@ Rastro: [RNFU01](https://github.com/requisitos-2019-1/Ribon/wiki/Especifica%C3%A
 
 ### Desempenho
 
-#### NFR Desempenho do Sistema
+#### NFR Desempenho do Sistema 1.0
   ![nfr03](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/NFR/NFR%20Desempenho%20B.png) </br>
 ------------------------------
-  ![NFR04](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/NFR/NFR%20Desempenho%20B%20Completo.png)
+#### NFR Desempenho do Sistema 2.0
+  ![NFR04](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/NFR/NFR%20Desempenho%20DEF.png)
   ---------------------------------
+  ![NFRD04](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/NFR/NFR%20Desempenho%20DEF%20COMPLETO.png)
+  ---------------------------------
+
 Rastro: [RNFD01](https://github.com/requisitos-2019-1/Ribon/wiki/Especifica%C3%A7%C3%A3o-suplementar#41-rnfd01) e [RNFD02](https://github.com/requisitos-2019-1/Ribon/wiki/Especifica%C3%A7%C3%A3o-suplementar#42-rnfd02)
 
 ### NFR Manutenibilidade 1.0(Descontínuado)
