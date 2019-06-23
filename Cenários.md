@@ -40,6 +40,7 @@ Para padronização do projeto, iremos seguir [este modelo](https://github.com/r
 - [CN015 - Coletar Ribon de História](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Cenarios/CN015_Coletar_ribon_historia.md)
 - [CN016 - Visualizar Tutorial](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Cenarios/CN016_Visualizar_tutorial.md)
 - [CN017 - Compartilhar História](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Cenarios/CN017_Compartilhar_historia.md)
+- [CN018 - Verificar saldo de ribons](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Cenarios/CN018_Verificar_saldo_de_ribons.md)
 
 ## Referências
 > SERRANO, Maurício; SERRANO, Milene. Requisitos - Aula 10, 35 Slides. 1º/2019. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
