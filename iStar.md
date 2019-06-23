@@ -27,10 +27,11 @@ A metodologia utilizada para fazer os I* foram tiradas dos materiais da discipli
 
 ---
 
-## SD01 - Coletar Ribon Diário
+## SD01 - Coletar Ribon Diário 2.0
 
-[1.0](https://github.com/requisitos-2019-1/Ribon/blob/master/dots/SD01%20-%20Coletar%20ribon%20di%C3%A1rio.png)
 ![2.0](https://github.com/requisitos-2019-1/Ribon/blob/master/dots/sd01_V2.png)
+
+[Versão 1.0](https://github.com/requisitos-2019-1/Ribon/blob/master/dots/SD01%20-%20Coletar%20ribon%20di%C3%A1rio.png)
 
 ### Requisitos
 - [RF36](https://github.com/requisitos-2019-1/Ribon/wiki/Tabela-Geral-de-Requisitos-Funcionais#rf36)
@@ -58,8 +59,9 @@ A metodologia utilizada para fazer os I* foram tiradas dos materiais da discipli
 
 ---
 
-## SR03 - Convidar Amigos 1.0
-![i03](https://github.com/requisitos-2019-1/Ribon/blob/master/dots/SR03%20-%20Convidar%20amigos.png)
+## SR03 - Convidar Amigos 2.0
+![2.0](https://github.com/requisitos-2019-1/Ribon/blob/master/dots/SR03_Convidar%20amigos_V2.png)
+[Versão 1.0](https://github.com/requisitos-2019-1/Ribon/blob/master/dots/SR03%20-%20Convidar%20amigos.png)
 
 ### Requisitos
 - [RF42](https://github.com/requisitos-2019-1/Ribon/wiki/Tabela-Geral-de-Requisitos-Funcionais#rf42)
@@ -78,24 +80,29 @@ A metodologia utilizada para fazer os I* foram tiradas dos materiais da discipli
 
 ---
 
-## SR05 - Doar Ribons 1.0
-![i05](https://github.com/requisitos-2019-1/Ribon/blob/master/dots/SR05%20-%20Doar%20Ribons.png)
+## SR05 - Doar Ribons 2.0
+![2.0](https://github.com/requisitos-2019-1/Ribon/blob/master/dots/SR05_Doar_Ribons_V2.png)
+
+[Versão 1.0](https://github.com/requisitos-2019-1/Ribon/blob/master/dots/SR05%20-%20Doar%20Ribons.png)
 
 ### Requisitos
 - [RF8](https://github.com/requisitos-2019-1/Ribon/wiki/Tabela-Geral-de-Requisitos-Funcionais#rf8)
 - [RF9](https://github.com/requisitos-2019-1/Ribon/wiki/Tabela-Geral-de-Requisitos-Funcionais#rf9)
 
 ---
-## SD05 - Doar Ribons SD 1.0
-![d05](https://github.com/requisitos-2019-1/Ribon/blob/master/dots/SD%2005%20-%20Doar%20Ribons.jpg)
+## SD05 - Doar Ribons SD 2.0
+
+![2.0](https://github.com/requisitos-2019-1/Ribon/blob/master/dots/sd02_V2.png)
+[Versão 1.0](https://github.com/requisitos-2019-1/Ribon/blob/master/dots/SD%2005%20-%20Doar%20Ribons.jpg)
 
 ### Requisitos
 - [RF8](https://github.com/requisitos-2019-1/Ribon/wiki/Tabela-Geral-de-Requisitos-Funcionais#rf8)
 
 ---
-## SR06 - Ler História 2.0
-![i66](https://github.com/requisitos-2019-1/Ribon/blob/master/dots/SR06_Ler_Historia_V2.png)
+## SR06 - Ler História 3.0
+![3.0](https://github.com/requisitos-2019-1/Ribon/blob/master/dots/ler_historias.png)
 
+[Versão 2.0](https://github.com/requisitos-2019-1/Ribon/blob/master/dots/SR06_Ler_Historia_V2.png)
 [Versão 1.0](https://github.com/requisitos-2019-1/Ribon/blob/master/dots/SR06%20-%20Ler%20Hist%C3%B3rias.png)
 
 ### Requisitos
@@ -103,15 +110,17 @@ A metodologia utilizada para fazer os I* foram tiradas dos materiais da discipli
 - [RF7](https://github.com/requisitos-2019-1/Ribon/wiki/Tabela-Geral-de-Requisitos-Funcionais#rf7)
 
 ---
-## SR07 - Verificar Comprovantes 1.0
-![i07](https://github.com/requisitos-2019-1/Ribon/blob/master/dots/SR07%20-%20Verificar%20Comprovantes.png)
+## SR07 - Verificar Comprovantes 2.0
+![2.0](https://github.com/requisitos-2019-1/Ribon/blob/master/dots/SR07_Verificar_Comprovantes_V2.png)
+[Versão 1.0](https://github.com/requisitos-2019-1/Ribon/blob/master/dots/SR07%20-%20Verificar%20Comprovantes.png)
 
 ### Requisitos
 - [RF10](https://github.com/requisitos-2019-1/Ribon/wiki/Tabela-Geral-de-Requisitos-Funcionais#rf10)
 
 ---
-## SR08 - Vizualizar ONGS 1.0
-![i08](https://github.com/requisitos-2019-1/Ribon/blob/master/dots/SR08%20-%20Visualizar%20ONGs.png)
+## SR08 - Visualizar ONGS 2.0
+![2.0](https://github.com/requisitos-2019-1/Ribon/blob/master/dots/SR08_Visualizar_ONGs_V2.png)
+[Versão 1.0](https://github.com/requisitos-2019-1/Ribon/blob/master/dots/SR08%20-%20Visualizar%20ONGs.png)
 ---
 
 ## Rastro
