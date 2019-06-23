@@ -24,11 +24,11 @@ Para desenvolvimento dos NFRs foram utilizados os requisitos não funcionais ide
 -------------------------------------------
 
 #### NFR Usabilidade Do Sistema 2.0  
-![nrf01](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/NFR/NFR%20Usabilidade%20Do%20Sistema%202.png) </br>
+![NFR01](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/NFR/NFR%20Usabilidade%20Do%20Sistema%202.png) </br>
 
 --------------------------------
 
-  ![nrf02](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/NFR/NFR%20Usabilidade%20Do%20Sistema%202%20Completa.png)
+  ![NFR02](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/NFR/NFR%20Usabilidade%20Do%20Sistema%202%20Completa.png)
 
 ---------------------------------
 Rastro: [RNFU01](https://github.com/requisitos-2019-1/Ribon/wiki/Especifica%C3%A7%C3%A3o-suplementar#21-rnfu01), [RNFU02](https://github.com/requisitos-2019-1/Ribon/wiki/Especifica%C3%A7%C3%A3o-suplementar#22-rnfu02), [RNFU03](https://github.com/requisitos-2019-1/Ribon/wiki/Especifica%C3%A7%C3%A3o-suplementar#23-rnfu03),
@@ -41,7 +41,7 @@ Rastro: [RNFU01](https://github.com/requisitos-2019-1/Ribon/wiki/Especifica%C3%A
 #### NFR Desempenho do Sistema
   ![nfr03](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/NFR/NFR%20Desempenho%20B.png) </br>
 ------------------------------
-  ![nrf04](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/NFR/NFR%20Desempenho%20B%20Completo.png)
+  ![NFR04](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/NFR/NFR%20Desempenho%20B%20Completo.png)
   ---------------------------------
 Rastro: [RNFD01](https://github.com/requisitos-2019-1/Ribon/wiki/Especifica%C3%A7%C3%A3o-suplementar#41-rnfd01) e [RNFD02](https://github.com/requisitos-2019-1/Ribon/wiki/Especifica%C3%A7%C3%A3o-suplementar#42-rnfd02)
 
@@ -54,29 +54,29 @@ Rastro: [RNFD01](https://github.com/requisitos-2019-1/Ribon/wiki/Especifica%C3%A
   ![nfr06](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/NFR/NFR%20Manutencao%202%20Completa.png)
 ---------------------------------
 ### Privacidade
-#### NRF Privacidade 1.0
+#### NFR Privacidade 1.0
 ![nfr07](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/NFR/privacidade1_0.png) </br>
 --------------------------------
-#### NRF Privacidade 2.0
+#### NFR Privacidade 2.0
 ![nfr08](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/NFR/privacidade.png) </br>
 --------------------------------
 ![nfr09](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/NFR/privacidade2_0.png) </br>
 --------------------------------
-#### NRF Privacidade 3.0
+#### NFR Privacidade 3.0
 ![nfr13](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/NFR/privacidade_def.png) </br>
 --------------------------------
 ![nfr14](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/NFR/privacidade_def_priorizado.png) </br>
 --------------------------------
 ### Suportabilidade
-#### NRF Suportabilidade 1.0
+#### NFR Suportabilidade 1.0
 ![nfr10](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/NFR/suportabilidade.png) </br>
 --------------------------------
-#### NRF Suportabilidade 2.0
+#### NFR Suportabilidade 2.0
 ![nfr11](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/NFR/suportabilidade2.png) </br>
 --------------------------------
 ![nfr12](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/NFR/suportabilidade2_1.png) </br>
 --------------------------------
-#### NRF Suportabilidade 3.0
+#### NFR Suportabilidade 3.0
 ![nfr15](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/NFR/suportabilidade_def.png) </br>
 --------------------------------
 ![nfr16](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/NFR/suportabilidade_def_priorizado.png) </br>
