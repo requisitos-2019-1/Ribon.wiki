@@ -20,8 +20,8 @@ Para padronização do projeto, iremos seguir [este modelo](https://github.com/r
 - [LX001 - Água Potável](https://github.com/requisitos-2019-1/Ribon/wiki/LX001-%C3%81gua-pot%C3%A1vel)
 - [LX002 - Aplicativo](https://github.com/requisitos-2019-1/Ribon/wiki/LX002---Aplicativo)
 - [LX003 - Aplicativo não Funciona](https://github.com/requisitos-2019-1/Ribon/wiki/LX003---Aplicativo-n%C3%A3o-funciona) - Modelo não evoluido
-- [LX004 - Card](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/LX004_Card.md)
-- [LX005 - Causa](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/LX005_Causa.md)
+- [LX004 - Card](https://github.com/requisitos-2019-1/Ribon/wiki/LX004---Card)
+- [LX005 - Causa](https://github.com/requisitos-2019-1/Ribon/wiki/LX005---Causa)
 - [LX006 - Coletar](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/LX006_Coletar.md)
 - [LX007 - Comprar](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/LX007_Comprar.md)
 - [LX008 - Comprovante de Doações](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/LX008_Comprovante_de_doa%C3%A7oes.md)
