@@ -2,7 +2,7 @@
 |---|---|---|---|
 | 22/04/2019 | 1.0 | Adicionando introdução, objetivo e metodologia| Lucas Kishima |
 | 22/04/2019 | 2.0 | Arrumando Léxicos | Henrique Martins |
-| 23/06/2019 | 2.0 | Lexicos adicionados a Wiki | Victor ROdrigues |
+| 23/06/2019 | 2.0 | Lexicos adicionados a Wiki | Victor Rodrigues |
 
 
 # Introdução
