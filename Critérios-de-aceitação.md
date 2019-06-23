@@ -4,6 +4,7 @@
 | 07/05/2019 | 1.1 | Criando Introdução | Lucas kishima |
 | 07/05/2019 | 1.2 | Criando Objetivo | Lucas kishima |
 | 07/05/2019 | 1.3 | Adicionando Criterios | Rafael Teodosio |
+| 23/06/2019 | 1.4 | Adicionados todos os critérios | Victor Rodrigues |
 
 ## Introdução
 Os critérios de aceitação são uma lista de critérios necessários para que a história seja concluída de forma que atenda os requisitos do usuário e seja aceita pelo Product Owner.
@@ -157,33 +158,107 @@ Os integrantes do grupo levantaram através de argumentação e introspecção o
 - [ ] O usuário deve poder ver a data de publicação da história
 - [ ] O responsável pela notícia deve colocar a fonte da notícia
 
-### US031 - ser capaz de coletar padrões de utilização, frequência e alcance do uso 
-### US032 - poder coletar o conteúdo que o usuário lê, usa ou cria e os anúncios clicados pelo usuário 
+### US031 - ser capaz de coletar padrões de utilização, frequência e alcance do uso
+- [ ] O sistema deve pedir autorização do usuário para tais práticas
+- [ ] Deve estar descrito na politica de privacidade quaisquer praticas relacionadas
+- [ ] O usuário deve poder interromper todas as práticas mensionadas a qualquer momento
+
+### US032 - poder coletar o conteúdo que o usuário lê, usa ou cria e os anúncios clicados pelo usuário
+- [ ] O usuário deve autorizar o sistema para utilização de tais práticas
+- [ ] O sistema deve descrever em detalhes quaisquer praticas relacionas na política de privacidade
+- [ ] O usuário deve poder interromper todas as práticas mensionadas a qualquer momento
+
 ### US033 - poder coletar a duração das sessões do usuário 
-### US034 - poder criar um histórico de informação detalhada do usuário e ligar todas as informações com a sua conta 
+- [ ] O usuário deve autorizar o sistema para utilização de tais práticas
+- [ ] O sistema deve descrever em detalhes quaisquer praticas relacionas na política de privacidade
+- [ ] O usuário deve poder interromper todas as práticas mensionadas a qualquer momento
+
+### US034 - poder criar um histórico de informação detalhada do usuário e ligar todas as informações com a sua conta
+- [ ] O usuário deve autorizar o sistema para utilização de tais práticas
+- [ ] O sistema deve descrever em detalhes quaisquer praticas relacionas na política de privacidade
+- [ ] O usuário deve poder interromper todas as práticas mensionadas a qualquer momento
+
+
 ### US035 - poder determinar o tipo de navegador utilizado para acessar o app 
+- [ ] O sistema deve descrever em detalhes quaisquer praticas relacionas na política de privacidade
+
 ### US036 - poder coletar data e hora de acesso ao app 
+- [ ] O usuário deve autorizar o sistema para utilização de tais práticas
+- [ ] O sistema deve descrever em detalhes quaisquer praticas relacionas na política de privacidade
+- [ ] O usuário deve poder interromper todas as práticas mensionadas a qualquer momento
+
 ### US037 - poder coletar páginas acessadas através do app 
+- [ ] O usuário deve autorizar o sistema para utilização de tais práticas
+- [ ] O sistema deve descrever em detalhes quaisquer praticas relacionas na política de privacidade
+- [ ] O usuário deve poder interromper todas as práticas mensionadas a qualquer momento
+
 ### US038 - poder coletar localização geográfica do usuário 
+- [ ] O usuário deve autorizar o sistema para utilização de tais práticas
+- [ ] O sistema deve descrever em detalhes quaisquer praticas relacionas na política de privacidade
+- [ ] O usuário deve poder interromper todas as práticas mensionadas a qualquer momento
+
 ### US039 - ser capaz de determinar se o app foi acessado através de um link e determinar o endereço deste site 
+- [ ] O usuário deve autorizar o sistema para utilização de tais práticas
+- [ ] O sistema deve descrever em detalhes quaisquer praticas relacionas na política de privacidade
+- [ ] O usuário deve poder interromper todas as práticas mensionadas a qualquer momento
+
 ### US040 - ser capaz de Identificar o dispositivo utilizado 
+- [ ] O usuário deve autorizar o sistema para utilização de tais práticas
+- [ ] O sistema deve descrever em detalhes quaisquer praticas relacionas na política de privacidade
+- [ ] O usuário deve poder interromper todas as práticas mensionadas a qualquer momento
+
 ### US041 - ser capaz de proteger informações do usuário 
+- [ ] O sistema deve apresentar um bom sistema de segurança de dados
+- [ ] O sistema deve possuir uma politica de privacidade consistente
+
 ### US042 - ser capaz de repassar informações dos usuários 
+- [ ] O usuário deve autorizar o sistema para utilização de tais práticas
+- [ ] O sistema deve descrever em detalhes quaisquer praticas relacionas na política de privacidade
+- [ ] O usuário deve poder interromper todas as práticas mensionadas a qualquer momento
+
 ### US043 - ser capaz de retornar o sucesso da doação feita pelo usuário 
+- [ ] O sistema deve apresentar ao usuário de maneira gráfica o sucesso das doações
+- [ ] O sistema deve apresentar ao usuário de maneira gráfica o fracasso das doações
+
 ### US044 - possibilitar o compartilhamento de histórias 
+- [ ] O sistema deve possuir um sistema facilitado de compartilhamento
+
 ### US045 - poder redirecionar o usuário à página da notícia 
-### US046 - que o sistema seja fácil de ser utilizado 
-### US047 - que o design do sistema seja intuitivo 
-### US049 - que o usuário possua conhecimentos mínimos acerca do uso de aplicações mobile 
-### US050 - ser capaz de proteger informações do usuário 
-### US051 - que o sistema certifique os usuários que as doações feitas pelos mesmos realmente estão sendo realizadas 
-### US052 - que o aplicativo Ribon tenha acesso constante à internet 
-### US053 - que o celular do usuário seja capaz de comportar e fazer os cálculos necessários 
-### US054 - que o aplicativo Ribon tenha suporte apenas em dispositivos com versões superiores a Android 4.1 ou IOS 8.0 e que tenham acesso à internet 
+- [ ] O sistema deve disponibilizar o redirecionamento para o fonte da noticia
+
+### US046 - que o sistema seja fácil de ser utilizado
+- [ ] O sistema deve apresentar vocabulário simples
+- [ ] O sistema deve apresentar uma Interface interativa
+
 
 ### US047 - design do sistema intuitivo
 - [ ] O sistema deve possi ícones intuitivos
 - [ ] Ajudar a guiar o usuário através do uso da aplicação
+
+### US049 - que o usuário possua conhecimentos mínimos acerca do uso de aplicações mobile 
+- [ ] O usuário deve possui conhecimento suficiente para poder interagir com um smartphone
+- [ ] O usuário deve possuir conhecimento suficiente para realizar instalações de apps em um smartphone
+- [ ] O usuário deve possuir conhecimento suficiente, ou que seja ensinado a manusear o aplicativo ribon
+
+### US050 - ser capaz de proteger informações do usuário
+- [ ] O sistema deve apresentar um bom sistema de segurança de dados
+- [ ] O sistema deve possuir uma politica de privacidade consistente
+
+### US051 - que o sistema certifique os usuários que as doações feitas pelos mesmos realmente estão sendo realizadas 
+- [ ] O sistema deve apresentar comprovantes das doações feitas com a ajuda dos usuários
+- [ ] O sistema deve apresentar valores e impactos causados pelas doações 
+
+### US052 - que o aplicativo Ribon tenha acesso constante à internet
+- [ ] O usuário deve estar conectado a uma rede Wifi ou Móvel
+- [ ] O usuário deve possuir conexão constante e initerrupta
+
+### US053 - que o celular do usuário seja capaz de comportar e fazer os cálculos necessários 
+- [ ] O usuário deve certificar-se que o smartphone esteja em pleno funcionamento
+
+### US054 - que o aplicativo Ribon tenha suporte apenas em dispositivos com versões superiores a Android 4.1 ou IOS 8.0 e que tenham acesso à internet
+- [ ] O sistema deve utilizar sistemas operacionas que possuem o mínimo desejado de segurança
+- [ ] O sistema deve utilizar sistemas operacionais que abrengem a maioria dos usuários 
+
 
 
 ## Refêrencias
