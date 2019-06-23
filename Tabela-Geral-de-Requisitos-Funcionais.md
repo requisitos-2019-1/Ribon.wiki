@@ -237,6 +237,7 @@
  ### Fontes
 
  - [RFOAP04](https://github.com/requisitos-2019-1/Ribon/wiki/Observa%C3%A7%C3%A3o---An%C3%A1lise-de-Protocolo)
+ - [CN016](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Cenarios/CN016_Visualizar_tutorial.md)
  - [LX002](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/LX002_Aplicativo.md)
  - [US012](https://github.com/requisitos-2019-1/Ribon/wiki/Backlog-de-Produto#user-stories)
 
@@ -506,6 +507,7 @@
  Como o aplicativo deve possibilitar o compartilhamento de histórias para amigosconecidos ou quem desejarmos 
  ### Fontes
  - [RFST03](https://github.com/requisitos-2019-1/Ribon/wiki/Story-Telling)
+ - [CN017](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Cenarios/CN017_Compartilhar_historia.md)
  - [LX014](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/LX014_Historia.md)
  - [UC013](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD002_Ler_Historia/UC013_Compartilhar_Hist%C3%B3ria.md)
 
@@ -617,6 +619,7 @@
  ### Fontes
  - [RFIU04](https://github.com/requisitos-2019-1/Ribon/wiki/Introspec%C3%A7%C3%A3o)
  - [CN009](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Cenarios/CN009_Ler_Historias.md)
+ - [CN017](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Cenarios/CN017_Compartilhar_historia.md)
  - [LX014](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/LX014_Historia.md)
  - [UC013](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD002_Ler_Historia/UC013_Compartilhar_Hist%C3%B3ria.md)
  - [US020](https://github.com/requisitos-2019-1/Ribon/wiki/Backlog-de-Produto#user-stories)
