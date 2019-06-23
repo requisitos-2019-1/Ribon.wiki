@@ -27,9 +27,10 @@ A metodologia utilizada para fazer os I* foram tiradas dos materiais da discipli
 
 ---
 
-## SD01 - Coletar Ribon Diário 1.0
+## SD01 - Coletar Ribon Diário
 
-![d01](https://github.com/requisitos-2019-1/Ribon/blob/master/dots/SD01%20-%20Coletar%20ribon%20di%C3%A1rio.png)
+[1.0](https://github.com/requisitos-2019-1/Ribon/blob/master/dots/SD01%20-%20Coletar%20ribon%20di%C3%A1rio.png)
+![2.0](https://github.com/requisitos-2019-1/Ribon/blob/master/dots/sd01_V2.png)
 
 ### Requisitos
 - [RF36](https://github.com/requisitos-2019-1/Ribon/wiki/Tabela-Geral-de-Requisitos-Funcionais#rf36)
