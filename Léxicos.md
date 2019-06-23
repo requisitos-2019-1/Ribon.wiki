@@ -17,7 +17,7 @@ Os integrantes do grupo levantaram os termos importantes no meio da aplicação.
 Para padronização do projeto, iremos seguir [este modelo](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Modelos/ModeloLexicos.md) para elaboração dos cenários.
 
 # Léxicos
-- [LX001 - Água Potável](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/LX001_Agua_potavel.md)
+- [LX001 - Água Potável](https://github.com/requisitos-2019-1/Ribon/wiki/LX001-%C3%81gua-pot%C3%A1vel)
 - [LX002 - Aplicativo](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/LX002_Aplicativo.md)
 - [LX003 - Aplicativo não Funciona](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/LX003_Aplicativo_nao_Funciona.md)
 - [LX004 - Card](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/LX004_Card.md)
