@@ -4,10 +4,11 @@
 |24/06/2019| Adição de introdução, metodologia, bibliografia e sumário| Victor Rodrigues |
 
 # Sumário
-* [1. Introdução](#1-introdução)
-* [2. Metodologia](#2-metodologia)
-* [3. Argumentação](#3-argumentação)
-* [4. Referências](#4-referências)
+- [Sumário](#Sum%C3%A1rio)
+- [1. Introdução](#1-Introdu%C3%A7%C3%A3o)
+- [2. Metodologia](#2-Metodologia)
+- [3. Argumentação](#3-Argumenta%C3%A7%C3%A3o)
+- [4. Referências](#4-Refer%C3%AAncias)
 
 # 1. Introdução
 
