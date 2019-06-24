@@ -5,6 +5,7 @@
 | 18/06/2019 | 1.2    | Adição De Requisitos Não-Funcionais, e Elicitação | Rafael Teodosio  |
 | 18/06/2019 | 1.3    | Elicitação e Modelagem                            | Rafael Teodosio  |
 | 18/06/2019 | 1.3    | Legendas                                          | Rafael Teodosio  |
+| 24/06/2019 | 1.4    | Corrigindo Links Errados | Rafael Teodosio        | Rafael Teodosio  |
 
 # Legendas
 
