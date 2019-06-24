@@ -1,0 +1,1 @@
+Ferramenta gráfica desenvolvida pelo grupo para facilitar as análises e verificações.
