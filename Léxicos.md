@@ -31,7 +31,7 @@ Para padronização do projeto, iremos seguir [este modelo](https://github.com/r
 
 # 5. Léxicos
 
-- [LX001 - Água Potável](https://github.com/requisitos-2019-1/Ribon/wiki/LX001-%C3%81gua-pot%C3%A1vel)
+- [LX001 - Água Potável](https://github.com/requisitos-2019-1/Ribon/wiki/LX001---%C3%81gua-pot%C3%A1vel)
 - [LX002 - Aplicativo](https://github.com/requisitos-2019-1/Ribon/wiki/LX002---Aplicativo)
 - [LX003 - Aplicativo não Funciona](https://github.com/requisitos-2019-1/Ribon/wiki/LX003---Aplicativo-n%C3%A3o-funciona) - Modelo não evoluido
 - [LX004 - Card](https://github.com/requisitos-2019-1/Ribon/wiki/LX004---Card)
