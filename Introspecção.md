@@ -9,7 +9,6 @@
 | 23/06/2019 | 1.5    | Adicionando Sumário e Links corretos                       | Victor Rodrigues |
 
 # Sumário
-
 - [1. Introdução](#1-Introdu%C3%A7%C3%A3o)
 - [2. Objetivo](#2-Objetivo)
 - [3. Metodologia](#3-Metodologia)
@@ -17,6 +16,7 @@
   - [Introspecção do ponto de vista do cliente.](#Introspec%C3%A7%C3%A3o-do-ponto-de-vista-do-cliente)
   - [Introspecção do ponto de vista do patrocinador.](#Introspec%C3%A7%C3%A3o-do-ponto-de-vista-do-patrocinador)
   - [Introspecção do ponto de vista do usuário.](#Introspec%C3%A7%C3%A3o-do-ponto-de-vista-do-usu%C3%A1rio)
+- [5. Referências](#5-Refer%C3%AAncias)
 
 # 1. Introdução
 
@@ -78,3 +78,9 @@ Eu como patrocinador, possuo interesse que a aplicação realize ações de mark
 | RFIU011 | [O usuário deve poder clicar na história para ler a mesma por completo](https://github.com/requisitos-2019-1/Ribon/wiki/Tabela-Geral-de-Requisitos-Funcionais#rf47)                         |
 | RFIU012 | [O usuário deve poder navegar por um feed de histórias](https://github.com/requisitos-2019-1/Ribon/wiki/Tabela-Geral-de-Requisitos-Funcionais#rf48)                                         |
 | RFIU013 | [O aplicativo deve proteger as informações do usuário](https://github.com/requisitos-2019-1/Ribon/wiki/Tabela-Geral-de-Requisitos-Funcionais#rf28)                                          |
+
+# 5. Referências
+
+> SERRANO, Maurício; SERRANO, Milene. Requisitos - Aula 07. 2º/2018. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA. 
+> 
+> Grupo Uber. 2º semestre de 2018, disponível em: https://github.com/victorhdcoelho/Requisitos-uber-2018.2/wiki/Argumentacao
