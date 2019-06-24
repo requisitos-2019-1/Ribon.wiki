@@ -7,7 +7,7 @@
 
 # [UC002](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Cenarios/Ver_Causas.md) - Abrir Menu de Doações
 
-![diagrama](Doar_Ribons.png)
+![diagrama](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD001_Doar_Ribons/Doar_Ribons.png)
 
 Versão 1.0.
 
