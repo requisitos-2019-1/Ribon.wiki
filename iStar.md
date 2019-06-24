@@ -1,6 +1,7 @@
 | Data       | Versão | Descrição     | Autor           |
 | ---------- | ------ | ------------- | --------------- |
 | 28/05/2019 | 1.0    | Criando iStar | Rafael Teodosio |
+| 24/06/2019 | 2.0    | Corrigindo Links | Rafael Teodosio |
 
 # Sumário
 
