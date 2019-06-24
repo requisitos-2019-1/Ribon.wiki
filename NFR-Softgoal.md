@@ -57,10 +57,7 @@ Para desenvolvimento dos NFRs foram utilizados os requisitos não funcionais ide
 
 ---
 
-Rastro: [RNFU01](https://github.com/requisitos-2019-1/Ribon/wiki/Especifica%C3%A7%C3%A3o-suplementar#21-rnfu01), [RNFU02](https://github.com/requisitos-2019-1/Ribon/wiki/Especifica%C3%A7%C3%A3o-suplementar#22-rnfu02), [RNFU03](https://github.com/requisitos-2019-1/Ribon/wiki/Especifica%C3%A7%C3%A3o-suplementar#23-rnfu03),
-[RNFU04](https://github.com/requisitos-2019-1/Ribon/wiki/Especifica%C3%A7%C3%A3o-suplementar#24-rnfu04),
-[RNFSA01](https://github.com/requisitos-2019-1/Ribon/wiki/Especifica%C3%A7%C3%A3o-suplementar#71-rnfsa01),
-[RNFI03](https://github.com/requisitos-2019-1/Ribon/wiki/Especifica%C3%A7%C3%A3o-suplementar#93-rnfi03).
+Rastro: [RNF1](https://github.com/requisitos-2019-1/Ribon/wiki/Tabela-Geral-de-Requisitos-N%C3%A3o-Funcionais#rnf1),[RNF2](https://github.com/requisitos-2019-1/Ribon/wiki/Tabela-Geral-de-Requisitos-N%C3%A3o-Funcionais#rnf2),[RNF11](https://github.com/requisitos-2019-1/Ribon/wiki/Tabela-Geral-de-Requisitos-N%C3%A3o-Funcionais#rnf11),[RNF12](https://github.com/requisitos-2019-1/Ribon/wiki/Tabela-Geral-de-Requisitos-N%C3%A3o-Funcionais#rnf12)
 
 ### Desempenho
 
@@ -78,7 +75,7 @@ Rastro: [RNFU01](https://github.com/requisitos-2019-1/Ribon/wiki/Especifica%C3%A
 
 ---
 
-Rastro: [RNFD01](https://github.com/requisitos-2019-1/Ribon/wiki/Especifica%C3%A7%C3%A3o-suplementar#41-rnfd01) e [RNFD02](https://github.com/requisitos-2019-1/Ribon/wiki/Especifica%C3%A7%C3%A3o-suplementar#42-rnfd02)
+Rastro: [RNF5](https://github.com/requisitos-2019-1/Ribon/wiki/Tabela-Geral-de-Requisitos-N%C3%A3o-Funcionais#rnf5)
 
 ### NFR Manutenibilidade 1.0(Descontínuado)
 
@@ -112,6 +109,7 @@ Rastro: [RNFD01](https://github.com/requisitos-2019-1/Ribon/wiki/Especifica%C3%A
 
 ## ![nfr14](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/NFR/privacidade_def_priorizado.png) </br>
 
+Rastro: [RNF14](https://github.com/requisitos-2019-1/Ribon/wiki/Tabela-Geral-de-Requisitos-N%C3%A3o-Funcionais#rnf14)
 ### Suportabilidade
 
 #### NFR Suportabilidade 1.0
@@ -130,7 +128,7 @@ Rastro: [RNFD01](https://github.com/requisitos-2019-1/Ribon/wiki/Especifica%C3%A
 
 ## ![nfr16](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/NFR/suportabilidade_def_priorizado.png) </br>
 
-Rastro: [RNFS01](https://github.com/requisitos-2019-1/Ribon/wiki/Especifica%C3%A7%C3%A3o-suplementar#51-rnfs01)
+Rastro: [RNF10](https://github.com/requisitos-2019-1/Ribon/wiki/Tabela-Geral-de-Requisitos-N%C3%A3o-Funcionais#rnf10),[RNF9](https://github.com/requisitos-2019-1/Ribon/wiki/Tabela-Geral-de-Requisitos-N%C3%A3o-Funcionais#rnf9)
 
 # 5. Refêrencias:
 
