@@ -31,16 +31,16 @@ Para este Story Telling foi convidada uma pessoa próxima a um membro do grupo o
 
 | ID     | Requisito                                                                                                                                                                         |
 | ------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| RFST01 | [O aplicativo deve ser capaz de retornar o sucesso da doação feita pelo usuário](https://github.com/requisitos-2019-1/Ribon/blob/master/Requisitos/Requisitos_Funcionais.md#rf30) |
-| RFST02 | [O usuário deve ser esclarecido sobre como o app funciona pela primeira vez](https://github.com/requisitos-2019-1/Ribon/blob/master/Requisitos/Requisitos_Funcionais.md#rf31)     |
-| RFST03 | [O aplicativo deve possibilitar o compartilhamento de histórias](https://github.com/requisitos-2019-1/Ribon/blob/master/Requisitos/Requisitos_Funcionais.md#rf32)                 |
-| RFST04 | [O usuário deve poder realizar login](https://github.com/requisitos-2019-1/Ribon/blob/master/Requisitos/Requisitos_Funcionais.md#rf16)                                            |
-| RFST05 | [O usuário deve poder visualizar seu históricos de doações](https://github.com/requisitos-2019-1/Ribon/blob/master/Requisitos/Requisitos_Funcionais.md#rf4)                       |
-| RFST06 | [O usuário deve pode consultar seu saldo de ribons](https://github.com/requisitos-2019-1/Ribon/blob/master/Requisitos/Requisitos_Funcionais.md#rf43)                              |
-| RFST07 | [O usuário deve poder coletar ribons](https://github.com/requisitos-2019-1/Ribon/blob/master/Requisitos/Requisitos_Funcionais.md#rf7)                                             |
-| RFST08 | [O usuário deve poder doar ribons](https://github.com/requisitos-2019-1/Ribon/blob/master/Requisitos/Requisitos_Funcionais.md#rf8)                                                |
-| RFST09 | [O usuário deve poder comprar ribons](https://github.com/requisitos-2019-1/Ribon/blob/master/Requisitos/Requisitos_Funcionais.md#rf11)                                            |
-| RFST10 | [O usuário deve poder verificar os comprovantes de doações](https://github.com/requisitos-2019-1/Ribon/blob/master/Requisitos/Requisitos_Funcionais.md#rf10)                      |
+| RFST01 | [O aplicativo deve ser capaz de retornar o sucesso da doação feita pelo usuário](https://github.com/requisitos-2019-1/Ribon/wiki/Tabela-Geral-de-Requisitos-Funcionais#rf30) |
+| RFST02 | [O usuário deve ser esclarecido sobre como o app funciona pela primeira vez](https://github.com/requisitos-2019-1/Ribon/wiki/Tabela-Geral-de-Requisitos-Funcionais#rf31)     |
+| RFST03 | [O aplicativo deve possibilitar o compartilhamento de histórias](https://github.com/requisitos-2019-1/Ribon/wiki/Tabela-Geral-de-Requisitos-Funcionais#rf32)                 |
+| RFST04 | [O usuário deve poder realizar login](https://github.com/requisitos-2019-1/Ribon/wiki/Tabela-Geral-de-Requisitos-Funcionais#rf16)                                            |
+| RFST05 | [O usuário deve poder visualizar seu históricos de doações](https://github.com/requisitos-2019-1/Ribon/wiki/Tabela-Geral-de-Requisitos-Funcionais#rf4)                       |
+| RFST06 | [O usuário deve pode consultar seu saldo de ribons](https://github.com/requisitos-2019-1/Ribon/wiki/Tabela-Geral-de-Requisitos-Funcionais#rf43)                              |
+| RFST07 | [O usuário deve poder coletar ribons](https://github.com/requisitos-2019-1/Ribon/wiki/Tabela-Geral-de-Requisitos-Funcionais#rf7)                                             |
+| RFST08 | [O usuário deve poder doar ribons](https://github.com/requisitos-2019-1/Ribon/wiki/Tabela-Geral-de-Requisitos-Funcionais#rf8)                                                |
+| RFST09 | [O usuário deve poder comprar ribons](https://github.com/requisitos-2019-1/Ribon/wiki/Tabela-Geral-de-Requisitos-Funcionais#rf11)                                            |
+| RFST10 | [O usuário deve poder verificar os comprovantes de doações](https://github.com/requisitos-2019-1/Ribon/wiki/Tabela-Geral-de-Requisitos-Funcionais#rf10)                      |
 
 # 5. Referências
 
