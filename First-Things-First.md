@@ -1,17 +1,24 @@
-## 1. Introdução
+# Sumário
+
+- [1. Introdução](#1-Introdu%C3%A7%C3%A3o)
+- [2. Objetivos](#2-Objetivos)
+- [3. Tabela de prioridade](#3-Tabela-de-prioridade)
+- [4. Referências](#4-Refer%C3%AAncias)
+
+# 1. Introdução
 
 Este artefato tem como propósito apresentar a análise feita a partir da utilização da técnica de priorização 'First Things First' a partir das funcionalidades da aplicação [Ribon](https://home.ribon.io/).
 
 Serão levantadas as análises das funcionalidades, divididas de tal forma que, seja possível levantar cálculos de benefícios, penalidades e riscos relativos, indicados pela técnica de priorização utilizada (FTF).
 
-## 2. Objetivos
+# 2. Objetivos
 
 Ao utilizar a técnica de priorização de requisitos, o objetivo a se alcançar é estabelecer uma certa ordem de prioridade em relação à implementação de certas funcionalidades, considerando fatores que impactam na disponibilização delas aos usuários da aplicação.
 
-## 3. Tabela de prioridade
+# 3. Tabela de prioridade
 
-| FUNCIONALIDADES                                                                                                  | BENEFÍCIO RELATIVO | PENALIDADE RELATIVA | VALOR TOTAL | VALOR (%) | CUSTO RELATIVO | CUSTO (%) | RISCO RELATIVO | RISCO (%) | PRIORIDADE |
-|----------------------------------------------------------------------------------------------------------------------------|--------------------|---------------------|-------------|-----------|----------------|-----------|----------------|-----------|------------|
+| FUNCIONALIDADES                                                                                                            | BENEFÍCIO RELATIVO | PENALIDADE RELATIVA | VALOR TOTAL | VALOR (%) | CUSTO RELATIVO | CUSTO (%) | RISCO RELATIVO | RISCO (%) | PRIORIDADE |
+| -------------------------------------------------------------------------------------------------------------------------- | ------------------ | ------------------- | ----------- | --------- | -------------- | --------- | -------------- | --------- | ---------- |
 | O usuário dever poder vizualizar pra quais instituições são feitas as doações                                              | 8                  | 6                   | 14          | 4,023%    | 2              | 2,299%    | 1              | 1,136%    | 1,171      |
 | O usuário dever poder coletar Ribons                                                                                       | 9                  | 9                   | 18          | 5,172%    | 2              | 2,299%    | 2              | 2,273%    | 1,131      |
 | O usuário dever poder doar Ribons                                                                                          | 9                  | 9                   | 18          | 5,172%    | 2              | 2,299%    | 2              | 2,273%    | 1,131      |
@@ -44,7 +51,10 @@ Ao utilizar a técnica de priorização de requisitos, o objetivo a se alcançar
 | O aplicativo deve ser capaz de Identificar o dispositivo utilizado                                                         | 3                  | 2                   | 5           | 1,437%    | 3              | 3,448%    | 2              | 2,273%    | 0,251      |
 | O aplicativo deve ser capaz de determinar se o app foi acessado através de um link e determinar o endereço deste site      | 3                  | 2                   | 5           | 1,437%    | 3              | 3,448%    | 3              | 3,409%    | 0,210      |
 | O aplicativo deve poder coletar a duração das sessões do usuário                                                           | 2                  | 1                   | 3           | 0,862%    | 2              | 2,299%    | 3              | 3,409%    | 0,151      |
-| **TOTAIS**                                                                                                                     | **191**                | **157**                 | **348**         | **100**       | **87**             | **100**       | **88**             | **100**       |            |
+| **TOTAIS**                                                                                                                 | **191**            | **157**             | **348**     | **100**   | **87**         | **100**   | **88**         | **100**   |            |
 
-## 4. Referências
- - Requisitos - Aula 07. Mauricio Serrano e Milene Serrano
+# 4. Referências
+
+> SERRANO, Maurício; SERRANO, Milene. Requisitos - 2º/2018. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
+>
+> Grupo Uber. 2º semestre de 2018, disponível em: https://github.com/victorhdcoelho/Requisitos-uber-2018.2/wiki/
