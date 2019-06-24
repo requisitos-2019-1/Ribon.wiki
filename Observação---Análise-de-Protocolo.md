@@ -30,22 +30,22 @@ As técnicas mencionadas anteriormente foram realizadas através do uso do aplic
 
 | ID      | Requisito                                                                                                                                                                      |
 | ------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| RFOAP01 | [O usuário deve poder criar conta](https://github.com/requisitos-2019-1/Ribon/blob/master/Requisitos/Requisitos_Funcionais.md#rf1)                                             |
-| RFOAP02 | [O usuário deve poder se conectar com facebook](https://github.com/requisitos-2019-1/Ribon/blob/master/Requisitos/Requisitos_Funcionais.md#rf2)                                |
-| RFOAP03 | [O usuário deve poder fazer login](https://github.com/requisitos-2019-1/Ribon/blob/master/Requisitos/Requisitos_Funcionais.md#rf16)                                            |
-| RFOAP04 | [O usuário deve poder visualizar um tutorial sobre o uso do app](https://github.com/requisitos-2019-1/Ribon/blob/master/Requisitos/Requisitos_Funcionais.md#rf12)              |
-| RFOAP05 | [O usuário deve poder ler noticias](https://github.com/requisitos-2019-1/Ribon/blob/master/Requisitos/Requisitos_Funcionais.md#rf6)                                            |
-| RFOAP06 | [O usuário deve poder coletar Ribons](https://github.com/requisitos-2019-1/Ribon/blob/master/Requisitos/Requisitos_Funcionais.md#rf7)                                          |
-| RFOAP07 | [O usuário deve poder doar Ribons](https://github.com/requisitos-2019-1/Ribon/blob/master/Requisitos/Requisitos_Funcionais.md#rf8)                                             |
-| RFOAP08 | [O usuário deve poder escolher pra que causa ele estará doando](https://github.com/requisitos-2019-1/Ribon/blob/master/Requisitos/Requisitos_Funcionais.md#rf9)                |
-| RFOAP09 | [O usuário deve poder visualizar o comprovante de doações](https://github.com/requisitos-2019-1/Ribon/blob/master/Requisitos/Requisitos_Funcionais.md#rf10)                    |
-| RFOAP10 | [O usuário deve poder visualizar seu perfil](https://github.com/requisitos-2019-1/Ribon/blob/master/Requisitos/Requisitos_Funcionais.md#rf3)                                   |
-| RFOAP11 | [O usuário deve poder vizualizar doações feitas](https://github.com/requisitos-2019-1/Ribon/blob/master/Requisitos/Requisitos_Funcionais.md#rf4)                               |
-| RFOAP12 | [O usuário deve poder vizualizar pra quais instituições são feitas as doações](https://github.com/requisitos-2019-1/Ribon/blob/master/Requisitos/Requisitos_Funcionais.md#rf5) |
-| RFOAP13 | [O usuário deve poder comprar Ribons](https://github.com/requisitos-2019-1/Ribon/blob/master/Requisitos/Requisitos_Funcionais.md#rf11)                                         |
-| RFOAP14 | [O usuário deve poder conversar com a equipe](https://github.com/requisitos-2019-1/Ribon/blob/master/Requisitos/Requisitos_Funcionais.md#rf13)                                 |
-| RFOAP15 | [O usuário deve poder visualizar as perguntas frequentes em relação ao app](https://github.com/requisitos-2019-1/Ribon/blob/master/Requisitos/Requisitos_Funcionais.md#rf14)   |
-| RFOAP16 | [O usuário deve poder ler politica de privacidade](https://github.com/requisitos-2019-1/Ribon/blob/master/Requisitos/Requisitos_Funcionais.md#rf15)                            |
+| RFOAP01 | [O usuário deve poder criar conta](https://github.com/requisitos-2019-1/Ribon/wiki/Tabela-Geral-de-Requisitos-Funcionais#rf1)                                             |
+| RFOAP02 | [O usuário deve poder se conectar com facebook](https://github.com/requisitos-2019-1/Ribon/wiki/Tabela-Geral-de-Requisitos-Funcionais#rf2)                                |
+| RFOAP03 | [O usuário deve poder fazer login](https://github.com/requisitos-2019-1/Ribon/wiki/Tabela-Geral-de-Requisitos-Funcionais#rf16)                                            |
+| RFOAP04 | [O usuário deve poder visualizar um tutorial sobre o uso do app](https://github.com/requisitos-2019-1/Ribon/wiki/Tabela-Geral-de-Requisitos-Funcionais#rf12)              |
+| RFOAP05 | [O usuário deve poder ler noticias](https://github.com/requisitos-2019-1/Ribon/wiki/Tabela-Geral-de-Requisitos-Funcionais#rf6)                                            |
+| RFOAP06 | [O usuário deve poder coletar Ribons](https://github.com/requisitos-2019-1/Ribon/wiki/Tabela-Geral-de-Requisitos-Funcionais#rf7)                                          |
+| RFOAP07 | [O usuário deve poder doar Ribons](https://github.com/requisitos-2019-1/Ribon/wiki/Tabela-Geral-de-Requisitos-Funcionais#rf8)                                             |
+| RFOAP08 | [O usuário deve poder escolher pra que causa ele estará doando](https://github.com/requisitos-2019-1/Ribon/wiki/Tabela-Geral-de-Requisitos-Funcionais#rf9)                |
+| RFOAP09 | [O usuário deve poder visualizar o comprovante de doações](https://github.com/requisitos-2019-1/Ribon/wiki/Tabela-Geral-de-Requisitos-Funcionais#rf10)                    |
+| RFOAP10 | [O usuário deve poder visualizar seu perfil](https://github.com/requisitos-2019-1/Ribon/wiki/Tabela-Geral-de-Requisitos-Funcionais#rf3)                                   |
+| RFOAP11 | [O usuário deve poder vizualizar doações feitas](https://github.com/requisitos-2019-1/Ribon/wiki/Tabela-Geral-de-Requisitos-Funcionais#rf4)                               |
+| RFOAP12 | [O usuário deve poder vizualizar pra quais instituições são feitas as doações](https://github.com/requisitos-2019-1/Ribon/wiki/Tabela-Geral-de-Requisitos-Funcionais#rf5) |
+| RFOAP13 | [O usuário deve poder comprar Ribons](https://github.com/requisitos-2019-1/Ribon/wiki/Tabela-Geral-de-Requisitos-Funcionais#rf11)                                         |
+| RFOAP14 | [O usuário deve poder conversar com a equipe](https://github.com/requisitos-2019-1/Ribon/wiki/Tabela-Geral-de-Requisitos-Funcionais#rf13)                                 |
+| RFOAP15 | [O usuário deve poder visualizar as perguntas frequentes em relação ao app](https://github.com/requisitos-2019-1/Ribon/wiki/Tabela-Geral-de-Requisitos-Funcionais#rf14)   |
+| RFOAP16 | [O usuário deve poder ler politica de privacidade](https://github.com/requisitos-2019-1/Ribon/wiki/Tabela-Geral-de-Requisitos-Funcionais#rf15)                            |
 
 # 5. Referências
 
