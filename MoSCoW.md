@@ -1,23 +1,32 @@
-## Introdução
+# Sumário
+- [1. Introdução](#1-Introdu%C3%A7%C3%A3o)
+- [2. Metodologia](#2-Metodologia)
+- [3. MoSCoW](#3-MoSCoW)
+- [4. Referências](#4-Refer%C3%AAncias)
 
-Uma das mais importantes partes em uma baseline de requisitos é a parte de priorização. Essa parte é responsável não apenas por eliminar requisitos menos significativos mas também por estabelecer e dar embassamento para a escolha daquele requisitos que irão para o processo de desenvolvimento de alguma funcionalidade e/ou melhoria de algum processo dentro do problema em questão. Então, graças a isso foi visto a necessidade de escolher um dos muitos métodos de priorização. 
+# 1. Introdução
+
+Uma das mais importantes partes em uma baseline de requisitos é a parte de priorização. Essa parte é responsável não apenas por eliminar requisitos menos significativos mas também por estabelecer e dar embassamento para a escolha daquele requisitos que irão para o processo de desenvolvimento de alguma funcionalidade e/ou melhoria de algum processo dentro do problema em questão. Então, graças a isso foi visto a necessidade de escolher um dos muitos métodos de priorização.
 
 Dentre esses métodos um dos mais conhecidos e que vai ser usado nesse modulo da disciplina é o **MoSCoW**.
 
 O **MoSCoW** é uma técnica para ajuda de priorização de itens, escopo, requisitos, classificação de mudanças.
 
-## Metodologia
+
+# 2. Metodologia
 
 O MoSCoW é dividido em 4 partes:
 
-* **Must**: Que consiste em tudo que é imprencidível para o escopo do projeto. Que sejam funcionalidades bases do seu projeto.
-* **Should**: Tudo que é importante para o escopo do projeto mas caso não tenha o produto não perderá seu valor de negócio.
-* **Could**: Itens opcionais para a aplicação que são muito das vezes usado para agradar o cliente com funcionalidades extras.
-* **Won't**: Tudo aquilo que será descartado da aplicação, ou seja, não será desenvolvido.
+- **Must**: Que consiste em tudo que é imprencidível para o escopo do projeto. Que sejam funcionalidades bases do seu projeto.
+- **Should**: Tudo que é importante para o escopo do projeto mas caso não tenha o produto não perderá seu valor de negócio.
+- **Could**: Itens opcionais para a aplicação que são muito das vezes usado para agradar o cliente com funcionalidades extras.
+- **Won't**: Tudo aquilo que será descartado da aplicação, ou seja, não será desenvolvido.
+
+# 3. MoSCoW
 
 | ID   | Requisitos                                                                                                                 | Descrição                                                                                                                    | Valor de Negócio | Prioridade | ID Rastro       | Rastro                                          |
 | ---- | -------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------- | ---------------- | ---------- | --------------- | ----------------------------------------------- |
-| RF1  | O usuário deve poder criar conta                                                                                           | Como um usuário do app eu gostaria de poder criar uma  conta para realizar doações                                           | Must             | Alta       | RFOAP01         | Observação e Análise de Protocolo               |
+| RF1  | O usuário deve poder criar conta                                                                                           | Como um usuário do app eu gostaria de poder criar uma conta para realizar doações                                            | Must             | Alta       | RFOAP01         | Observação e Análise de Protocolo               |
 | RF2  | O usuário deve poder se conectar com facebook                                                                              | Como um usuário do app eu gostaria de poder me conectar com o Facebook para facilitar a criação de uma conta                 | Should           | Média      | RFOAP02         | Observação e Análise de Protocolo               |
 | RF3  | O usuário deve poder visualizar seu perfil                                                                                 | Como um usuário do app eu gostaria de poder visualizar meu perfil para ver minhas informações                                | Should           | Média      | RFOAP10         | Observação e Análise de Protocolo               |
 | RF4  | O usuário deve poder vizualizar doações feitas                                                                             | Como um usuário do app eu gostaria poder visualizaras doações feitas para visualizar com quantas doaçõeseu já cotribuí       | Must             | Alta       | RFOAP11, RFST05 | Observação e Análise de Protocolo, Storytelling |
@@ -27,7 +36,7 @@ O MoSCoW é dividido em 4 partes:
 | RF8  | O usuário deve poder doar Ribons                                                                                           | Como um usuário gostaria de doar Ribons para ajudar quem precisa                                                             | Must             | Alta       | RFOAP07, RFST08 | Observação e Análise de Protocolo, Storytelling |
 | RF9  | O usuário deve poder escolher pra que causa ele estará doando                                                              | Como usuário eu gostaria de ter liberdade para escolher a causa que estarei ajudando                                         | Must             | Alta       | RFOAP08         | Observação e Análise de Protocolo               |
 | RF10 | O usuário deve poder visualizar o comprovante de doações                                                                   | Como um usuário gostaria de visualizarum comprovante de doações para me certificar de que elas realmente estão sendo feitas  | Should           | Média      | RFOAP09, RFST10 | Observação e Análise de Protocolo, Storytelling |
-| RF11 | O usuário deve poder comprar Ribons                                                                                        | Como um usuário gostaria de poder comprar ribons  para  poder doar do seu próprio dinheiro                                   | Must             | Alta       | RFOAP13, RFST09 | Observação e Análise de Protocolo, Storytelling |
+| RF11 | O usuário deve poder comprar Ribons                                                                                        | Como um usuário gostaria de poder comprar ribons para poder doar do seu próprio dinheiro                                     | Must             | Alta       | RFOAP13, RFST09 | Observação e Análise de Protocolo, Storytelling |
 | RF12 | O usuário deve poder visualizar um tutorial sobre o uso do app                                                             | Como um usuário gostaria de poder visualizar um tutorial para aprender sobre o funcionamento do app                          | Could            | Média      | RFOAP04         | Observação e Análise de Protocolo               |
 | RF13 | O usuário deve poder conversar com a equipe                                                                                | Como um usuário gostaria de poder entrar em contato com a equipe do app para dúvidas, sugestões, criticas e elogios          | Would            | Baixa      | RFOAP14         | Observação e Análise de Protocolo               |
 | RF14 | O usuário deve poder visualizar as perguntas frequentes em relação ao app                                                  | Como um usuário gostaria de ter acesso às perguntas frequentes para tirar dúvidas                                            | Could            | Média      | RFOAP15         | Observação e Análise de Protocolo               |
@@ -65,3 +74,9 @@ O MoSCoW é dividido em 4 partes:
 | RF46 | O usuário deve poder visualizar a data de publicação da história                                                           | Como o usuário deve poder visualizar a data de publicação da história                                                        | Must             | Alta       | RFIU010         | Introspecção                                    |
 | RF47 | O usuário deve poder clicar na história para ler a mesma por completo                                                      | Como o usuário deve poder clicar na história para ler a mesma por completo                                                   | Must             | Alta       | RFIU011         | Introspecção                                    |
 | RF48 | O usuário deve poder navegar por um feed de histórias                                                                      | Como o usuário deve poder navegar por um feed de histórias                                                                   | Must             | Alta       | RFIU012         | Introspecção                                    |
+
+# 4. Referências
+
+> SERRANO, Maurício; SERRANO, Milene. Requisitos - 2º/2018. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
+>
+> Grupo Uber. 2º semestre de 2018, disponível em: https://github.com/victorhdcoelho/Requisitos-uber-2018.2/wiki/
