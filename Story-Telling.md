@@ -27,7 +27,7 @@ Para este Story Telling foi convidada uma pessoa próxima a um membro do grupo o
 
 # 4. Story Telling 1
 
-[StoryTelling de uma usária usando o app pela primeira vez](https://github.com/requisitos-2019-1/Ribon/blob/master/Elicitacao/StoryTelling/StoryTelling.md)
+[StoryTelling de uma usária usando o app pela primeira vez](https://github.com/requisitos-2019-1/Ribon/wiki/ST01)
 
 | ID     | Requisito                                                                                                                                                                         |
 | ------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
