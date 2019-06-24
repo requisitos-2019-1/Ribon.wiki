@@ -5,7 +5,7 @@
 | 09/04/2019 | 1.2    | Adicionando observação e análise de protocolo              | Lucas Kishima    |
 | 21/06/2019 | 1.3    | Adicionando Requisitos                                     | Henrique Martins |
 | 24/06/2019 | 1.3    | Adicionando sumário                                        | Victor Rodrigues |
-
+| 24/06/2019 | 1.4    | Adicionando Requisitos não funcionais                      | Rafael Teodosio  |
 # Sumário
 
 - [1. Introdução](#1-Introdu%C3%A7%C3%A3o)
@@ -27,8 +27,8 @@ Esse documento tem como finalidade documentar os requisitos elicitados através 
 As técnicas mencionadas anteriormente foram realizadas através do uso do aplicativo Ribon. O usuário observado foi um estudante de engenharia da UNB identificado como Felype Sobral. Para execução das técnicas em conjunto, foi pedido ao estudante que ele falasse em voz alta tudo que estava fazendo durante o uso da aplicação. A partir disso foi analisada a interação de um usuário normal, com um bom conhecimento acerca do uso de aplicações para smartphone, porém não familiarizado com a aplicação em questão.
 
 # 4. Observação / Análise de Protocolo
-
-| ID      | Requisito                                                                                                                                                                      |
+## 4.1 Requisito Funcional
+| ID      | Requisito                                                                                                                                                                     |
 | ------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | RFOAP01 | [O usuário deve poder criar conta](https://github.com/requisitos-2019-1/Ribon/wiki/Tabela-Geral-de-Requisitos-Funcionais#rf1)                                             |
 | RFOAP02 | [O usuário deve poder se conectar com facebook](https://github.com/requisitos-2019-1/Ribon/wiki/Tabela-Geral-de-Requisitos-Funcionais#rf2)                                |
@@ -46,6 +46,14 @@ As técnicas mencionadas anteriormente foram realizadas através do uso do aplic
 | RFOAP14 | [O usuário deve poder conversar com a equipe](https://github.com/requisitos-2019-1/Ribon/wiki/Tabela-Geral-de-Requisitos-Funcionais#rf13)                                 |
 | RFOAP15 | [O usuário deve poder visualizar as perguntas frequentes em relação ao app](https://github.com/requisitos-2019-1/Ribon/wiki/Tabela-Geral-de-Requisitos-Funcionais#rf14)   |
 | RFOAP16 | [O usuário deve poder ler politica de privacidade](https://github.com/requisitos-2019-1/Ribon/wiki/Tabela-Geral-de-Requisitos-Funcionais#rf15)                            |
+## 4.2 Requisito Não-Funcional
+| ID      | Requisito                                                                                                                                                                     |
+| ------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| RNFOAP01 | [Usuário deve possuir conhecimentos mínimos acerca da aplicação](https://github.com/requisitos-2019-1/Ribon/wiki/Tabela-Geral-de-Requisitos-N%C3%A3o-Funcionais#rnf3)                                             |
+|RNFOAP02| [Aplicativo Ribon deve ter acesso constante à internet](https://github.com/requisitos-2019-1/Ribon/wiki/Tabela-Geral-de-Requisitos-N%C3%A3o-Funcionais#rnf5)|
+|RNFOAP03|[A comunicação deve ser feita através de notificações](https://github.com/requisitos-2019-1/Ribon/wiki/Tabela-Geral-de-Requisitos-N%C3%A3o-Funcionais#rnf7)|
+|RNFOAP04|[O aplicativo deve possuir um site dedicado a auxiliar no entendimento do aplicativo](https://github.com/requisitos-2019-1/Ribon/wiki/Tabela-Geral-de-Requisitos-N%C3%A3o-Funcionais#rnf9)|
+|RNFOAP05|[As Telas do aplicativo devem destacar historias](https://github.com/requisitos-2019-1/Ribon/wiki/Tabela-Geral-de-Requisitos-N%C3%A3o-Funcionais#rnf13)|
 
 # 5. Referências
 
