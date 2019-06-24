@@ -19,6 +19,7 @@
 * [MoSCoW](https://github.com/requisitos-2019-1/Ribon/wiki/MoSCoW)
 * [First Things First](https://github.com/requisitos-2019-1/Ribon/wiki/First-Things-First)
 * [Tabela Geral de Requisitos Funcionais](https://github.com/requisitos-2019-1/Ribon/wiki/Tabela-Geral-de-Requisitos-Funcionais)
+* [Tabela Geral de Requisitos Não Funcionais](https://github.com/requisitos-2019-1/Ribon/wiki/Tabela-Geral-de-Requisitos-N%C3%A3o-Funcionais)
 
 ## Módulo IV - Modelagem
 
