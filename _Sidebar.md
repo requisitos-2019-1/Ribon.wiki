@@ -44,6 +44,7 @@
 
 ## Módulo V - Análise
 * [Verificação](https://github.com/requisitos-2019-1/Ribon/wiki/Verifica%C3%A7%C3%A3o)
+* [(Bônus) Software gráfico para realizar análises](https://github.com/requisitos-2019-1/Ribon/wiki/Verificador-autom%C3%A1tico)
 
 ## [Módulo VI - Pós-Rastreabilidade](https://github.com/requisitos-2019-1/Ribon/wiki/M%C3%B3dulo-VI---P%C3%B3s-Rastreabilidade)
 * [Forward From](https://github.com/requisitos-2019-1/Ribon/wiki/Forward-From)
