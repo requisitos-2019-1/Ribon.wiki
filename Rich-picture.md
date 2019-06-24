@@ -1,3 +1,8 @@
+|Data|Descrição|Autor|
+|---|---|---|
+|09/04/2019| Criação da Página e inserção dos RP01 a RP05| Grupo|
+|24/06/2019| Criação dos IDs e metodologia | Victor Rodrigues|
+
 # Introdução
 Rich picture é uma maneira de ilustrar graficamente uma situação, seus principais elementos e suas relações. Um rich picture auxilia na identificação da complexidade da situação, ele ajuda na identificação das relações e dos atores envolvidos na mesmas. Além disso o rich picture é um modelo informal e de fácil entendimento para o cliente.
 
