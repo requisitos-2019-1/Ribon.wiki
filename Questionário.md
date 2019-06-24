@@ -23,6 +23,4 @@ O questionário foi elaborado por um integrante do grupo, e compartilhado entre 
 
 # 4. Referências
 
->SERRANO, Maurício; SERRANO, Milene. Requisitos - Aula 07. 2º/2018. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
->
->Grupo Uber. 2º semestre de 2018, disponível em: https://github.com/victorhdcoelho/Requisitos-uber-2018.2/wiki/Argumentacao
+>SERRANO, Maurício; SERRANO, Milene. Requisitos - 2º/2018. Material apresentado para a disciplina de Requisitos de Software no curso de Engenharia de Software da UnB, FGA.
