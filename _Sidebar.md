@@ -1,5 +1,6 @@
 
 ![Ribon](https://github.com/requisitos-2019-1/Ribon/blob/master/imagens/logo-ribon.png)
+* [(Bônus) Scripts criados ao longo da disciplina para auxiliar no desenvolvimento das atividades](https://github.com/requisitos-2019-1/Ribon/wiki/Verificador-autom%C3%A1tico)
 
 ## Módulo II - Pré-rastreabilidade
 * [Rich-Picture](https://github.com/requisitos-2019-1/Ribon/wiki/Rich-picture)
@@ -27,7 +28,6 @@
 
 * [Cenários](https://github.com/requisitos-2019-1/Ribon/wiki/Cen%C3%A1rios)
 * [Léxicos](https://github.com/requisitos-2019-1/Ribon/wiki/L%C3%A9xicos)
-* [(Bônus) Software para automação de links](https://github.com/requisitos-2019-1/Ribon/wiki/(B%C3%B4nus)-Ferramenta-para-automa%C3%A7%C3%A3o)
 
 ### Modelagem Tradicional
 
@@ -44,7 +44,6 @@
 
 ## Módulo V - Análise
 * [Verificação](https://github.com/requisitos-2019-1/Ribon/wiki/Verifica%C3%A7%C3%A3o)
-* [(Bônus) Software gráfico para realizar análises](https://github.com/requisitos-2019-1/Ribon/wiki/Verificador-autom%C3%A1tico)
 
 ## Módulo VI - Pós-Rastreabilidade
 * [Forward From](https://github.com/requisitos-2019-1/Ribon/wiki/Forward-From)
