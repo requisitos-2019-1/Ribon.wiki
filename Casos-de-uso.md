@@ -26,43 +26,43 @@ Os diagramas de caso de uso devem ser elaborados com base no modelo padrão disp
 
 # 5. Diagramas de Casos de Uso
 
-- UCD001 - [Doar Ribons](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD001_Doar_Ribons/UCD001_Doar_Ribons.md)
-- UCD002 - [Ler Histórias](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD002_Ler_Historia/UCD002_Ler_Hist%C3%B3rias.md)
-- UCD003 - [Visualizar ONGs](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD003_Visualizar_ONGs/UCD003_Visualizar_ONGs.md)
-- UCD004 - [Receber Ribons](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD004_Receber_Ribons/UCD004_Receber_Ribons.md)
+- UCD001 - [Doar Ribons](https://github.com/requisitos-2019-1/Ribon/wiki/UCD001---Doar-Ribons)
+- UCD002 - [Ler Histórias](https://github.com/requisitos-2019-1/Ribon/wiki/UCD002---Ler-Hist%C3%B3ria)
+- UCD003 - [Visualizar ONGs](https://github.com/requisitos-2019-1/Ribon/wiki/UCD003---Visualizar-ONGs)
+- UCD004 - [Receber Ribons](https://github.com/requisitos-2019-1/Ribon/wiki/UCD004---Receber-Ribons)
 
 # 6. Casos de Uso
 
-| ID    | Nome                                                                                                                                                                                                                  | Principal ator              |
-| ----- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------- |
-| UC001 | [Visualizar Quantidade de Ribons](https://github.com/requisitos-2019-1/Ribon/tree/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD001_Doar_Ribons/UC001_Visualizar_Quantidade_de_Ribons.md)                        | Usuário                     |
-| UC002 | [Abrir Menu de Doações](https://github.com/requisitos-2019-1/Ribon/tree/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD001_Doar_Ribons/UC002_Abrir_Menu_de_Doações.md)                                            | Usuário                     |
-| UC003 | [Selecionar Causa](https://github.com/requisitos-2019-1/Ribon/tree/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD001_Doar_Ribons/UC003_Selecionar_Causa.md)                                                      | Usuário                     |
-| UC004 | [Selecionar Água Potável](https://github.com/requisitos-2019-1/Ribon/tree/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD001_Doar_Ribons/UC004_Selecionar_Água_Potável.md)                                        | Usuário                     |
-| UC005 | [Selecionar Fortificação Alimentação](https://github.com/requisitos-2019-1/Ribon/tree/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD001_Doar_Ribons/UC005_Selecionar_Fortificação_alimentar.md)                  | Usuário                     |
-| UC006 | [Selecionar Saúde Básica](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD001_Doar_Ribons/UC006_Selecionar_Sa%C3%BAde_B%C3%A1sica.md)                              | Usuário                     |
-| UC007 | [Selecionar Medicamentos](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD001_Doar_Ribons/UC007_Selecionar_Medicamentos.md)                                        | Usuário                     |
-| UC008 | [Doar a Quantidade de Ribons Desejada](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD001_Doar_Ribons/UC008_Doar_a_Quantidade_de_Ribons_Desejada.md)              | Usuário                     |
-| UC009 | [Atualizar Quantidade de Ribons](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD001_Doar_Ribons/UC009_Atualizar_Quantidade_de_Ribons.md)                          | Usuário, Sistema            |
-| UC010 | [Receber Doação](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD001_Doar_Ribons/UC010_Receber_Doa%C3%A7%C3%A3o.md)                                                | Usuário, ONG                |
-| UC011 | [Abrir Menu de Histórias](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD002_Ler_Historia/UC011_Abrir_Menu_de_Hist%C3%B3rias.md)                                  | Usuário                     |
-| UC012 | [Selecionar História](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD002_Ler_Historia/UC012_Selecionar_Hist%C3%B3ria.md)                                          | Usuário                     |
-| UC013 | [Compartilhar História](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD002_Ler_Historia/UC013_Compartilhar_Hist%C3%B3ria.md)                                      | Usuário                     |
-| UC014 | [Coletar 100 Ribons](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD002_Ler_Historia/UC014_Coletar_100_Ribons.md)                                                 | Usuário                     |
-| UC015 | [Visitar Site de Origem da História](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD002_Ler_Historia/UC015_Visitar_Site_de_Origem_da_Hist%C3%B3ria.md)            | Usuário                     |
-| UC016 | [Saber mais sobre Patrocinador](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD002_Ler_Historia/UC016_Saber_mais_sobre_Patrocinador.md)                           | Usuário                     |
-| UC018 | [Ver Causas](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD003_Visualizar_ONGs/UC018_Ver_Causas.md)                                                              | Usuário                     |
-| UC019 | [Verificar Comprovantes](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD003_Visualizar_ONGs/UC019_Verificar_Comprovantes.md)                                      | Usuário                     |
-| UC020 | [Visualizar ONGs](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD003_Visualizar_ONGs/UC020_Visualizar_ONGs.md)                                                    | Usuário                     |
-| UC021 | [Abrir Perfil](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD004_Receber_Ribons/UC021_Abrir_Perfil.md)                                                           | Usuário                     |
-| UC022 | [Convidar Amigos](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD004_Receber_Ribons/UC022_Convidar_Amigos.md)                                                     | Usuário                     |
-| UC023 | [Coletar Ribons Após Conversão](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD004_Receber_Ribons/UC023_Coletar_Ribons_Ap%C3%B3s_Convers%C3%A3o.md)               | Usuário, Convidado, Sistema |
-| UC024 | [Coletar Presente Diário](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD004_Receber_Ribons/UC024_Coletar_Presente_Di%C3%A1rio.md)                                | Usuário                     |
-| UC025 | [Comprar Ribons](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD004_Receber_Ribons/UC025_Comprar_Ribons.md)                                                       | Usuário                     |
-| UC026 | [Escolher Pacote de Contribuição](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD004_Receber_Ribons/UC026_Escolher_Pacote_de_Contribui%C3%A7%C3%A3o.md)           | Usuário                     |
-| UC027 | [Preencher Dados de Cartão de Crédito](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD004_Receber_Ribons/UC027_Preencher_Dados_de_Cart%C3%A3o_de_Cr%C3%A9dito.md) | Usuário                     |
-| UC028 | [Utilizar App Mediante Convite](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD004_Receber_Ribons/UC028_Utilizar_App_Mediante_Convite.md)                         | Usuário, Convidado          |
-| UC029 | [Finalizar Compra](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD004_Receber_Ribons/UC029_Finalizar_Compra.md)                                                   | Usuário, Sistema            |
+| ID    | Nome                                                                                                                                                                             | Principal ator              |
+| ----- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------- |
+| UC001 | [Visualizar Quantidade de Ribons](https://github.com/requisitos-2019-1/Ribon/wiki/UC001---Visualizar-Quantidade-de-Ribons)                                                       | Usuário                     |
+| UC002 | [Abrir Menu de Doações](https://github.com/requisitos-2019-1/Ribon/wiki/UC002---Abrir-Menu-de-Doa%C3%A7%C3%B5es)                                                                 | Usuário                     |
+| UC003 | [Selecionar Causa](https://github.com/requisitos-2019-1/Ribon/wiki/UC003---Selecionar-Causa)                                                                                     | Usuário                     |
+| UC004 | [Selecionar Água Potável](https://github.com/requisitos-2019-1/Ribon/wiki/UC004---Selecionar-%C3%81gua-pot%C3%A1vel)                                                             | Usuário                     |
+| UC005 | [Selecionar Fortificação Alimentação](https://github.com/requisitos-2019-1/Ribon/wiki/UC005---Selecionar-Fortifica%C3%A7%C3%A3o-alimentar)                                       | Usuário                     |
+| UC006 | [Selecionar Saúde Básica](https://github.com/requisitos-2019-1/Ribon/wiki/UC006---Selecionar-Sa%C3%BAde-b%C3%A1sica)                                                             | Usuário                     |
+| UC007 | [Selecionar Medicamentos](https://github.com/requisitos-2019-1/Ribon/wiki/UC007---Selecionar-Medicamentos)                                                                       | Usuário                     |
+| UC008 | [Doar a Quantidade de Ribons Desejada](https://github.com/requisitos-2019-1/Ribon/wiki/UC008---Doar-a-Quantidade-de-Ribons-Desejada)                                             | Usuário                     |
+| UC009 | [Atualizar Quantidade de Ribons](https://github.com/requisitos-2019-1/Ribon/wiki/UC009---Atualizar-Quantidade-de-Ribons)                                                         | Usuário, Sistema            |
+| UC010 | [Receber Doação](https://github.com/requisitos-2019-1/Ribon/wiki/UC010---Receber-Doa%C3%A7%C3%A3o)                                                                               | Usuário, ONG                |
+| UC011 | [Abrir Menu de Histórias](https://github.com/requisitos-2019-1/Ribon/wiki/UC011---Abrir-Menu-de-Hist%C3%B3rias)                                                                  | Usuário                     |
+| UC012 | [Selecionar História](https://github.com/requisitos-2019-1/Ribon/wiki/UC012---Selecionar-Hist%C3%B3ria)                                                                          | Usuário                     |
+| UC013 | [Compartilhar História](https://github.com/requisitos-2019-1/Ribon/wiki/UC013---Compartilhar-Hist%C3%B3ria)                                                                      | Usuário                     |
+| UC014 | [Coletar 100 Ribons](https://github.com/requisitos-2019-1/Ribon/wiki/UC014---Coletar-100-Ribons)                                                                                 | Usuário                     |
+| UC015 | [Visitar Site de Origem da História](https://github.com/requisitos-2019-1/Ribon/wiki/UC015---Visitar-Site-de-Origem-da-Hist%C3%B3ria)                                            | Usuário                     |
+| UC016 | [Saber mais sobre Patrocinador](https://github.com/requisitos-2019-1/Ribon/wiki/UC016---Saber-mais-sobre-Patrocinador)                                                           | Usuário                     |
+| UC018 | [Ver Causas](https://github.com/requisitos-2019-1/Ribon/wiki/UC018---Ver-Causas)                                                                                                 | Usuário                     |
+| UC019 | [Verificar Comprovantes](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD003_Visualizar_ONGs/UC019_Verificar_Comprovantes.md) | Usuário                     |
+| UC020 | [Visualizar ONGs](https://github.com/requisitos-2019-1/Ribon/wiki/UC019---Verificar-Comprovantes)                                                                                | Usuário                     |
+| UC021 | [Abrir Perfil](https://github.com/requisitos-2019-1/Ribon/wiki/UC021---Abrir-Perfil)                                                                                             | Usuário                     |
+| UC022 | [Convidar Amigos](https://github.com/requisitos-2019-1/Ribon/wiki/UC022---Convidar-Amigos)                                                                                       | Usuário                     |
+| UC023 | [Coletar Ribons Após Conversão](https://github.com/requisitos-2019-1/Ribon/wiki/UC023---Coletar-Ribons-Ap%C3%B3s-Convers%C3%A3o)                                                 | Usuário, Convidado, Sistema |
+| UC024 | [Coletar Presente Diário](https://github.com/requisitos-2019-1/Ribon/wiki/UC024---Coletar-Presente-Di%C3%A1rio)                                                                  | Usuário                     |
+| UC025 | [Comprar Ribons](https://github.com/requisitos-2019-1/Ribon/wiki/UC025---Comprar-Ribons)                                                                                         | Usuário                     |
+| UC026 | [Escolher Pacote de Contribuição](https://github.com/requisitos-2019-1/Ribon/wiki/UC026---Escolher-Pacote-de-Contribui%C3%A7%C3%A3o)                                             | Usuário                     |
+| UC027 | [Preencher Dados de Cartão de Crédito](https://github.com/requisitos-2019-1/Ribon/wiki/UC027---Preencher-Dados-de-Cart%C3%A3o-de-Cr%C3%A9dito)                                   | Usuário                     |
+| UC028 | [Utilizar App Mediante Convite](https://github.com/requisitos-2019-1/Ribon/wiki/UC028---Utilizar-App-Mediante-Convite)                                                           | Usuário, Convidado          |
+| UC029 | [Finalizar Compra](https://github.com/requisitos-2019-1/Ribon/wiki/UC029---Finalizar-Compra)                                                                                     | Usuário, Sistema            |
 
 # 7. Referencias
 
