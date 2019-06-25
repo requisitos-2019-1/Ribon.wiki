@@ -3,7 +3,7 @@
 | 18/06/2019 | 1.0 | Template Inicial | Henrique Martins |
 | 19/06/2019 | 1.1 | Adicionando Informações | Henrique Martins |
 | 19/06/2019 | 1.2 | Adicionando todas as informações restantes | Victor Rodrigues |
-
+| 24/06/2019 | 1.3 | Adicionando requisitos sobre gamificação | Rafael Teodosio |
 # Lista de Requisitos Funcionais
 
  ## RF1 
@@ -731,3 +731,25 @@
  - [UC011](https://github.com/requisitos-2019-1/Ribon/wiki/UC011---Abrir-Menu-de-Hist%C3%B3rias)
  - [UC012](https://github.com/requisitos-2019-1/Ribon/wiki/UC012---Selecionar-Hist%C3%B3ria)
  - [US023](https://github.com/requisitos-2019-1/Ribon/wiki/Backlog-de-Produto#user-stories)
+
+-----------------------
+## RF49 
+### Requisito
+ O aplicativos deve oferecer jogos 
+### Descrição
+Como aplicativo deve oferecer jogos para que o usuário permaneça mais tempo no aplicativo
+### Fontes
+-----------------------
+## RF50 
+### Requisito
+ O aplicativos deve mostrar propaganda patrocinada 
+### Descrição
+Como aplicativo deve mostrar propaganda patrocinada constantemente durante a jogatina do usuário
+### Fontes
+-----------------------
+## RF51 
+### Requisito
+ O usuário deve receber Ribons por tempo de jogo
+### Descrição
+Como usuário deve poder jogar para receber Ribons, de acordo com o quanto é jogado
+### Fontes
