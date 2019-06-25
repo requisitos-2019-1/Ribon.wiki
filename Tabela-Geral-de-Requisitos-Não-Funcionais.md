@@ -155,3 +155,11 @@ Possuir politica de privacidade completa
 ### Fontes
 - [NFRP3](https://github.com/requisitos-2019-1/Ribon/wiki/NFR-Softgoal#nfr-privacidade-30)
 ---
+## RNF15
+
+### Requisito
+
+Aplicativo possuir elementos de gamificação
+
+### Fontes
+---
