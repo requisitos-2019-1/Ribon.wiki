@@ -1,6 +1,6 @@
 
 ![Ribon](https://github.com/requisitos-2019-1/Ribon/blob/master/imagens/logo-ribon.png)
-* [(Bônus) Scripts criados ao longo da disciplina para auxiliar no desenvolvimento das atividades](https://github.com/requisitos-2019-1/Ribon/wiki/Verificador-autom%C3%A1tico)
+* [(Bônus) Scripts criados ao longo da disciplina para auxiliar no desenvolvimento das atividades](https://github.com/requisitos-2019-1/Ribon/wiki/Scripts)
 
 ## Módulo II - Pré-rastreabilidade
 * [Rich-Picture](https://github.com/requisitos-2019-1/Ribon/wiki/Rich-picture)
