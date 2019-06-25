@@ -1,4 +1,8 @@
-.
+## Introdução
+O Modelo Backward-To, juntamente com o Forward-From, foram desenvolvidos em um modelo completamente funcional que simula a aplicação Ribon em um dispositivo móvel, conseguindo, assim, linkar diretamente na tela do aplicativo todos os requisitos funcionais que se encaixam em algum elemento gráfico da aplicação. Possibilitando, assim, uma fácil identificação de todos os requisitos elicitados e modelos desenvolvidos durante o semestre na disciplina.
+
+## Prototipo
+O prototipo pode ser acessado [neste link](https://requisitos-2019-1.github.io/Ribon/).
 
 ## Metodologia
 O prototipo foi desenvolvido utilizando a ferramenta [Pencil](https://pencil.evolus.vn/).
