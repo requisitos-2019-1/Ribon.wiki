@@ -15,7 +15,7 @@
 ### Fontes
 
 - [RFOAP01](https://github.com/requisitos-2019-1/Ribon/wiki/Observa%C3%A7%C3%A3o---An%C3%A1lise-de-Protocolo)
-- [CN004](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Cenarios/CN004_Criar_Conta.md)
+- [CN004](https://github.com/requisitos-2019-1/Ribon/wiki/CN004---Criar-Conta)
 - [ISSR04](https://github.com/requisitos-2019-1/Ribon/wiki/iStar#sr04---criar-conta-20)
 - [US001](https://github.com/requisitos-2019-1/Ribon/wiki/Backlog-de-Produto#user-stories) 
  
@@ -44,8 +44,8 @@
  ### Fontes
 
  - [RFOAP10](https://github.com/requisitos-2019-1/Ribon/wiki/Observa%C3%A7%C3%A3o---An%C3%A1lise-de-Protocolo)
- - [LX021](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/LX021_Perfil.md)
- - [UC021](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD004_Receber_Ribons/UC021_Abrir_Perfil.md)
+ - [LX021](https://github.com/requisitos-2019-1/Ribon/wiki/LX021---Perfil)
+ - [UC021](https://github.com/requisitos-2019-1/Ribon/wiki/UC021---Abrir-Perfil)
  - [US003](https://github.com/requisitos-2019-1/Ribon/wiki/Backlog-de-Produto#user-stories)
 
  ---
@@ -59,16 +59,16 @@
  ### Fontes
  - [RFOAP11](https://github.com/requisitos-2019-1/Ribon/wiki/Observa%C3%A7%C3%A3o---An%C3%A1lise-de-Protocolo)
  - [RFST05](https://github.com/requisitos-2019-1/Ribon/wiki/Story-Telling)
- - [CN005](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Cenarios/CN005_Doar_Fortifica%C3%A7%C3%A3o_alimentar.md)
- - [CN006](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Cenarios/CN006_Doar_agua_potavel.md)
- - [CN007](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Cenarios/CN007_Doar_ribons.md)
- - [CN013](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Cenarios/CN013_Doar_medicamentos.md)
- - [CN014](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Cenarios/CN014_Doar_saude_basica.md)
- - [LX001](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/LX001_Agua_potavel.md)
- - [LX011](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/LX011_Doa%C3%A7%C3%A3o.md)
- - [LX013](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/LX013_Fortificacao_alimentar.md)
- - [LX018](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/LX018_Medicamentos.md)
- - [LX027](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/LX027_Saude_basica.md)
+ - [CN005](https://github.com/requisitos-2019-1/Ribon/wiki/CN005---Doar-Fortifica%C3%A7%C3%A3o-Alimentar)
+ - [CN006](https://github.com/requisitos-2019-1/Ribon/wiki/CN006---Doar-%C3%A1gua-potavel)
+ - [CN007](https://github.com/requisitos-2019-1/Ribon/wiki/CN007---Doar-ribons)
+ - [CN013](https://github.com/requisitos-2019-1/Ribon/wiki/CN013---Doar-medicamentos)
+ - [CN014](https://github.com/requisitos-2019-1/Ribon/wiki/CN014---Doar-sa%C3%BAde-b%C3%A1sica)
+ - [LX001](https://github.com/requisitos-2019-1/Ribon/wiki/LX001---%C3%81gua-pot%C3%A1vel)
+ - [LX011](https://github.com/requisitos-2019-1/Ribon/wiki/LX011---Doa%C3%A7%C3%A3o)
+ - [LX013](https://github.com/requisitos-2019-1/Ribon/wiki/LX013---Fortifica%C3%A7%C3%A3o-alimentar)
+ - [LX018](https://github.com/requisitos-2019-1/Ribon/wiki/LX018---Medicamentos)
+ - [LX027](https://github.com/requisitos-2019-1/Ribon/wiki/LX027---Sa%C3%BAde-b%C3%A1sica)
  - [US004](https://github.com/requisitos-2019-1/Ribon/wiki/Backlog-de-Produto#user-stories)
 
  ---
@@ -82,13 +82,13 @@
  ### Fontes
 
  - [RFOAP12](https://github.com/requisitos-2019-1/Ribon/wiki/Observa%C3%A7%C3%A3o---An%C3%A1lise-de-Protocolo)
- - [CN012](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Cenarios/CN012_Visualizar_ong.md)
- - [LX011](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/LX011_Doa%C3%A7%C3%A3o.md)
- - [LX012](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/LX012_Evidence_Action.md)
- - [LX017](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/LX017_Living_Goods.md)
- - [LX025](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/LX025_Project_Healthy_Children.md)
- - [LX028](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/LX028_Schistosomiasis_Control_Initiative.md)
- - [UC002](https://github.com/requisitos-2019-1/Ribon/tree/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD001_Doar_Ribons/UC002_Abrir_Menu_de_Doa%C3%A7%C3%B5es.md)
+ - [CN012](https://github.com/requisitos-2019-1/Ribon/wiki/CN012---Visualizar-ong)
+ - [LX011](https://github.com/requisitos-2019-1/Ribon/wiki/LX011---Doa%C3%A7%C3%A3o)
+ - [LX012](https://github.com/requisitos-2019-1/Ribon/wiki/LX012---Evidence-Action)
+ - [LX017](https://github.com/requisitos-2019-1/Ribon/wiki/LX017---Living-Goods)
+ - [LX025](https://github.com/requisitos-2019-1/Ribon/wiki/LX025---Project-Healthy-Children)
+ - [LX028](https://github.com/requisitos-2019-1/Ribon/wiki/LX028----Schistosomiasis-Control-Initiative)
+ - [UC002](https://github.com/requisitos-2019-1/Ribon/wiki/UC002---Abrir-Menu-de-Doa%C3%A7%C3%B5es)
  - [US005](https://github.com/requisitos-2019-1/Ribon/wiki/Backlog-de-Produto#user-stories)
 
  ---
@@ -101,8 +101,8 @@
  
  ### Fontes
  - [RFOAP05](https://github.com/requisitos-2019-1/Ribon/wiki/Observa%C3%A7%C3%A3o---An%C3%A1lise-de-Protocolo)
- - [CN009](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Cenarios/CN009_Ler_Historias.md)
- - [LX014](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/LX014_Historia.md)
+ - [CN009](https://github.com/requisitos-2019-1/Ribon/wiki/CN009---Ler-Hist%C3%B3rias)
+ - [LX014](https://github.com/requisitos-2019-1/Ribon/wiki/LX014---Hist%C3%B3ria)
  - [ISSR06](https://github.com/requisitos-2019-1/Ribon/wiki/iStar#sr06---ler-hist%C3%B3ria-20)
  - [US006](https://github.com/requisitos-2019-1/Ribon/wiki/Backlog-de-Produto#user-stories)
 
@@ -118,10 +118,10 @@
 
  - [RFOAP06](https://github.com/requisitos-2019-1/Ribon/wiki/Observa%C3%A7%C3%A3o---An%C3%A1lise-de-Protocolo)
  - [RFST07](https://github.com/requisitos-2019-1/Ribon/wiki/Story-Telling)
- - [CN001](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Cenarios/CN001_Coletar_ribon_diario.md)
- - [LX006](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/LX006_Coletar.md)
- - [LX026](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/LX026_Ribon.md)
- - [UC014](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD002_Ler_Historia/UC014_Coletar_100_Ribons.md)
+ - [CN001](https://github.com/requisitos-2019-1/Ribon/wiki/CN001---Coletar-Ribon-Di%C3%A1rio)
+ - [LX006](https://github.com/requisitos-2019-1/Ribon/wiki/LX006---Coletar)
+ - [LX026](https://github.com/requisitos-2019-1/Ribon/wiki/LX026---Ribon)
+ - [UC014](https://github.com/requisitos-2019-1/Ribon/wiki/UC014---Coletar-100-Ribons)
  - [ISSR01](https://github.com/requisitos-2019-1/Ribon/wiki/iStar#sr01---coletar-ribon-di%C3%A1rio-20)
  - [ISSR06](https://github.com/requisitos-2019-1/Ribon/wiki/iStar#sr06---ler-hist%C3%B3ria-20)
  - [US007](https://github.com/requisitos-2019-1/Ribon/wiki/Backlog-de-Produto#user-stories)
@@ -138,18 +138,18 @@
 
  - [RFOAP07](https://github.com/requisitos-2019-1/Ribon/wiki/Observa%C3%A7%C3%A3o---An%C3%A1lise-de-Protocolo)
  - [RFST08](https://github.com/requisitos-2019-1/Ribon/wiki/Story-Telling)
- - [CN005](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Cenarios/CN005_Doar_Fortifica%C3%A7%C3%A3o_alimentar.md)
- - [CN006](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Cenarios/CN006_Doar_agua_potavel.md)
- - [CN007](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Cenarios/CN007_Doar_ribons.md)
- - [CN013](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Cenarios/CN013_Doar_medicamentos.md)
- - [CN014](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Cenarios/CN014_Doar_saude_basica.md)
- - [LX001](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/LX001_Agua_potavel.md)
- - [LX010](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/LX010_Doar.md)
- - [LX013](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/LX013_Fortificacao_alimentar.md)
- - [LX018](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/LX018_Medicamentos.md)
- - [LX026](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/LX026_Ribon.md)
- - [LX027](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/LX027_Saude_basica.md)
- - [UC008](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD001_Doar_Ribons/UC008_Doar_a_Quantidade_de_Ribons_Desejada.md)
+ - [CN005](https://github.com/requisitos-2019-1/Ribon/wiki/CN005---Doar-Fortifica%C3%A7%C3%A3o-Alimentar)
+ - [CN006](https://github.com/requisitos-2019-1/Ribon/wiki/CN006---Doar-%C3%A1gua-potavel)
+ - [CN007](https://github.com/requisitos-2019-1/Ribon/wiki/CN007---Doar-ribons)
+ - [CN013](https://github.com/requisitos-2019-1/Ribon/wiki/CN013---Doar-medicamentos)
+ - [CN014](https://github.com/requisitos-2019-1/Ribon/wiki/CN014---Doar-sa%C3%BAde-b%C3%A1sica)
+ - [LX001](https://github.com/requisitos-2019-1/Ribon/wiki/LX001---%C3%81gua-pot%C3%A1vel)
+ - [LX010](https://github.com/requisitos-2019-1/Ribon/wiki/LX010---Doar)
+ - [LX013](https://github.com/requisitos-2019-1/Ribon/wiki/LX013---Fortifica%C3%A7%C3%A3o-alimentar)
+ - [LX018](https://github.com/requisitos-2019-1/Ribon/wiki/LX018---Medicamentos)
+ - [LX026](https://github.com/requisitos-2019-1/Ribon/wiki/LX026---Ribon)
+ - [LX027](https://github.com/requisitos-2019-1/Ribon/wiki/LX027---Sa%C3%BAde-b%C3%A1sica)
+ - [UC008](https://github.com/requisitos-2019-1/Ribon/wiki/UC008---Doar-a-Quantidade-de-Ribons-Desejada)
  - [ISSR05](https://github.com/requisitos-2019-1/Ribon/wiki/iStar#sr05---doar-ribons-10)
  - [ISSD05](https://github.com/requisitos-2019-1/Ribon/wiki/iStar#sd05---doar-ribons-sd-10)
  - [US008](https://github.com/requisitos-2019-1/Ribon/wiki/Backlog-de-Produto#user-stories)
@@ -165,23 +165,23 @@
  ### Fontes
 
  - [RFOAP08](https://github.com/requisitos-2019-1/Ribon/wiki/Observa%C3%A7%C3%A3o---An%C3%A1lise-de-Protocolo)
- - [CN005](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Cenarios/CN005_Doar_Fortifica%C3%A7%C3%A3o_alimentar.md)
- - [CN006](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Cenarios/CN006_Doar_agua_potavel.md)
- - [CN008](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Cenarios/CN008_Escolher_Causa.md)
- - [CN010](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Cenarios/CN010_Ver_Causas.md)
- - [CN013](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Cenarios/CN013_Doar_medicamentos.md)
- - [CN014](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Cenarios/CN014_Doar_saude_basica.md)
- - [LX001](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/LX001_Agua_potavel.md)
- - [LX005](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/LX005_Causa.md)
- - [LX013](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/LX013_Fortificacao_alimentar.md)
- - [LX018](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/LX018_Medicamentos.md)
- - [LX027](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/LX027_Saude_basica.md)
- - [UC003](https://github.com/requisitos-2019-1/Ribon/tree/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD001_Doar_Ribons/UC003_Selecionar_Causa.md)
- - [UC004](https://github.com/requisitos-2019-1/Ribon/tree/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD001_Doar_Ribons/UC004_Selecionar_%C3%81gua_Pot%C3%A1vel.md)
- - [UC005](https://github.com/requisitos-2019-1/Ribon/tree/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD001_Doar_Ribons/UC005_Selecionar_Fortifica%C3%A7%C3%A3o_alimentar.md)
- - [UC006](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD001_Doar_Ribons/UC006_Selecionar_Sa%C3%BAde_B%C3%A1sica.md)
- - [UC007](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD001_Doar_Ribons/UC007_Selecionar_Medicamentos.md)
- - [UC018](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD003_Visualizar_ONGs/UC018_Ver_Causas.md)
+ - [CN005](https://github.com/requisitos-2019-1/Ribon/wiki/CN005---Doar-Fortifica%C3%A7%C3%A3o-Alimentar)
+ - [CN006](https://github.com/requisitos-2019-1/Ribon/wiki/CN006---Doar-%C3%A1gua-potavel)
+ - [CN008](https://github.com/requisitos-2019-1/Ribon/wiki/CN008---Escolher-Causa)
+ - [CN010](https://github.com/requisitos-2019-1/Ribon/wiki/CN010---Ver-Causas)
+ - [CN013](https://github.com/requisitos-2019-1/Ribon/wiki/CN013---Doar-medicamentos)
+ - [CN014](https://github.com/requisitos-2019-1/Ribon/wiki/CN014---Doar-sa%C3%BAde-b%C3%A1sica)
+ - [LX001](https://github.com/requisitos-2019-1/Ribon/wiki/LX001---%C3%81gua-pot%C3%A1vel)
+ - [LX005](https://github.com/requisitos-2019-1/Ribon/wiki/LX005---Causa)
+ - [LX013](https://github.com/requisitos-2019-1/Ribon/wiki/LX013---Fortifica%C3%A7%C3%A3o-alimentar)
+ - [LX018](https://github.com/requisitos-2019-1/Ribon/wiki/LX018---Medicamentos)
+ - [LX027](https://github.com/requisitos-2019-1/Ribon/wiki/LX027---Sa%C3%BAde-b%C3%A1sica)
+ - [UC003](https://github.com/requisitos-2019-1/Ribon/wiki/UC003---Selecionar-Causa)
+ - [UC004](https://github.com/requisitos-2019-1/Ribon/wiki/UC004---Selecionar-%C3%81gua-pot%C3%A1vel)
+ - [UC005](https://github.com/requisitos-2019-1/Ribon/wiki/UC005---Selecionar-Fortifica%C3%A7%C3%A3o-alimentar)
+ - [UC006](https://github.com/requisitos-2019-1/Ribon/wiki/UC006---Selecionar-Sa%C3%BAde-b%C3%A1sica)
+ - [UC007](https://github.com/requisitos-2019-1/Ribon/wiki/UC007---Selecionar-Medicamentos)
+ - [UC018](https://github.com/requisitos-2019-1/Ribon/wiki/UC018---Ver-Causas)
  - [ISSR05](https://github.com/requisitos-2019-1/Ribon/wiki/iStar#sr05---doar-ribons-10)
  - [US009](https://github.com/requisitos-2019-1/Ribon/wiki/Backlog-de-Produto#user-stories)
 
@@ -197,9 +197,9 @@
 
  - [RFOAP09](https://github.com/requisitos-2019-1/Ribon/wiki/Observa%C3%A7%C3%A3o---An%C3%A1lise-de-Protocolo)
  - [RFST10](https://github.com/requisitos-2019-1/Ribon/wiki/Story-Telling#story-telling-1)
- - [CN011](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Cenarios/CN011_Verificar_comprovantes.md)
- - [LX008](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/LX008_Comprovante_de_doa%C3%A7oes.md)
- - [UC019](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD003_Visualizar_ONGs/UC019_Verificar_Comprovantes.md)
+ - [CN011](https://github.com/requisitos-2019-1/Ribon/wiki/CN011---Verificar-comprovantes)
+ - [LX008](https://github.com/requisitos-2019-1/Ribon/wiki/LX008---Comprovante-de-doa%C3%A7%C3%B5es)
+ - [UC019](https://github.com/requisitos-2019-1/Ribon/wiki/UC019---Verificar-Comprovantes)
  - [ISSR07](https://github.com/requisitos-2019-1/Ribon/wiki/iStar#sr07---verificar-comprovantes-10)
  - [US010](https://github.com/requisitos-2019-1/Ribon/wiki/Backlog-de-Produto#user-stories)
 
@@ -215,13 +215,13 @@
 
  - [RFOAP13](https://github.com/requisitos-2019-1/Ribon/wiki/Observa%C3%A7%C3%A3o---An%C3%A1lise-de-Protocolo)
  - [RFST09](https://github.com/requisitos-2019-1/Ribon/wiki/Story-Telling)
- - [CN002](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Cenarios/CN002_Comprar_Ribons.md)
- - [LX007](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/LX007_Comprar.md)
- - [LX026](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/LX026_Ribon.md)
- - [UC025](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD004_Receber_Ribons/UC025_Comprar_Ribons.md)
- - [UC026](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD004_Receber_Ribons/UC026_Escolher_Pacote_de_Contribui%C3%A7%C3%A3o.md)
- - [UC027](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD004_Receber_Ribons/UC027_Preencher_Dados_de_Cart%C3%A3o_de_Cr%C3%A9dito.md)
- - [UC029](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD004_Receber_Ribons/UC029_Finalizar_Compra.md)
+ - [CN002](https://github.com/requisitos-2019-1/Ribon/wiki/CN002---Comprar-Ribons)
+ - [LX007](https://github.com/requisitos-2019-1/Ribon/wiki/LX007---Comprar)
+ - [LX026](https://github.com/requisitos-2019-1/Ribon/wiki/LX026---Ribon)
+ - [UC025](https://github.com/requisitos-2019-1/Ribon/wiki/UC025---Comprar-Ribons)
+ - [UC026](https://github.com/requisitos-2019-1/Ribon/wiki/UC026---Escolher-Pacote-de-Contribui%C3%A7%C3%A3o)
+ - [UC027](https://github.com/requisitos-2019-1/Ribon/wiki/UC027---Preencher-Dados-de-Cart%C3%A3o-de-Cr%C3%A9dito)
+ - [UC029](https://github.com/requisitos-2019-1/Ribon/wiki/UC029---Finalizar-Compra)
  - [ISSR02](https://github.com/requisitos-2019-1/Ribon/wiki/iStar#SR02---Comprar-Ribon-30)
  - [ISSD02](https://github.com/requisitos-2019-1/Ribon/wiki/iStar#sd02----comprar-ribon-10)
  - [US011](https://github.com/requisitos-2019-1/Ribon/wiki/Backlog-de-Produto#user-stories)
@@ -237,8 +237,8 @@
  ### Fontes
 
  - [RFOAP04](https://github.com/requisitos-2019-1/Ribon/wiki/Observa%C3%A7%C3%A3o---An%C3%A1lise-de-Protocolo)
- - [CN016](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Cenarios/CN016_Visualizar_tutorial.md)
- - [LX002](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/LX002_Aplicativo.md)
+ - [CN016](https://github.com/requisitos-2019-1/Ribon/wiki/CN016---Visualizar-tutorial)
+ - [LX002](https://github.com/requisitos-2019-1/Ribon/wiki/LX002---Aplicativo)
  - [US012](https://github.com/requisitos-2019-1/Ribon/wiki/Backlog-de-Produto#user-stories)
 
  ---
@@ -265,7 +265,7 @@
  ### Fontes
 
  - [RFOAP15](https://github.com/requisitos-2019-1/Ribon/wiki/Observa%C3%A7%C3%A3o---An%C3%A1lise-de-Protocolo)
- - [LX002](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/LX002_Aplicativo.md)
+ - [LX002](https://github.com/requisitos-2019-1/Ribon/wiki/LX002---Aplicativo)
  - [US014](https://github.com/requisitos-2019-1/Ribon/wiki/Backlog-de-Produto#user-stories)
 
  ---
@@ -307,7 +307,7 @@
  ### Fontes
 
  - [RFIP01](https://github.com/requisitos-2019-1/Ribon/wiki/Introspec%C3%A7%C3%A3o)
- - [LX002](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/LX002_Aplicativo.md)
+ - [LX002](https://github.com/requisitos-2019-1/Ribon/wiki/LX002---Aplicativo)
  - [US030](https://github.com/requisitos-2019-1/Ribon/wiki/Backlog-de-Produto#user-stories)
 
  ---
@@ -321,7 +321,7 @@
  ### Fontes
 
  - [RFIC03](https://github.com/requisitos-2019-1/Ribon/wiki/Introspec%C3%A7%C3%A3o)
- - [LX002](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/LX002_Aplicativo.md)
+ - [LX002](https://github.com/requisitos-2019-1/Ribon/wiki/LX002---Aplicativo)
  - [US031](https://github.com/requisitos-2019-1/Ribon/wiki/Backlog-de-Produto#user-stories)
 
  ---
@@ -335,7 +335,7 @@
  ### Fontes
 
  - [RFIC01](https://github.com/requisitos-2019-1/Ribon/wiki/Introspec%C3%A7%C3%A3o)
- - [LX002](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/LX002_Aplicativo.md)
+ - [LX002](https://github.com/requisitos-2019-1/Ribon/wiki/LX002---Aplicativo)
  - [US032](https://github.com/requisitos-2019-1/Ribon/wiki/Backlog-de-Produto#user-stories)
 
  ---
@@ -349,7 +349,7 @@
  ### Fontes
 
  - [RFIC04](https://github.com/requisitos-2019-1/Ribon/wiki/Introspec%C3%A7%C3%A3o)
- - [LX002](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/LX002_Aplicativo.md)
+ - [LX002](https://github.com/requisitos-2019-1/Ribon/wiki/LX002---Aplicativo)
  - [US033](https://github.com/requisitos-2019-1/Ribon/wiki/Backlog-de-Produto#user-stories)
 
  ---
@@ -363,7 +363,7 @@
  ### Fontes
 
  - [RFIC02](https://github.com/requisitos-2019-1/Ribon/wiki/Introspec%C3%A7%C3%A3o)
- - [LX002](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/LX002_Aplicativo.md)
+ - [LX002](https://github.com/requisitos-2019-1/Ribon/wiki/LX002---Aplicativo)
  - [US034](https://github.com/requisitos-2019-1/Ribon/wiki/Backlog-de-Produto#user-stories)
 
  ---
@@ -377,7 +377,7 @@
  ### Fontes
 
  - [RFIC05](https://github.com/requisitos-2019-1/Ribon/wiki/Introspec%C3%A7%C3%A3o)
- - [LX002](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/LX002_Aplicativo.md)
+ - [LX002](https://github.com/requisitos-2019-1/Ribon/wiki/LX002---Aplicativo)
  - [US035](https://github.com/requisitos-2019-1/Ribon/wiki/Backlog-de-Produto#user-stories)
 
  ---
@@ -391,7 +391,7 @@
  ### Fontes
 
  - [RFIC06](https://github.com/requisitos-2019-1/Ribon/wiki/Introspec%C3%A7%C3%A3o)
- - [LX002](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/LX002_Aplicativo.md)
+ - [LX002](https://github.com/requisitos-2019-1/Ribon/wiki/LX002---Aplicativo)
  - [US036](https://github.com/requisitos-2019-1/Ribon/wiki/Backlog-de-Produto#user-stories)
 
  ---
@@ -405,7 +405,7 @@
  ### Fontes
 
  - [RFIC07](https://github.com/requisitos-2019-1/Ribon/wiki/Introspec%C3%A7%C3%A3o)
- - [LX002](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/LX002_Aplicativo.md)
+ - [LX002](https://github.com/requisitos-2019-1/Ribon/wiki/LX002---Aplicativo)
  - [US037](https://github.com/requisitos-2019-1/Ribon/wiki/Backlog-de-Produto#user-stories)
 
  ---
@@ -478,12 +478,12 @@
  Como o aplicativo deve retornar o sucesso da doação feita pelo usuário para que o usuário saiba que o aplicativo é confiável 
  ### Fontes
  - [RFST01](https://github.com/requisitos-2019-1/Ribon/wiki/Story-Telling)
- - [CN005](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Cenarios/CN005_Doar_Fortifica%C3%A7%C3%A3o_alimentar.md)
- - [CN006](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Cenarios/CN006_Doar_agua_potavel.md)
- - [CN007](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Cenarios/CN007_Doar_ribons.md)
- - [CN013](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Cenarios/CN013_Doar_medicamentos.md)
- - [CN014](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Cenarios/CN014_Doar_saude_basica.md)
- - [LX011](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/LX011_Doa%C3%A7%C3%A3o.md)
+ - [CN005](https://github.com/requisitos-2019-1/Ribon/wiki/CN005---Doar-Fortifica%C3%A7%C3%A3o-Alimentar)
+ - [CN006](https://github.com/requisitos-2019-1/Ribon/wiki/CN006---Doar-%C3%A1gua-potavel)
+ - [CN007](https://github.com/requisitos-2019-1/Ribon/wiki/CN007---Doar-ribons)
+ - [CN013](https://github.com/requisitos-2019-1/Ribon/wiki/CN013---Doar-medicamentos)
+ - [CN014](https://github.com/requisitos-2019-1/Ribon/wiki/CN014---Doar-sa%C3%BAde-b%C3%A1sica)
+ - [LX011](https://github.com/requisitos-2019-1/Ribon/wiki/LX011---Doa%C3%A7%C3%A3o)
  - [US043](https://github.com/requisitos-2019-1/Ribon/wiki/Backlog-de-Produto#user-stories)
 
  ---
@@ -495,7 +495,7 @@
  Como o aplicativo deve mostrar ao usuário seu funcionamento para que ele não se sinta confuso 
  ### Fontes
  - [RFST02](https://github.com/requisitos-2019-1/Ribon/wiki/Story-Telling)
- - [LX030](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/LX011_Doa%C3%A7%C3%A3o.md)
+ - [LX030](https://github.com/requisitos-2019-1/Ribon/wiki/LX030---Tutorial-do-app)
  - [US017](https://github.com/requisitos-2019-1/Ribon/wiki/Backlog-de-Produto#user-stories)
 
  ---
@@ -507,9 +507,9 @@
  Como o aplicativo deve possibilitar o compartilhamento de histórias para amigosconecidos ou quem desejarmos 
  ### Fontes
  - [RFST03](https://github.com/requisitos-2019-1/Ribon/wiki/Story-Telling)
- - [CN017](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Cenarios/CN017_Compartilhar_historia.md)
- - [LX014](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/LX014_Historia.md)
- - [UC013](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD002_Ler_Historia/UC013_Compartilhar_Hist%C3%B3ria.md)
+ - [CN017](https://github.com/requisitos-2019-1/Ribon/wiki/CN017---Compartilhar-hist%C3%B3ria)
+ - [LX014](https://github.com/requisitos-2019-1/Ribon/wiki/LX014---Hist%C3%B3ria)
+ - [UC013](https://github.com/requisitos-2019-1/Ribon/wiki/UC013---Compartilhar-Hist%C3%B3ria)
 
  ---
  
@@ -520,7 +520,7 @@
  Como o aplicativo deve possibilitar a comunicação do usuário com o patrocinador 
  ### Fontes
  - [RFIP03](https://github.com/requisitos-2019-1/Ribon/wiki/Introspec%C3%A7%C3%A3o)
- - [LX020](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/LX020_Patrocinador.md)
+ - [LX020](https://github.com/requisitos-2019-1/Ribon/wiki/LX020---Patrocinador)
  - [US033](https://github.com/requisitos-2019-1/Ribon/wiki/Backlog-de-Produto#user-stories)
 
  ---
@@ -532,8 +532,8 @@
  Como o aplicativo deve possibilitar o direcionamento do usuário 
  ### Fontes
  - [RFIP04](https://github.com/requisitos-2019-1/Ribon/wiki/Introspec%C3%A7%C3%A3o)
- - [CN009](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Cenarios/CN009_Ler_Historias.md)
- - [LX014](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/LX020_Patrocinador.md)
+ - [CN009](https://github.com/requisitos-2019-1/Ribon/wiki/CN009---Ler-Hist%C3%B3rias)
+ - [LX014](https://github.com/requisitos-2019-1/Ribon/wiki/LX014---Hist%C3%B3ria)
  - [US045](https://github.com/requisitos-2019-1/Ribon/wiki/Backlog-de-Produto#user-stories)
 
  ---
@@ -545,7 +545,7 @@
  Como o aplicativo deve possibilitar o o redirecionamento ao site do patrocinador 
  ### Fontes
  - [RFIP05](https://github.com/requisitos-2019-1/Ribon/wiki/Introspec%C3%A7%C3%A3o)
- - [LX014](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/LX020_Patrocinador.md)
+ - [LX014](https://github.com/requisitos-2019-1/Ribon/wiki/LX014---Hist%C3%B3ria)
  - [US046](https://github.com/requisitos-2019-1/Ribon/wiki/Backlog-de-Produto#user-stories)
 
  ---
@@ -557,11 +557,11 @@
  Como o aplicativo deve possibilitar a coleta de um bonus diário 
  ### Fontes
  - [RFIU01](https://github.com/requisitos-2019-1/Ribon/wiki/Introspec%C3%A7%C3%A3o)
- - [CN001](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Cenarios/CN001_Coletar_ribon_diario.md)
- - [LX006](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/LX006_Coletar.md)
- - [LX022](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/LX022_Presente_diario.md)
- - [LX023](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/LX023_Presente_diario_coletado.md)
- - [UC024](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD004_Receber_Ribons/UC024_Coletar_Presente_Di%C3%A1rio.md)
+ - [CN001](https://github.com/requisitos-2019-1/Ribon/wiki/CN001---Coletar-Ribon-Di%C3%A1rio)
+ - [LX006](https://github.com/requisitos-2019-1/Ribon/wiki/LX006---Coletar)
+ - [LX022](https://github.com/requisitos-2019-1/Ribon/wiki/LX022---Presente-di%C3%A1rio)
+ - [LX023](https://github.com/requisitos-2019-1/Ribon/wiki/LX023---Presente-di%C3%A1rio-coletado)
+ - [UC024](https://github.com/requisitos-2019-1/Ribon/wiki/UC024---Coletar-Presente-Di%C3%A1rio)
  - [ISSR01](https://github.com/requisitos-2019-1/Ribon/wiki/iStar#sr01---coletar-ribon-di%C3%A1rio-20)
  - [ISSD01](https://github.com/requisitos-2019-1/Ribon/wiki/iStar#SD01---Coletar-Ribon-Diário-10)
  - [US018](https://github.com/requisitos-2019-1/Ribon/wiki/Backlog-de-Produto#user-stories)
@@ -575,11 +575,11 @@
  Como o usuário deve poder coletar um presente diário 
  ### Fontes
  - [RFIU01](https://github.com/requisitos-2019-1/Ribon/wiki/Introspec%C3%A7%C3%A3o)
- - [CN001](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Cenarios/CN001_Coletar_ribon_diario.md)
- - [LX006](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/LX006_Coletar.md)
- - [LX022](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/LX022_Presente_diario.md)
- - [LX023](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/LX023_Presente_diario_coletado.md)
- - [UC024](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD004_Receber_Ribons/UC024_Coletar_Presente_Di%C3%A1rio.md)
+ - [CN001](https://github.com/requisitos-2019-1/Ribon/wiki/CN001---Coletar-Ribon-Di%C3%A1rio)
+ - [LX006](https://github.com/requisitos-2019-1/Ribon/wiki/LX006---Coletar)
+ - [LX022](https://github.com/requisitos-2019-1/Ribon/wiki/LX022---Presente-di%C3%A1rio)
+ - [LX023](https://github.com/requisitos-2019-1/Ribon/wiki/LX023---Presente-di%C3%A1rio-coletado)
+ - [UC024](https://github.com/requisitos-2019-1/Ribon/wiki/UC024---Coletar-Presente-Di%C3%A1rio)
  - [ISSR01](https://github.com/requisitos-2019-1/Ribon/wiki/iStar#sr01---coletar-ribon-di%C3%A1rio-20)
  - [ISSD01](https://github.com/requisitos-2019-1/Ribon/wiki/iStar#SD01---Coletar-Ribon-Diário-10)
 
@@ -592,7 +592,7 @@
  Como o usuário deve poder visualizar com quantos dias de ajuda a comunidade do Ribon já contribuiu 
  ### Fontes
  - [RFIU02](https://github.com/requisitos-2019-1/Ribon/wiki/Introspec%C3%A7%C3%A3o)
- - [CN011](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Cenarios/CN011_Verificar_comprovantes.md)
+ - [CN011](https://github.com/requisitos-2019-1/Ribon/wiki/CN011---Verificar-comprovantes)
 
  ---
  
@@ -603,10 +603,10 @@
  Como o usuário deve poder visualizar quantos ribons já foram doados pela comunidade do Ribon 
  ### Fontes
  - [RFIU03](https://github.com/requisitos-2019-1/Ribon/wiki/Introspec%C3%A7%C3%A3o)
- - [CN011](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Cenarios/CN011_Verificar_comprovantes.md)
- - [LX008](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/LX008_Comprovante_de_doa%C3%A7oes.md)
- - [LX009](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/LX009_Comunidade.md)
- - [LX026](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/LX026_Ribon.md)
+ - [CN011](https://github.com/requisitos-2019-1/Ribon/wiki/CN011---Verificar-comprovantes)
+ - [LX008](https://github.com/requisitos-2019-1/Ribon/wiki/LX008---Comprovante-de-doa%C3%A7%C3%B5es)
+ - [LX009](https://github.com/requisitos-2019-1/Ribon/wiki/LX009---Comunidade)
+ - [LX026](https://github.com/requisitos-2019-1/Ribon/wiki/LX026---Ribon)
  - [US019](https://github.com/requisitos-2019-1/Ribon/wiki/Backlog-de-Produto#user-stories)
 
  ---
@@ -618,10 +618,10 @@
  Como o usuário deve poder compartilhar as histórias 
  ### Fontes
  - [RFIU04](https://github.com/requisitos-2019-1/Ribon/wiki/Introspec%C3%A7%C3%A3o)
- - [CN009](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Cenarios/CN009_Ler_Historias.md)
- - [CN017](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Cenarios/CN017_Compartilhar_historia.md)
- - [LX014](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/LX014_Historia.md)
- - [UC013](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD002_Ler_Historia/UC013_Compartilhar_Hist%C3%B3ria.md)
+ - [CN009](https://github.com/requisitos-2019-1/Ribon/wiki/CN009---Ler-Hist%C3%B3rias)
+ - [CN017](https://github.com/requisitos-2019-1/Ribon/wiki/CN017---Compartilhar-hist%C3%B3ria)
+ - [LX014](https://github.com/requisitos-2019-1/Ribon/wiki/LX014---Hist%C3%B3ria)
+ - [UC013](https://github.com/requisitos-2019-1/Ribon/wiki/UC013---Compartilhar-Hist%C3%B3ria)
  - [US020](https://github.com/requisitos-2019-1/Ribon/wiki/Backlog-de-Produto#user-stories)
 
  ---
@@ -633,7 +633,7 @@
  Como o usuário deve poder compartilhar as doações 
  ### Fontes
  - [RFIU05](https://github.com/requisitos-2019-1/Ribon/wiki/Introspec%C3%A7%C3%A3o)
- - [LX011](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/LX011_Doa%C3%A7%C3%A3o.md)
+ - [LX011](https://github.com/requisitos-2019-1/Ribon/wiki/LX011---Doa%C3%A7%C3%A3o)
  - [US021](https://github.com/requisitos-2019-1/Ribon/wiki/Backlog-de-Produto#user-stories)
 
  ---
@@ -645,9 +645,9 @@
  Como o usuário deve poder convidar amigos para usar o app 
  ### Fontes
  - [RFIU06](https://github.com/requisitos-2019-1/Ribon/wiki/Introspec%C3%A7%C3%A3o)
- - [CN003](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Cenarios/CN003_Convidar_amigos.md)
- - [UC022](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD004_Receber_Ribons/UC022_Convidar_Amigos.md)
- - [UC028](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD004_Receber_Ribons/UC028_Utilizar_App_Mediante_Convite.md)
+ - [CN003](https://github.com/requisitos-2019-1/Ribon/wiki/CN003---Convidar-amigos)
+ - [UC022](https://github.com/requisitos-2019-1/Ribon/wiki/UC022---Convidar-Amigos)
+ - [UC028](https://github.com/requisitos-2019-1/Ribon/wiki/UC028---Utilizar-App-Mediante-Convite)
  - [ISSR03](https://github.com/requisitos-2019-1/Ribon/wiki/iStar#sr03---convidar-amigos-10)
  - [US022](https://github.com/requisitos-2019-1/Ribon/wiki/Backlog-de-Produto#user-stories)
 
@@ -661,9 +661,9 @@
  ### Fontes
  - [RFST06](https://github.com/requisitos-2019-1/Ribon/wiki/Story-Telling)
  - [RFIU07](https://github.com/requisitos-2019-1/Ribon/wiki/Introspec%C3%A7%C3%A3o)
- - [LX026](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/LX026_Ribon.md)
- - [UC001](https://github.com/requisitos-2019-1/Ribon/tree/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD001_Doar_Ribons/UC001_Visualizar_Quantidade_de_Ribons.md)
- - [UC009](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD001_Doar_Ribons/UC009_Atualizar_Quantidade_de_Ribons.md)
+ - [LX026](https://github.com/requisitos-2019-1/Ribon/wiki/LX026---Ribon)
+ - [UC001](https://github.com/requisitos-2019-1/Ribon/wiki/UC001---Visualizar-Quantidade-de-Ribons)
+ - [UC009](https://github.com/requisitos-2019-1/Ribon/wiki/UC009---Atualizar-Quantidade-de-Ribons)
  - [US024](https://github.com/requisitos-2019-1/Ribon/wiki/Backlog-de-Produto#user-stories)
 
  ---
@@ -675,7 +675,7 @@
  Como o usuário deve poder sair da sua conta 
  ### Fontes
  - [RFIU08](https://github.com/requisitos-2019-1/Ribon/wiki/Introspec%C3%A7%C3%A3o)
- - [LX021](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/LX021_Perfil.md)
+ - [LX021](https://github.com/requisitos-2019-1/Ribon/wiki/LX021---Perfil)
  - [US025](https://github.com/requisitos-2019-1/Ribon/wiki/Backlog-de-Produto#user-stories)
 
  ---
@@ -687,8 +687,8 @@
  Como o usuário deve poder visualizar quem publicou a história 
  ### Fontes
  - [RFIU09](https://github.com/requisitos-2019-1/Ribon/wiki/Introspec%C3%A7%C3%A3o)
- - [LX014](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/LX014_Historia.md)
- - [UC015](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD002_Ler_Historia/UC015_Visitar_Site_de_Origem_da_Hist%C3%B3ria.md)
+ - [LX014](https://github.com/requisitos-2019-1/Ribon/wiki/LX014---Hist%C3%B3ria)
+ - [UC015](https://github.com/requisitos-2019-1/Ribon/wiki/UC015---Visitar-Site-de-Origem-da-Hist%C3%B3ria)
  - [US026](https://github.com/requisitos-2019-1/Ribon/wiki/Backlog-de-Produto#user-stories)
 
  ---
@@ -700,8 +700,8 @@
  Como o usuário deve poder visualizar a data de publicação da história 
  ### Fontes
  - [RFIU010](https://github.com/requisitos-2019-1/Ribon/wiki/Introspec%C3%A7%C3%A3o)
- - [CN009](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Cenarios/CN009_Ler_Historias.md)
- - [LX014](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/LX014_Historia.md)
+ - [CN009](https://github.com/requisitos-2019-1/Ribon/wiki/CN009---Ler-Hist%C3%B3rias)
+ - [LX014](https://github.com/requisitos-2019-1/Ribon/wiki/LX014---Hist%C3%B3ria)
  - [US027](https://github.com/requisitos-2019-1/Ribon/wiki/Backlog-de-Produto#user-stories)
 
  ---
@@ -713,8 +713,8 @@
  Como o usuário deve poder clicar na história para ler a mesma por completo 
  ### Fontes
  - [RFIU011](https://github.com/requisitos-2019-1/Ribon/wiki/Introspec%C3%A7%C3%A3o)
- - [CN009](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Cenarios/CN009_Ler_Historias.md)
- - [LX014](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/LX014_Historia.md)
+ - [CN009](https://github.com/requisitos-2019-1/Ribon/wiki/CN009---Ler-Hist%C3%B3rias)
+ - [LX014](https://github.com/requisitos-2019-1/Ribon/wiki/LX014---Hist%C3%B3ria)
  - [US028](https://github.com/requisitos-2019-1/Ribon/wiki/Backlog-de-Produto#user-stories)
 
  ---
@@ -726,8 +726,8 @@
  Como o usuário deve poder navegar por um feed de histórias 
  ### Fontes
  - [RFIU012](https://github.com/requisitos-2019-1/Ribon/wiki/Introspec%C3%A7%C3%A3o)
- - [CN009](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Cenarios/CN009_Ler_Historias.md)
- - [LX014](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Lexicos/LX014_Historia.md)
- - [UC011](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD002_Ler_Historia/UC011_Abrir_Menu_de_Hist%C3%B3rias.md)
- - [UC012](https://github.com/requisitos-2019-1/Ribon/blob/master/Modelagem%20de%20Requisitos/Casos_de_uso/UCD002_Ler_Historia/UC012_Selecionar_Hist%C3%B3ria.md)
+ - [CN009](https://github.com/requisitos-2019-1/Ribon/wiki/CN009---Ler-Hist%C3%B3rias)
+ - [LX014](https://github.com/requisitos-2019-1/Ribon/wiki/LX014---Hist%C3%B3ria)
+ - [UC011](https://github.com/requisitos-2019-1/Ribon/wiki/UC011---Abrir-Menu-de-Hist%C3%B3rias)
+ - [UC012](https://github.com/requisitos-2019-1/Ribon/wiki/UC012---Selecionar-Hist%C3%B3ria)
  - [US023](https://github.com/requisitos-2019-1/Ribon/wiki/Backlog-de-Produto#user-stories)
