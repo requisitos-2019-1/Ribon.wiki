@@ -7,9 +7,12 @@ O prototipo pode ser acessado [neste link](https://requisitos-2019-1.github.io/R
 ## Metodologia
 O prototipo foi desenvolvido utilizando a ferramenta [Pencil](https://pencil.evolus.vn/).
 Existem três tipos de botões:
+
 1 - Azuis (mudança de fluxo)
+
 2 - Vermelho (dropdown com requisitos envolvidos)
-*3* - Amarelos (link externo pros requisitos/artefatos)
+
+**3** - Amarelos (link externo pros requisitos/artefatos)
 
 Sendo os botões amarelos, o backward-to.
 
